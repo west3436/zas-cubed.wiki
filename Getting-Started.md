@@ -4,14 +4,14 @@ ZAS³ gives Minecraft real air. Sealed rooms hold gas with a pressure, a tempera
 
 ## Installing
 
-ZAS³ hasn't had a release yet. 1.0.0 will be the first: see the [Changelog](Changelog).
+Download the jars from [GitHub Releases](https://github.com/west3436/zas-cubed/releases). 0.1.0 is a beta: see the [Changelog](Changelog).
 
 It runs on Minecraft 1.21.1 with NeoForge. It comes as two jars:
 
 | Jar | |
 |---|---|
-| **ZAS³** | Two mods in one file. **ZAS³** (`zas`) is the air itself: zones, gases, fire, heat, airflow, breathing and hazards. **ZAS³ Atmospherics** (`zas_atmos`) adds the blocks and items: pipes, pumps, vents, controllers, doors, suits, tanks and tools |
-| **ZAS³ Ponder** (`zas_ponder`) | Optional, client only: animated guides to the devices, through Ponder |
+| **ZAS³** (`zas-<version>.jar`) | Two mods in one file. **ZAS³** (`zas`) is the air itself: zones, gases, fire, heat, airflow, breathing and hazards. **ZAS³ Atmospherics** (`zas_atmos`) adds the blocks and items: pipes, pumps, vents, controllers, doors, suits, tanks and tools |
+| **ZAS³ Ponder** (`zas_ponder-<version>.jar`) | Optional, client only: animated guides to the devices, through Ponder |
 
 Install ZAS³ on the server and every client. ZAS³ Ponder only goes on clients.
 

@@ -1,8 +1,8 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 0.1.0 (beta)
 
-The first release. Everything below is new.
+The first release, a public beta on [GitHub Releases](https://github.com/west3436/zas-cubed/releases). Everything below is new.
 
 ### The air (ZAS³)
 
@@ -40,4 +40,4 @@ The first release. Everything below is new.
 
 ### For mod developers
 
-- **The ZAS³ API** (`zas-api`): read and change the atmosphere, add gases, reactions and open air, give items protection and life support, and listen to zone events. Mods can bundle it and still run without ZAS³ installed. See the [API guide](API-Guide). It will be published to Maven Central with this release.
+- **The ZAS³ API** (`zas-api`): read and change the atmosphere, add gases, reactions and open air, give items protection and life support, and listen to zone events. Mods can bundle it and still run without ZAS³ installed. See the [API guide](API-Guide). Its jars, with sources and javadoc, are attached to the GitHub release. It goes to Maven Central at 1.0.0.
