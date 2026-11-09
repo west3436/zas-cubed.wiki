@@ -29,14 +29,14 @@ Runs a two-door airlock. To let you through, it bolts both doors, pumps the cham
 ## Linking its parts
 
 1. **Use** the [multitool](Multitool) on the airlock controller to select it.
-2. **Sneak-use** each door, sensor and vent. Sneak-use a linked part again to unlink it.
+2. **Use** it on each door, sensor and vent. Use a linked part again to unlink it.
 
 The controller guesses where each part goes:
 
 - **Doors:** a door with open air beyond it is the outer door. Otherwise the door with the lower pressure beyond it is.
 - **Sensors:** by where they are: in the chamber, or past a door.
 
-To choose a slot yourself, click its button in the controller's window: it lights up. The next door or sensor you link goes there. A part of the wrong kind is refused with a buzz.
+To choose a slot yourself, click its button in the controller's window: it lights up. The next door or sensor you link goes there. A part of the wrong kind is refused with a buzz. You needn't put the multitool away: using it on the controller already selected opens the window.
 
 The slots are Inner door, Outer door, Inner sensor, Outer sensor and Chamber sensor. Vents have no limit.
 
