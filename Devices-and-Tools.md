@@ -75,6 +75,12 @@ How power reaches devices: [Power](Power).
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/hardsuit_helmet.png" width="48" height="48" alt=""><br><sub><a href="Hardsuit">Hardsuit Helmet</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/hardsuit_chestplate.png" width="48" height="48" alt=""><br><sub><a href="Hardsuit">Hardsuit Chestplate</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/hardsuit_leggings.png" width="48" height="48" alt=""><br><sub><a href="Hardsuit">Hardsuit Leggings</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/hardsuit_boots.png" width="48" height="48" alt=""><br><sub><a href="Hardsuit">Hardsuit Boots</a></sub></td></tr>
 </table>
 
+## Found in chests
+
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/bike_horn.png" width="48" height="48" alt=""><br><sub><a href="Bike-Horn">Bike Horn</a></sub></td></tr>
+</table>
+
 ## Components
 
 See [Crafting components](Crafting-Components).

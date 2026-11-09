@@ -58,6 +58,7 @@
 - [Gas tanks](Gas-Tanks) · [Masks](Masks)
 - [Softsuit](Softsuit) · [Hardsuit](Hardsuit)
 - [Magnetic boots](Magnetic-Boots)
+- [Bike horn](Bike-Horn)
 
 **Servers and packs**
 - [Presets](Presets)

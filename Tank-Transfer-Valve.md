@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/tank_transfer_valve.png" width="96" height="96" align="right" alt="Tank Transfer Valve">
 
-Two [gas tanks](Gas-Tanks) joined by a valve, with a timer. Open the valve and the first tank's gas moves into the second. Pack the second tank too full and it bursts or explodes. Prime the timer and throw it, and it does that somewhere else.
+Two [gas tanks](Gas-Tanks) joined by a valve, with a timer. Open the valve and the first tank's gas moves into the second. Pack the second tank too full and it bursts or explodes. Prime the timer, and it does that later: thrown from your hand, or where it stands on the ground.
 
 ## Recipe
 
@@ -18,6 +18,23 @@ Load tanks only while the valve is closed:
 
 - Put them in the slots of its window, or shift-click them in.
 - Or right-click a tank onto the valve in your inventory. Right-click with an empty cursor to take out the last tank.
+- Or use a tank on a placed valve. It goes in the first free place.
+
+## Placing it
+
+**Sneak and use** it on a block to place it, with its tanks, valve and timer. A plain use opens its window, as in your hand.
+
+| | |
+|---|---|
+| Use a tank on it | Fits the tank in the first free place. Nothing happens if both places are full or the valve is open |
+| Use it with an empty hand | Opens its window |
+| Break it | Breaks at once by hand, and drops as the item with its tanks, valve and timer |
+| Redstone | Does nothing |
+
+- It faces you as you place it, and shows its tanks and whether its valve is open.
+- It needs nothing under it. A piston breaks it, and it drops.
+- An explosion from elsewhere drops it whole. If one of its own tanks explodes, nothing is left.
+- Its window is shared: everyone who opens it sees the same tanks. It closes if you walk out of reach or the valve is broken.
 
 ## The window
 
@@ -32,11 +49,16 @@ Use it to open its window.
 
 **Opening the valve** moves all of tank 1's gas into tank 2. **Closing it** shares the gas back between them by volume.
 
-Tanks in the valve fail as they would in your inventory. Open the valve on an overfull pair while holding it, and it fails in your hands.
+Tanks in the valve fail as they would in your inventory, whether you hold it or it's placed. Open the valve on an overfull pair while holding it, and it fails in your hands.
 
 ## Priming
 
-"Start timer" needs the valve closed and nothing on your cursor. Priming uses the item: it's thrown forward as a primed valve.
+"Start timer" needs the valve closed and nothing on your cursor.
+
+- **From your hand,** priming uses the item: it's thrown forward as a primed valve.
+- **Placed,** it primes where it stands, facing the same way.
+
+Then:
 
 - A primed valve can't be picked up or stopped.
 - It ticks every 5 seconds, and every second in the last 30.

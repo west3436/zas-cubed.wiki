@@ -90,4 +90,4 @@ Overfilled tanks fail. They're checked each second.
 
 Canister fills stop at 1,013 kPa, far below these. The usual way to overfill a tank is a [tank transfer valve](Tank-Transfer-Valve).
 
-Tanks react and fail only where they tick: in your inventory, armour, offhand or suit tank slot, on the ground, in a tank transfer valve or in a portable machine's slot. A tank in a chest, a [tank holder](Tank-Holder) or an item frame stays as it is.
+Tanks react and fail only where they tick: in your inventory, armour, offhand or suit tank slot, on the ground, in a [tank transfer valve](Tank-Transfer-Valve) whether held, dropped or placed, or in a portable machine's slot. A tank in a chest, a [tank holder](Tank-Holder) or an item frame stays as it is.

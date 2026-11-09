@@ -26,10 +26,11 @@ The first release. Everything below is new.
 - **Doors:** airlock, large airlock and firelock, which also fits into vanilla doors and airlocks.
 - **Power:** generator, recharger and three batteries. No cables: controllers power their rooms. See [Power](Power).
 - **Building blocks:** station wall, reinforced station wall and reinforced glass, with connected textures when Fusion is installed.
-- **Tools:** atmos analyzer, multitool, wrench, crowbar, fire extinguisher and tank transfer valve.
+- **Tools:** atmos analyzer, multitool, wrench, crowbar, fire extinguisher and tank transfer valve. The tank transfer valve can also be placed on the ground and primed where it stands.
 - **Breathing gear:** gas tanks, breath and gas masks, softsuit, hardsuit, magnetic boots, and internals. See [Suits and internals](Suits-and-Internals).
 - **Windows** in the style of Space Station 13's interfaces, in the units each player picks.
 - **19 crafting components.** See [Crafting](Crafting).
+- **A bike horn,** found in dungeon and stronghold chests. See [Bike horn](Bike-Horn).
 
 ### ZAS³ Ponder
 

@@ -42,5 +42,6 @@ A [filter](Filter) or [mixer](Mixer) alone in the crafting grid becomes its mirr
 - **Filled canisters and filled tanks** come from filling. Creative has them ready.
 - **Oxygen and air tanks** are what a 70 L tank becomes when filled: see [Gas tanks](Gas-Tanks).
 - **The door with a firelock** is made by using a [firelock](Firelock) on a door.
+- **The [bike horn](Bike-Horn)** is found in dungeon and stronghold chests.
 
 Pack makers can change any recipe with a datapack: see [Datapacks](Datapacks#recipes).
