@@ -18,6 +18,8 @@ The first release. Everything below is new.
 
 ### Devices and gear (ZAS³ Atmospherics)
 
+- **Ships in the ZAS³ jar.** Packs that want the air alone can turn it off in [`zas_atmos-startup.toml`](Server-Configuration#zas_atmos-startuptoml).
+
 - **Pipes:** pipe, end cap, manual and redstone valves, connector port, radiator pipe, radiator adaptor and heat exchanger. See [Pipe networks](Pipe-Networks).
 - **Pipe machines:** pressure pump, volume pump, filter, mixer and water electrolyzer.
 - **Room devices:** vent, scrubber, passive vent, heater, air conditioner and igniter.

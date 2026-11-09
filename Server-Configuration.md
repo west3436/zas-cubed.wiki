@@ -1,11 +1,12 @@
 # Server configuration
 
-ZAS³ has three config files, split by who owns each setting. Data that pack makers tune, such as gases and each dimension's air, lives in [datapacks](Datapacks) instead.
+ZAS³'s config files are split by who owns each setting. Data that pack makers tune, such as gases and each dimension's air, lives in [datapacks](Datapacks) instead.
 
 | File | Owner | Holds |
 |---|---|---|
 | `zas-server.toml` | The server operator | Simulation tuning, the [preset](Presets), hazards, admin settings |
 | `zas_atmos-server.toml` | The server operator | Device power, controllers, container failure, suits, radiators |
+| `zas_atmos-startup.toml` | The installation, the same on the server and every client | Whether ZAS³ Atmospherics loads at all: see [below](#zas_atmos-startuptoml) |
 | `zas-common.toml`, `zas-client.toml` | The installation and each player | Threads, display units: see [Client configuration](Client-Configuration) |
 
 **Server configs are per world.** NeoForge reads `<world>/serverconfig/<file>` if the world has one, and `config/<file>` otherwise. A dedicated server has no client config.
@@ -25,7 +26,7 @@ NeoForge reloads a config file when it changes on disk, so edits need no restart
 | `[commands]`, `[profiling]` | At once. A client updates its command suggestions only when it rejoins or its op status changes |
 | `zas_atmos-server.toml` | Each device's next step, or the next explosion. Hardsuit slowdown within a second |
 
-**Restart-only** settings keep the value they had at startup: `[atmos] single_threaded` and the common config's `worker_threads`. In singleplayer, leaving and reloading the world counts as a restart.
+**Restart-only** settings keep the value they had at startup: `[atmos] single_threaded` and the common config's `worker_threads`. In singleplayer, leaving and reloading the world counts as a restart. `zas_atmos-startup.toml` is read once when the game starts, so it needs the game itself restarted.
 
 A value out of range takes its default when the file is read, with a warning in the log. A file that doesn't parse leaves the values as they were until it does.
 
@@ -208,6 +209,16 @@ A [firelock](Firelock) draws nothing, so it has no key.
 | `[gear] hardsuit_slowdown` | `0.1` | The share of movement speed each hardsuit piece takes away, 0 to 0.25. At 0.1, the full suit leaves 60 %. 0 turns it off |
 | `[radiators] conductance` | `20.0` | Each radiator pipe segment's heat exchange with the gas around it, in W/K, 0 to 10,000. 0 stops it; it still radiates in a vacuum |
 | `[radiators] emissivity` | `0.9` | Each radiator pipe segment's emissivity in a vacuum, over 1 m², 0 to 1. 0 stops it radiating |
+
+## `zas_atmos-startup.toml`
+
+Turns ZAS³ Atmospherics off, for a pack that wants the air alone. Turned off, it adds no blocks, items, recipes or loot, and ZAS³ Ponder shows nothing. The air works as before.
+
+It's read once, when the game starts, and isn't synced: set the same value on the server and every client. Turning it off in a world that has its blocks and items removes them from that world.
+
+| Key | Default | Meaning |
+|---|---|---|
+| `[content] enabled` | `true` | **Restart-only.** Whether ZAS³ Atmospherics' blocks, items, recipes and loot load |
 
 ## Debug switches
 

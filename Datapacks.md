@@ -37,6 +37,8 @@ Every recipe of the device mod is an ordinary crafting recipe in `data/zas_atmos
 
 Each shipped recipe loads only once every `zas_atmos` item it names exists. The recipes themselves are on each item's page, and on [Crafting](Crafting).
 
+The device mod's recipes, loot tables and tags come in a built-in datapack, **ZAS³ Atmospherics**. It's always on and sits below every other pack, so any datapack overrides it. With ZAS³ Atmospherics turned off in [`zas_atmos-startup.toml`](Server-Configuration#zas_atmos-startuptoml), it isn't loaded.
+
 ## Invalid files
 
 An invalid entry in any format is logged as an error naming the file and the field at fault, and skipped. The rest of the pack loads, and the game never crashes over it.
