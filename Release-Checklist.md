@@ -63,7 +63,7 @@ Needs a dedicated server and its console, and no client.
 
 ## Compatibility matrix
 
-ModernFix, FerriteCore, Lithium and Sodium, NeoForge builds. They join a run's classpath only with `-Pcompat.matrix=true`, and never go into a jar. Check for newer builds first: the versions are in the `compatMatrix` block of `zas-atmos/build.gradle`.
+ModernFix, FerriteCore, Lithium and Sodium, NeoForge builds. The first three join a run's classpath only with `-Pcompat.matrix=true`, and never go into a jar. Check for newer builds first: the versions are in the `compatMatrix` block of `zas-atmos/build.gradle`, Sodium's in its comment.
 
 ### Headless
 
@@ -73,7 +73,7 @@ ModernFix, FerriteCore, Lithium and Sodium, NeoForge builds. They join a run's c
 
 Runs every GameTest of both mods, S-01 to S-04 included, on a dedicated server with ModernFix, FerriteCore and Lithium. Check the log for `All N required tests passed`: the exit code alone doesn't prove the server started. `nfr_025_the_matrix_mods_are_loaded` fails if the mods aren't loaded.
 
-Sodium isn't in this run. On a dedicated server it isn't loaded, even though the log's mod list names it, and all its mixins are client mixins. Only the client launch below exercises it.
+Sodium isn't in this run: a dedicated server doesn't load it, and all its mixins are client mixins. Only the client launch below exercises it.
 
 The [Compatibility matrix](https://github.com/west3436/zas-cubed/actions/workflows/compat-matrix.yml) workflow does the same on GitHub every night, or when you choose **Run workflow** there.
 
