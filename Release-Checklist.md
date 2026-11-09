@@ -77,13 +77,15 @@ Sodium isn't in this run. On a dedicated server it isn't loaded, even though the
 
 The [Compatibility matrix](https://github.com/west3436/zas-cubed/actions/workflows/compat-matrix.yml) workflow does the same on GitHub every night, or when you choose **Run workflow** there.
 
-### Client launch (by hand)
+### Client launch
 
-CI has no client, so only a person can do this. It's the only run with all four mods.
+CI has no client, so this runs on a desktop. It's the only run with all four mods. Put the four jars (the versions in `zas-atmos/build.gradle`, from Modrinth) in `zas-atmos/run/mods`, as a player would, and run:
 
 ```
-./gradlew :zas-atmos:runClient -Pcompat.matrix=true
+./gradlew :zas-atmos:runClient
 ```
+
+Not `-Pcompat.matrix=true`: on the dev classpath Sodium's NeoForge jar, a wrapper around the real mod, is picked in its place, and Sodium never loads. Empty `run/mods` afterwards.
 
 1. The title screen appears, and the Mods screen lists ModernFix, FerriteCore, Lithium, Sodium, ZAS³ and ZAS³ Atmospherics.
 2. Create a creative world. It loads with no crash and no error screen.
@@ -98,8 +100,10 @@ CI has no client, so only a person can do this. It's the only run with all four 
 | Date | Commit | Run by | GameTests | Saving and quitting | Notes |
 |---|---|---|---|---|---|
 | 2026-11-05 | `ce517988` with this checklist | Claude | All 426 and all 789 passed | 2023.420 mol, then 2023.417 and 2023.423. Conserved, no differences | Not a release commit |
+| 2026-11-09 | `b50eb857` (0.1.0) | Claude | All 514 and all 1028 passed | 2023.420 mol, then 2023.421 and 2023.417. Conserved, no `Conservation:` lines, no differences, both times | Port 25706, new flat world, default configs. Console via the `createServerLaunchScript` command, since Gradle doesn't pass console input on |
 
 ### Compatibility matrix
 
 | Date | Commit | Run by | Matrix headless | Client launch | Notes |
 |---|---|---|---|---|---|
+| 2026-11-09 | `b50eb857` (0.1.0) | Claude | All 1028 passed; ModernFix, FerriteCore and Lithium loaded | All 5 steps passed with ModernFix 5.27.27, FerriteCore 7.0.3, Lithium 0.15.4 and Sodium 0.8.13 | The four mods from `run/mods` (see Client launch). A local helper mod drove the client. These were the newest builds |
