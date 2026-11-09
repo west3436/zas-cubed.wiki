@@ -76,3 +76,4 @@
 **Developers**
 - [API guide](API-Guide)
 - [Javadoc](API-Javadoc)
+- [Release checklist](Release-Checklist)
