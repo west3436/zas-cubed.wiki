@@ -1,0 +1,33 @@
+# Pipe
+
+<img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/pipe.png" width="96" height="96" align="right" alt="Pipe">
+
+Carries gas. Connected pipes and the devices on them form one [network](Pipe-Networks) that holds a single, fully mixed gas.
+
+## Recipe
+
+<table>
+<tr><td width="96" height="72" align="center"><sub>Copper Ingot</sub></td><td width="96" height="72" align="center"><sub>Copper Ingot</sub></td><td width="96" height="72" align="center"><sub>Copper Ingot</sub></td><td rowspan="1" align="center" width="40">→</td><td rowspan="1" align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/pipe.png" width="48" height="48" alt=""><br><b>8 × Pipe</b></td></tr>
+</table>
+
+## Placing
+
+- Joins by itself, on all six faces, to anything that connects back: pipes, caps, valve ends, the bottom of a [connector port](Connector-Port), devices' pipe faces, and other mods' gas storage blocks.
+- **Open ends leak.** A pipe with fewer than two connections leaks into its block's air. Cap it with a [pipe end cap](Pipe-End-Cap), or end it on a device or a shut valve.
+- **Dye** colours it: use a dye on it, and one dye is used. Pick-block and mining keep the colour. Colours are only for looks: differently coloured pipes still join, so leave a gap between parallel runs.
+
+## Numbers
+
+| | |
+|---|---|
+| Volume | 70 L per block |
+| Open end | Shares 16.3 % of the difference with its block's air each second |
+| Bursts | Above 100 atm (10,132.5 kPa) over the air around it |
+
+## Notes
+
+- **Bursting:** one segment of the network is destroyed, with no drop, and the network's whole contents pour into its block, with a bang of gas but no explosion.
+- **Breaking a pipe** releases its share of the network's gas into its block.
+- **Gas reacts inside pipes.** Fuel and oxygen hot enough to autoignite burn there.
+- **[Wrench](Wrench):** sneak-use removes it, unless the network is more than 2 atm above the air around it.
+- Read a network with the [atmos analyzer](Atmos-Analyzer).

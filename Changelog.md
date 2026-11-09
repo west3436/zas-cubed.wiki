@@ -1,0 +1,40 @@
+# Changelog
+
+## 1.0.0 (unreleased)
+
+The first release. Everything below is new.
+
+### The air (ZAS³)
+
+- **Zones.** Sealed rooms whose air has changed hold their own gas mixture, with pressure, temperature and eight gases. Open air and caves are never simulated. See [Zones and pressure](Zones-and-Pressure).
+- **Venting and airflow.** Breaches vent through each opening. Rushing air pushes items, mobs and players, can throw them into walls, and under Hardcore breaks glass. See [Airflow](Airflow).
+- **Heat.** Walls conduct heat by material; furnaces and fires warm rooms; vacuum takes heat by radiation. See [Heat](Heat).
+- **Fire.** Fires, furnaces and campfires need oxygen and make CO₂ and, when starved, CO. Hydrogen, methane and carbon monoxide burn as gas fires. Hot gas sets blocks alight. See [Fire](Fire).
+- **Breathing and hazards.** Hypoxia, toxic gases, decompression, barotrauma, frostbite and burns, each with its own damage type. Plants turn CO₂ back into oxygen. See [Breathing and hazards](Breathing-and-Hazards).
+- **HUD and sounds.** Alert icons for bad air, an internals indicator, airflow particles, hissing and fire sounds, and sound that fades in thin air. See [HUD and sounds](HUD-and-Sounds).
+- **Two presets,** Normal and Hardcore, and per-dimension open air, including a hot CO₂-laden Nether and a thin, cold End under Hardcore. See [Presets](Presets).
+- **Datapacks** for gases, open air, reactions, fuels, ignition, hazards, protection, heat and block geometry. See [Datapacks](Datapacks).
+- **Commands:** `/zas` to inspect and edit zones, add gas, switch presets and profile. See [Commands](Commands).
+
+### Devices and gear (ZAS³ Atmospherics)
+
+- **Pipes:** pipe, end cap, manual and redstone valves, connector port, radiator pipe, radiator adaptor and heat exchanger. See [Pipe networks](Pipe-Networks).
+- **Pipe machines:** pressure pump, volume pump, filter, mixer and water electrolyzer.
+- **Room devices:** vent, scrubber, passive vent, heater, air conditioner and igniter.
+- **Gas storage:** canister, portable pump, portable scrubber and tank holder.
+- **Control:** area air controller, central atmospherics controller, fire alarm, airlock controller and air sensor.
+- **Doors:** airlock, large airlock and firelock, which also fits into vanilla doors and airlocks.
+- **Power:** generator, recharger and three batteries. No cables: controllers power their rooms. See [Power](Power).
+- **Building blocks:** station wall, reinforced station wall and reinforced glass, with connected textures when Fusion is installed.
+- **Tools:** atmos analyzer, multitool, wrench, crowbar, fire extinguisher and tank transfer valve.
+- **Breathing gear:** gas tanks, breath and gas masks, softsuit, hardsuit, magnetic boots, and internals. See [Suits and internals](Suits-and-Internals).
+- **Windows** in the style of Space Station 13's interfaces, in the units each player picks.
+- **19 crafting components.** See [Crafting](Crafting).
+
+### ZAS³ Ponder
+
+- An optional client addon with animated Ponder guides to the devices.
+
+### For mod developers
+
+- **The ZAS³ API** (`zas-api`): read and change the atmosphere, add gases, reactions and open air, give items protection and life support, and listen to zone events. Mods can bundle it and still run without ZAS³ installed. See the [API guide](API-Guide). It will be published to Maven Central with this release.

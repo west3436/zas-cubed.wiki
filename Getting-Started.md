@@ -1,0 +1,48 @@
+# Getting started
+
+ZAS³ gives Minecraft real air. Sealed rooms hold gas with a pressure, a temperature and a mix of gases. Air rushes through breaches, fires burn the oxygen, and you need a suit and a tank to survive vacuum. It's inspired by the atmospherics of Space Station 13.
+
+## Installing
+
+ZAS³ hasn't had a release yet. 1.0.0 will be the first: see the [Changelog](Changelog).
+
+It runs on Minecraft 1.21.1 with NeoForge. It comes as up to three mods:
+
+| Mod | |
+|---|---|
+| **ZAS³** (`zas`) | The air itself: zones, gases, fire, heat, airflow, breathing and hazards. Other mods can build on it alone |
+| **ZAS³ Atmospherics** (`zas_atmos`) | The blocks and items: pipes, pumps, vents, controllers, doors, suits, tanks and tools. Needs ZAS³ |
+| **ZAS³ Ponder** (`zas_ponder`) | Optional, client only: animated guides to the devices, through Ponder. Needs ZAS³ Atmospherics |
+
+Install them on both the server and every client, except ZAS³ Ponder, which only clients need.
+
+## What changes in your world
+
+At first, nothing you'd notice.
+
+- **Open air never changes.** Outside, in caves and in rooms you haven't sealed, the air is the dimension's normal air. It never runs out.
+- **A sealed room gets its own air** only when something changes it: a device adds or removes gas, a leak, or an [area air controller](Area-Air-Controller) on its wall. See [Zones and pressure](Zones-and-Pressure).
+- **Fire needs oxygen.** A furnace in a sealed room with its own air uses the oxygen up and stops. See [Fire](Fire).
+- **No dimension is airless by default.** Vacuum comes from datapacks and other mods, such as space mods. Under the Hardcore preset, the Nether's air is full of CO₂ and the End's is too thin: see [Presets](Presets).
+
+## Keys
+
+| Key | |
+|---|---|
+| **I** | Switch [internals](Suits-and-Internals#internals) on or off: breathe from your tank |
+| **B** | Switch [magnetic boots](Magnetic-Boots) on or off |
+
+Change them in Minecraft's controls.
+
+## Seeing the air
+
+Gas is invisible. To see it:
+
+- Craft an [atmos analyzer](Atmos-Analyzer). Use it on the air, a pipe or a canister.
+- Watch the [HUD](HUD-and-Sounds). Icons appear at the right of the screen when the air is getting dangerous.
+
+## Where to go next
+
+1. [Your first room](Your-First-Room): seal a room, and give it a controller, power and air.
+2. [Suits and internals](Suits-and-Internals): go out into vacuum and come back.
+3. [Devices and tools](Devices-and-Tools): everything you can build.

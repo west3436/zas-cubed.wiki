@@ -1,0 +1,1 @@
+Item and HUD pictures are taken from ZAS³'s textures, licensed [CC BY-SA 4.0](https://github.com/west3436/zas-cubed/blob/main/LICENSE-ASSETS). Many are derived from vgstation13's sprites by the vgstation13 contributors, CC BY-SA 3.0 US. Each texture's source and attribution are in [CREDITS](https://github.com/west3436/zas-cubed/blob/main/CREDITS).

@@ -1,0 +1,29 @@
+# Client configuration
+
+## `zas-client.toml`
+
+Each player's own file, in `config/`. The simulation works in kPa and K. These keys only change how this client shows values.
+
+| Key | Default | Choices |
+|---|---|---|
+| `[units] pressure` | `KPA` | `KPA`, `ATM`, `BAR`, `PSI` |
+| `[units] temperature` | `CELSIUS` | `KELVIN`, `CELSIUS`, `FAHRENHEIT` |
+
+The units apply to the [HUD](HUD-and-Sounds), device windows, item tooltips and the debug overlay. [Commands](Commands) and other server messages always report kPa and K.
+
+## Keys
+
+Both are under **Atmospherics** in Controls.
+
+| Key | Default | Does |
+|---|---|---|
+| Toggle internals | `I` | Starts or stops breathing from a tank. See [Suits and internals](Suits-and-Internals) |
+| Toggle magnetic boots | `B` | Switches the [magnetic boots](Magnetic-Boots) you wear |
+
+## `zas-common.toml`
+
+Shared by client and server, in `config/`.
+
+| Key | Default | Meaning |
+|---|---|---|
+| `worker_threads` | `1` | **Restart-only.** Simulation worker threads, 1 to 16. Read when a server, or a singleplayer world, starts |
