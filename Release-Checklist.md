@@ -4,6 +4,7 @@ What to run before each release, on the release commit. Add a row to [Results](#
 
 - **[Exploit checklist](#exploit-checklist):** no way to make gas.
 - **[Compatibility matrix](#compatibility-matrix):** ZAS³ runs beside common performance mods.
+- **[After the release](#after-the-release):** point the API check at the new release.
 
 The requirements behind them are archived: [exploit checklist](https://github.com/west3436/zas-cubed/blob/128e69fe9056e122f5cc8b095d8cca84e51592e4/docs/requirements/90-non-functional.md#nfr-012--exploit-checklist) and [compatibility matrix](https://github.com/west3436/zas-cubed/blob/128e69fe9056e122f5cc8b095d8cca84e51592e4/docs/requirements/90-non-functional.md#nfr-025--compatibility-matrix).
 
@@ -92,6 +93,18 @@ Not `-Pcompat.matrix=true`: on the dev classpath Sodium's NeoForge jar, a wrappe
 3. Build a stone room, 3 × 3 × 3 inside, stand in it, and run `/zas gas add ~ ~ ~ zas:oxygen 100`. The chat says the gas was added.
 4. Place a pipe, a canister and a vent, and open the canister's and the vent's screens.
 5. Quit to the title screen. The game keeps running with no crash.
+
+## After the release
+
+If the release has a new API version, set three lines in `gradle.properties` to it, so that builds check the API against what was just released:
+
+| Line | Set it to |
+|---|---|
+| `api_baseline_version` | The API version released, such as `0.2.0` |
+| `api_baseline_tag` | The tag of the release that has that jar, such as `v1.0.0`. Tags follow the mod's version, which can differ from the API's |
+| `api_baseline_sha256` | The line for `zas-api-<version>.jar` in the release's `SHA256SUMS.txt` |
+
+`./gradlew :zas-api:apiCompat` then downloads that jar from the release and compares.
 
 ## Results
 

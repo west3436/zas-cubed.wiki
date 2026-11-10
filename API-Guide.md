@@ -26,13 +26,13 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.github.west3436:zas-api:0.1.0-SNAPSHOT'
+    implementation 'io.github.west3436:zas-api:0.2.0-SNAPSHOT'
 
     // Nest the API with the range [your version, next major).
     jarJar('io.github.west3436:zas-api') {
         version {
-            strictly '[0.1.0-SNAPSHOT,1.0)'
-            prefer '0.1.0-SNAPSHOT'
+            strictly '[0.2.0-SNAPSHOT,1.0)'
+            prefer '0.2.0-SNAPSHOT'
         }
     }
 }

@@ -22,6 +22,7 @@
 
 ### For mod developers
 
+- **API 0.2.0.** Additions only since 0.1.0: nothing was removed or changed, and every build is checked for binary compatibility against the 0.1.0 API.
 - **Pipe parts are gas handlers** (`IGasHandler`): pipes, caps, valves, connector ports and devices' pipe faces. Another mod's pipes and machines can join a pipe network, and their fills stop at 4,500 kPa.
 - **For space mods:** `Atmospheres.preset` and `zoneTouches`, `Fires.canBurnIn`, `LocalAtmospheres`, `AmbientSeeds`, and `IInternalSupply.ITEM` and `alwaysOn()` for a suit's own oxygen. See [Working with a space mod](API-Guide#working-with-a-space-mod).
 - **Gases:** `GasProperties.isDefined(gas)`, `defined()`, `translationKey(gas)` and `name(gas)`.
