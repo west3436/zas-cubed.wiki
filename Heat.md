@@ -24,6 +24,8 @@ A zone loses or gains heat through its walls, floor and ceiling, toward whatever
 | Burning gas | A lot, quickly |
 | [Air conditioner](Air-Conditioner) | Takes up to 5 kW out |
 
+With Mekanism installed, its heat blocks exchange heat with the zone they touch: see [Mekanism](Mekanism#heat).
+
 ## Pipes
 
 Gas in pipes keeps its own temperature.

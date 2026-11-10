@@ -32,7 +32,7 @@ Hydrogen, methane and carbon monoxide burn when mixed with enough oxygen. Nitrou
 | Methane | 5 and 15 % | 810 K |
 | Carbon monoxide | 12.5 and 74 % | 882 K |
 
-The range widens in hotter gas.
+The range widens in hotter gas. With [JEI or EMI](JEI-and-EMI) installed, each fuel's burning is a page under **Gas Reactions**.
 
 A mixture that can burn lights from:
 

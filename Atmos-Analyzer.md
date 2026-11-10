@@ -55,4 +55,6 @@ It updates 4 times a second.
 | Canister | 4,560 kPa | 9,120 kPa | 13,680 kPa |
 | Gas tank | 30 atm | 40 atm | 50 atm |
 
+With [Jade](Jade) installed, looking at a pipe, canister or device shows its pressure, temperature and gases. The air still needs the analyzer.
+
 Gases are invisible. The analyzer is how you see them.

@@ -12,12 +12,12 @@ Until then:
 | Package | Holds |
 |---|---|
 | [`api`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api) | Thread annotations, `ThirdPartyFaults` |
-| [`api.atmosphere`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/atmosphere) | `Atmospheres` queries, `AtmosphereSample`, `ZoneInfo` |
+| [`api.atmosphere`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/atmosphere) | `Atmospheres` queries, `AtmosphereSample`, `ZoneInfo`, `AtmospherePreset` |
 | [`api.mutation`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/mutation) | `GasMutations`, `HeatMutations`, `ZonePins`, `BlockGeometry`, `SourceId` |
 | [`api.gas`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/gas) | `GasMixture`, `GasParcel`, `GasProperties`, `GasTags`, `StandardAir` |
-| [`api.life`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/life) | `Breathing`, `Breathability`, `Hazard`, `HazardHandlers` |
+| [`api.life`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/life) | `Breathing`, `Breathability`, `Hazard`, `HazardHandlers`, `LocalAtmospheres` |
 | [`api.capability`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/capability) | `IGasHandler`, `ILifeSupport`, `IInternalSupply`, `ISealProvider`, `SealGeometry` |
-| [`api.environment`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/environment) | `AmbientProviders`, `AmbientDefinition` |
+| [`api.environment`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/environment) | `AmbientProviders`, `AmbientSeeds`, `AmbientDefinition` |
 | [`api.fire`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/fire) | `Fires`, `Ignition` |
 | [`api.reaction`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/reaction) | `Reactions`, `ReactionType` |
 | [`api.event`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api/event) | Zone events, fire events, `HazardTickEvent`, `OpenAirGasEvent` |

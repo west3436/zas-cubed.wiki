@@ -43,7 +43,7 @@ A **file** has these fields, all optional, but it must give an atmosphere for at
 | `excluded` | boolean | `true` turns simulation off in the dimension: no zones form, but its ambient still applies to hazards. Default `false` |
 | `sealed_world_limits` | boolean | `true` makes the build height and world border gas-tight, as for a station with a ceiling. Otherwise a face past them is open to the ambient. Default `false` |
 
-**Which ambient applies:** the variant for the active preset (or the one `ambient_variant` overrides it with), else the file's top-level atmosphere. A datapack file beats anything a mod supplies from code, so a pack always has the final say. With nothing for the active preset, a mod's provider applies, or else standard air: 101.325 kPa, 293.15 K, 79 % N₂, 21 % O₂.
+**Which ambient applies:** the variant for the active preset (or the one `ambient_variant` overrides it with), else the file's top-level atmosphere. A datapack file beats anything a mod supplies from code, so a pack always has the final say. With nothing for the active preset, a mod's provider applies, then what another mod's data says of the dimension, such as [Ad Astra](Ad-Astra#planets)'s planet files, or else standard air: 101.325 kPa, 293.15 K, 79 % N₂, 21 % O₂.
 
 A file naming a gas the server doesn't define is skipped with an error, and the dimension falls back as above. Unknown fields are ignored with a warning. Ambients reload with `/reload`. Server operators can also exclude dimensions with `excluded_dimensions` in the [server config](Server-Configuration).
 

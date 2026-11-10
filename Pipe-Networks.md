@@ -10,6 +10,8 @@ Pipes carry gas between devices, away from the room air. Every connected run of 
 ## Building one
 
 - **Pipes join by themselves** on all six faces to anything that offers a connection: pipes, caps, valves, the bottom of a [connector port](Connector-Port), the pipe faces of devices, and other mods' gas storage blocks.
+- **Other mods' pipes and machines join a network** where a pipe would: any face of a pipe, the face a cap points at, a valve's ends, the bottom of a [connector port](Connector-Port) and a device's pipe faces. Not a canister or radiator pipe. Gas they push in stops at 4,500 kPa; a shut valve passes none.
+- **With Mekanism,** its tubes, tanks and machines join a network directly, and chemicals turn into gas as they cross: see [Mekanism](Mekanism#tubes-tanks-and-pipes).
 - **Colour doesn't separate pipes.** A dye colours a pipe, but differently coloured pipes still join. Leave a gap between parallel runs.
 - **Open ends leak.** A pipe with fewer than two connections leaks into the space around it. Close it with a [pipe end cap](Pipe-End-Cap).
 - **Valves split networks.** A shut [valve](Manual-Valve) makes two networks; an open one joins them.
@@ -38,4 +40,4 @@ A network's volume is the sum of its parts:
 
 ## Reading a network
 
-Use the [atmos analyzer](Atmos-Analyzer) on any pipe to read its network's pressure, temperature and gases.
+Use the [atmos analyzer](Atmos-Analyzer) on any pipe to read its network's pressure, temperature and gases. With [Jade](Jade) installed, looking at any block of a network shows the same reading.

@@ -19,6 +19,8 @@ Air is a mixture. ZAS³ tracks how much of each gas is in every room and every p
 
 For their effects on you, see [Breathing and hazards](Breathing-and-Hazards#toxic-gases). For burning, see [Fire](Fire).
 
+With [JEI or EMI](JEI-and-EMI) installed, each gas has a page with its molar mass, heat capacity and tags. With [Mekanism](Mekanism#gases-the-adapter-adds) installed there are six more gases, three of them toxic in tiny amounts.
+
 ## Pressure and partial pressure
 
 **Pressure** is how much gas is in a space. Normal air is 101.3 kPa (1 atm).

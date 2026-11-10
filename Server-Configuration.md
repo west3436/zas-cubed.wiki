@@ -6,6 +6,8 @@ ZAS³'s config files are split by who owns each setting. Data that pack makers t
 |---|---|---|
 | `zas-server.toml` | The server operator | Simulation tuning, the [preset](Presets), hazards, admin settings |
 | `zas_atmos-server.toml` | The server operator | Device power, controllers, container failure, suits, radiators |
+| `zas-mekanism-server.toml` | The server operator | The [Mekanism](Mekanism#settings) adapter. Only there with Mekanism installed |
+| `zas-adastra-server.toml` | The server operator | The [Ad Astra](Ad-Astra#oxygen-distributors) adapter's mode. Only there with Ad Astra installed |
 | `zas_atmos-startup.toml` | The installation, the same on the server and every client | Whether ZAS³ Atmospherics loads at all: see [below](#zas_atmos-startuptoml) |
 | `zas-common.toml`, `zas-client.toml` | The installation and each player | Threads, display units: see [Client configuration](Client-Configuration) |
 
@@ -25,6 +27,8 @@ NeoForge reloads a config file when it changes on disk, so edits need no restart
 | `[fire]` | The next check; for gas fires, the next atmos tick |
 | `[commands]`, `[profiling]` | At once. A client updates its command suggestions only when it rejoins or its op status changes |
 | `zas_atmos-server.toml` | Each device's next step, or the next explosion. Hardsuit slowdown within a second |
+| `zas-mekanism-server.toml` | The next time each setting is used |
+| `zas-adastra-server.toml` | Each entity's next check |
 
 **Restart-only** settings keep the value they had at startup: `[atmos] single_threaded` and the common config's `worker_threads`. In singleplayer, leaving and reloading the world counts as a restart. `zas_atmos-startup.toml` is read once when the game starts, so it needs the game itself restarted.
 
@@ -51,7 +55,7 @@ A value out of range takes its default when the file is read, with a warning in 
 | `conservation_checker` | `false` | Debug: run the invariant checker every atmos tick. `/zas checker` overrides it until the server stops |
 | `venting` | `VOLUME_AWARE` | How room size affects venting: `VOLUME_AWARE` or `FAITHFUL`. See [Venting](#venting) |
 | `delete_displaced_gas` | `false` | When a block fills a cell: `false` keeps its gas in the zone, so pressure rises; `true` deletes it, as SS13 does |
-| `sealed_zone_dissolve_seconds` | `60` | How long a sealed room's air must match the open air before its zone dissolves, in seconds. Pinned zones never dissolve |
+| `sealed_zone_dissolve_seconds` | `60` | How long a sealed room's air must match the open air before its zone dissolves, in seconds. Pinned zones never dissolve, nor does a room holding a gas at half its lowest [hazard threshold](Datapack-Life-Support#hazard-profiles) or more |
 | `enclosure_max_cells` | `102400` | The most cells a sealed space can have and still become a zone, 1 to 102,400: by default a hall 5 × 5 chunks wide and 16 blocks high. Larger spaces count as open air. A higher limit costs more worker time when large roofed spaces or caves are checked. Zones that formed under another limit stay as they are |
 
 ### `[heat]`

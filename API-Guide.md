@@ -63,6 +63,7 @@ Optional<ZoneInfo> zone = Atmospheres.zoneAt(level, pos);
 - **The state** is `ZONED`, `AMBIENT` (open air), `PAUSED` (a zone that isn't simulated just now, with its last-known state) or `UNRESOLVED` (an unloaded chunk).
 - **Points:** a block can hold several cells, as a glass pane holds two. A query at an exact point (`Vec3`) uses the cell containing it, or the nearest cell if the point is inside the block. A query at a `BlockPos` uses that block's largest cell.
 - **Without ZAS³** every point is open air at standard pressure and no zone exists.
+- **Which gases exist:** `GasProperties.isDefined(gas)` says whether the running server defines a gas id. Check it before handing a gas from another mod's data to a zone. `GasProperties.defined()` lists every gas the server defines. `translationKey(gas)` and `name(gas)` give a gas's name.
 
 ## Adding and removing gas
 
@@ -116,6 +117,8 @@ static void capabilities(RegisterCapabilitiesEvent event) {
 
 - **Parts:** the pressure range (`minPressure`, `maxPressure`), the temperature range (`minTemperature`, `maxTemperature`), `sealedBreathing` and `gasFiltering` (head slot only), `airflowResistance` (0 to 1) and `internalSupply`.
 - **Tanks:** an item holding breathable gas returns an `IInternalSupply` from `internalSupply()`: its `contents()`, its `distributionPressure()` and `draw(moles)`, which must change what `contents()` answers next. Internals look in the armor slots (chest first), the offhand, the hotbar and the entity itself, and breathe from the first that holds at least its distribution pressure.
+- **Gear with its own switch:** a supply that returns `true` from `alwaysOn()` delivers without the wearer's internals key. Give the supply only while the gear runs. If the wearer's key is on and the first supply found delivers, that one is used; otherwise the first always-on supply that delivers is.
+- **A tank without life support:** an item that only holds breathing gas, and gets its protection from [data](Datapack-Life-Support#protection) or has none, provides `IInternalSupply` for `IInternalSupply.ITEM`. Internals look for it in the same places. If the item also has an `ILifeSupport` with a supply, that supply is used.
 - **Coverage:** each slot covers a share of the body (by default head 0.3, chest 0.4, legs 0.2, feet 0.1). An entity's own life support covers all of it. See [Suits and internals](Suits-and-Internals#how-protection-adds-up).
 - **Items you can't change** can get the same parts from [protection data](Datapack-Life-Support#protection).
 - **Without ZAS³** the capabilities exist but nothing reads them.
@@ -175,10 +178,12 @@ event.registerBlockEntity(IGasHandler.BLOCK, MyBlocks.TANK_ENTITY.get(), (tank, 
 - **Transfers:** each atmos tick the pipe moves each gas toward equal concentration on both sides, as far as your handler allows. ZAS³ asks for `contents()` every atmos tick, so keep it cheap.
 - **Conservation:** gas is conserved as long as your return values are true.
 - **If it comes or goes,** call `level.invalidateCapabilities(pos)`.
+- **ZAS³'s own pipe parts provide it,** so your pipe or machine can join a pipe network: any face of a pipe, the face a cap points at, a valve's ends, the bottom of a connector port, a device's pipe faces. `contents()` is the whole network behind that face. `fill` stops at 4,500 kPa. A shut valve offers it and holds nothing. Canisters and radiator pipe don't offer it.
+- **Don't provide `IGasHandler` and Mekanism's chemical handler on the same block.** With Mekanism installed, ZAS³ gives a block that provides only one of the two the other, converting at [1 mB to 1 L](Mekanism#amounts). A block that provides both is left alone.
 
 ## Keeping a zone: pins
 
-A zone whose air matches the open air can be dissolved. To keep one for a room your block looks after, pin it. Pinning a point in a sealed room with no zone forms one there.
+A zone whose air matches the open air can be dissolved, unless it holds a gas at half its lowest hazard threshold or more. To keep one for a room your block looks after, pin it. Pinning a point in a sealed room with no zone forms one there.
 
 ```java
 SourceId owner = SourceId.of("mymod", "habitat/" + pos.getX() + "_" + pos.getY() + "_" + pos.getZ());
@@ -258,11 +263,48 @@ AmbientProviders.register(
 
 `AmbientDefinition` holds partial pressures in kPa and a temperature in K. `AmbientDefinition.vacuum(temperature)` and `standardAir(temperature)` cover the common cases.
 
-- **Who wins:** a datapack [ambient](Datapack-Ambients) for the dimension, then a provider, then standard air. Return `null` to give nothing for now.
+- **Who wins:** a datapack [ambient](Datapack-Ambients) for the dimension, then a provider, then a seed, then standard air. Return `null` to give nothing for now.
 - **Two providers for one dimension:** the higher priority wins; a tie goes to the alphabetically first mod id. ZAS³ logs a warning naming them.
 - **Timing:** called once per atmos tick of its dimension, on the server thread, even while a datapack overrides it. Don't load chunks from it.
 - **A provider answers for the whole dimension.**
 - **Without ZAS³** it's never called.
+
+**Seeding from another mod's data.** A mod that reads someone else's description of a dimension, such as a space mod's planet list, registers a seed instead of a provider. A seed is asked about every dimension and answers `null` for the ones its data doesn't cover:
+
+```java
+AmbientSeeds.register(
+        ResourceLocation.fromNamespaceAndPath("mymod", "planets"),
+        level -> {
+            MyPlanet planet = MyPlanets.of(level.dimension());
+            if (planet == null) {
+                return null;
+            }
+            return planet.hasAir()
+                    ? AmbientDefinition.standardAir(planet.kelvin())
+                    : AmbientDefinition.vacuum(planet.kelvin());
+        });
+```
+
+- **Timing:** once per atmos tick of each dimension, on the server thread.
+- **Several seeds:** asked in order of id; the first answer that isn't `null` applies.
+- **If it throws,** its last answer for the dimension stays.
+
+## Working with a space mod
+
+What an adapter between ZAS³ and another mod's oxygen system needs. The [Ad Astra](Ad-Astra) adapter in the ZAS³ repository uses exactly these.
+
+```java
+AtmospherePreset preset = Atmospheres.preset();                        // NORMAL or HARDCORE
+boolean inAZone = Atmospheres.zoneTouches(level, pos);                 // the block, or one of its six neighbours
+boolean burns = Fires.canBurnIn(Atmospheres.at(level, pos).mixture()); // enough O₂ for a flame
+```
+
+- **Is there oxygen here?** Answer the other mod's check with `Breathing.of(entity).canBreathe()`.
+- **Leave zones alone:** skip the other mod's world effects (freezing water, killing plants) where `zoneTouches` is true. It's one lookup, and safe to call per block.
+- **Their breathable areas:** register a `LocalAtmosphereProvider` with `LocalAtmospheres`. Outside zones, living things at a point it answers for are in that air as far as breathing and hazards go. Atmosphere queries still report the open air, and no gas exists there.
+- **Their planets:** register an [ambient seed](#supplying-a-dimensions-air).
+- **Their suits:** ship [protection data](Datapack-Life-Support#protection), and provide `IInternalSupply.ITEM` for the piece that holds the oxygen. Answer true from its `alwaysOn()` if the suit has no switch of its own: it's then breathed whenever the wearer's breathing is sealed, without the internals key.
+- **Without ZAS³** the preset is `NORMAL`, no zone touches anything, `canBurnIn` uses the default minimums, and providers and seeds are never asked.
 
 ## Fire
 

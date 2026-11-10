@@ -35,6 +35,7 @@ So `data/zas/zas/hazard_profile/carbon_dioxide.json` is CO₂'s. Replace a shipp
 - **Effects add up;** an effect from several thresholds takes the highest amplifier. They last a second past the next check.
 - **Damage:** a gas deals the highest damage among its thresholds that apply. Different gases add up.
 - **A threshold with nothing in it** harms nothing. The [HUD](HUD-and-Sounds) warns at it.
+- **A sealed room keeps its zone** while a gas in it and the same gas in the open air are on different sides of any threshold, or of half the lowest. Where the open air has none of the gas, that's from half the lowest threshold up. Below that, a room whose air otherwise matches the open air turns back into open air after [`sealed_zone_dissolve_seconds`](Server-Configuration), and the trace goes.
 - **A profile for a gas the server doesn't have** loads and never applies.
 
 **Effect levels:**
@@ -59,7 +60,7 @@ So `data/zas/zas/hazard_profile/carbon_dioxide.json` is CO₂'s. Replace a shipp
 | CO | 0.12 kPa (1,200 ppm) | Impaired, 0.5 HP/s |
 | CO | 1.28 kPa (12,800 ppm) | Unconscious, 2 HP/s |
 
-The other built-in gases harm only by leaving too little O₂.
+The other built-in gases harm only by leaving too little O₂. With Mekanism installed, chlorine, hydrogen chloride and sulfur dioxide have profiles too: see [Mekanism](Mekanism#toxic-gases).
 
 ## Protection
 
@@ -93,9 +94,11 @@ data/<namespace>/zas/protection/<name>.json
 | `gas_filtering` | `false` | Whether it filters the `#zas:toxic` gases out of the breath, in the head slot |
 | `airflow_resistance` | 0 | How much it resists airflow's push, 0 to 1 |
 
-How the slots add up is on [Suits and internals](Suits-and-Internals#how-protection-adds-up). An item's own code wins over data. A file naming the item wins over one naming a tag. Between files of the same kind, the first in id order wins, with a warning for the other.
+How the slots add up is on [Suits and internals](Suits-and-Internals#how-protection-adds-up). An item's own code wins over data. An item rated by data can still be a tank for internals from code: see the [API guide](API-Guide#suits-and-life-support). A file naming the item wins over one naming a tag. Between files of the same kind, the first in id order wins, with a warning for the other.
 
 **Shipped:** `vanilla_armor.json` gives every vanilla armor piece, and the turtle shell, heat protection up to 400 K. No cold or pressure protection and no seal.
+
+With [Mekanism](Mekanism#changing-it-with-a-datapack) or [Ad Astra](Ad-Astra#the-data-pack) installed, a built-in pack rates the MekaSuit, or Ad Astra's three suits.
 
 ## Damage types
 

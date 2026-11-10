@@ -35,3 +35,5 @@ The [heater](Heater)'s opposite: a battery-powered floor machine that cools the 
 | Power | 60 FE/t at full power, less below it, from its battery |
 
 Everything else is as for the [heater](Heater).
+
+A sealed room with a running Mekanism Fusion Reactor in it needs two to eight of these to stay under 360 K: see [Mekanism](Mekanism#reactors).

@@ -31,3 +31,4 @@ Placing a port under an existing canister attaches it too. Breaking the canister
 - Only canisters attach. [Portable pumps](Portable-Pump) and [scrubbers](Portable-Scrubber) have no pipe connection.
 - An empty port doesn't leak. A pipe beside the port, rather than under it, doesn't join it.
 - The [wrench](Wrench) can only remove it.
+- With [Mekanism](Mekanism#tubes-tanks-and-pipes), a pressurized tube connects to the bottom, as a pipe does.

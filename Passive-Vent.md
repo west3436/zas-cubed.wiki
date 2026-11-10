@@ -24,3 +24,5 @@ Place it with its grille facing the room. Pipe joins only its back. Use one to l
 | Acts | Only while the pressures differ by more than 0.5 kPa |
 
 It works gas by gas, so in a mixture some gases can flow each way at once. It has no window, and use does nothing. The [wrench](Wrench) turns or removes it.
+
+With [Mekanism](Mekanism#venting-on-purpose), a pressurized tube or a machine's output joins its pipe face, and what they send comes out into the room.

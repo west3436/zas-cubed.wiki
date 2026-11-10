@@ -24,7 +24,7 @@ At first, nothing you'd notice.
 - **Open air never changes.** Outside, in caves and in rooms you haven't sealed, the air is the dimension's normal air. It never runs out.
 - **A sealed room gets its own air** only when something changes it: a device adds or removes gas, a leak, or an [area air controller](Area-Air-Controller) on its wall. See [Zones and pressure](Zones-and-Pressure).
 - **Fire needs oxygen.** A furnace in a sealed room with its own air uses the oxygen up and stops. See [Fire](Fire).
-- **No dimension is airless by default.** Vacuum comes from datapacks and other mods, such as space mods. Under the Hardcore preset, the Nether's air is full of CO₂ and the End's is too thin: see [Presets](Presets).
+- **No dimension is airless by default.** Vacuum comes from datapacks and other mods, such as [Ad Astra](Ad-Astra)'s planets. Under the Hardcore preset, the Nether's air is full of CO₂ and the End's is too thin: see [Presets](Presets).
 
 ## Keys
 
@@ -41,6 +41,7 @@ Gas is invisible. To see it:
 
 - Craft an [atmos analyzer](Atmos-Analyzer). Use it on the air, a pipe or a canister.
 - Watch the [HUD](HUD-and-Sounds). Icons appear at the right of the screen when the air is getting dangerous.
+- With [JEI or EMI](JEI-and-EMI), look a gas up to see what it is and what it reacts with.
 
 ## Where to go next
 

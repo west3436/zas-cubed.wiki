@@ -31,12 +31,12 @@ data/<namespace>/zas/gas/<path>.json   →   gas id <namespace>:<path>
 
 | Field | Type | Required | Meaning |
 |---|---|---|---|
-| `name` | string | yes | Translation key of the display name |
+| `name` | string | yes | Translation key of the display name. Without a translation, the key itself shows |
 | `formula` | string | yes | The label shown in the HUD and analyzer, such as `O₂` |
 | `molar_mass` | number | yes | kg/mol, above 0 |
 | `molar_heat_capacity` | number | yes | C_v, the heat capacity at constant volume, in J/(mol·K), above 0. Give C_v, not C_p |
 | `visibility` | object | no | Leave out for an invisible gas |
-| `visibility.color` | string | in `visibility` | `"#RRGGBB"` |
+| `visibility.color` | string | in `visibility` | `"#RRGGBB"`. Also the colour of the gas's icon in [JEI and EMI](JEI-and-EMI), where a gas of your own without one is grey |
 | `visibility.density_threshold` | number | in `visibility` | Molar density in mol/L above which the gas shows, above 0 |
 | `phase` | object | no | When the substance melts, boils or sublimes, at 101.325 kPa. Stored but not used yet |
 | `phase.melting_point`, `phase.boiling_point` | number | no | K. The boiling point is above the melting point |
@@ -70,6 +70,8 @@ None of them is visible.
 
 Molar masses are sums of the CIAAW 2024 abridged standard atomic weights. Heat capacities are C_p at 298.15 K from the NIST-JANAF tables, less R. Each file cites its sources.
 
+With Mekanism installed, six more gases are defined: see [Mekanism](Mekanism#gases-the-adapter-adds). A gas a datapack adds has no Mekanism chemical until the pack [maps it onto one](Mekanism#datapack-the-chemical-map).
+
 ## Gas tags
 
 Gas tags group gases for fire, hazard and device logic, so gases that datapacks and addons add are handled once they're tagged. They use Minecraft's tag format:
@@ -97,3 +99,7 @@ They behave as Minecraft's tags do: files in several packs add up, `"replace": t
 | `#zas:toxic` | carbon monoxide, nitrous oxide | Gas masks, which filter them out of the breath, and the scrubber, which removes them and CO₂ by default |
 
 CO₂ isn't in `#zas:toxic`: it harms only at high partial pressure, which its [hazard profile](Datapack-Life-Support) covers.
+
+With [Mekanism](Mekanism#gases-the-adapter-adds) installed, `#zas:toxic` also holds chlorine, hydrogen chloride and sulfur dioxide.
+
+**Naming a tag.** Device windows and [JEI and EMI](JEI-and-EMI) show a gas tag by the translation key `gas_tag.<namespace>.<path>`, such as `gas_tag.mypack.noble` for `#mypack:noble`. Without one, the tag shows as `#mypack:noble`.

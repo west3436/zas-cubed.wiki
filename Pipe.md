@@ -13,6 +13,8 @@ Carries gas. Connected pipes and the devices on them form one [network](Pipe-Net
 ## Placing
 
 - Joins by itself, on all six faces, to anything that connects back: pipes, caps, valve ends, the bottom of a [connector port](Connector-Port), devices' pipe faces, and other mods' gas storage blocks.
+- **Other mods' pipes and machines join it too,** on any face: to them a pipe is a gas store holding its whole network. What they push in stops at 4,500 kPa, a pump's highest pressure.
+- **Mekanism's** pressurized tubes, tanks and machines join it: see [Mekanism](Mekanism#tubes-tanks-and-pipes).
 - **Open ends leak.** A pipe with fewer than two connections leaks into its block's air. Cap it with a [pipe end cap](Pipe-End-Cap), or end it on a device or a shut valve.
 - **Dye** colours it: use a dye on it, and one dye is used. Pick-block and mining keep the colour. Colours are only for looks: differently coloured pipes still join, so leave a gap between parallel runs.
 

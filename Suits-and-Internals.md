@@ -16,6 +16,8 @@ A mask alone gets you through smoke or low oxygen. Vacuum, crushing pressure, fi
 | [Magnetic boots](Magnetic-Boots) | | All (feet) | All (feet) | Stop airflow pushing you |
 | Vanilla armour | | No | Heat up to 400 K | |
 
+Other mods' gear counts too: [Mekanism](Mekanism#breathing-gear)'s scuba gear and MekaSuit, and [Ad Astra](Ad-Astra#suits)'s three suits.
+
 ## Internals
 
 Press **I** to switch internals on or off. Change the key in Minecraft's controls.
@@ -45,6 +47,8 @@ Internals look in this order and **use the first tank they find, even if it's em
 3. Hotbar, slots 1 to 9.
 
 The main inventory isn't searched. Keep spare tanks there, and take empty ones out of the slots above.
+
+**Gear that needs no internals key.** Some gear from other mods supplies you whether internals are on or off, while your breathing is sealed and it can deliver: [Mekanism](Mekanism#scuba-gear)'s scuba tank while it's switched on, and the oxygen in an [Ad Astra](Ad-Astra#suit-oxygen) suit. With internals on, the first tank found is still the one used, if it delivers.
 
 ### Breathing from a tank
 

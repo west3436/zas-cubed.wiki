@@ -28,7 +28,7 @@ The controller sets its mode every second and locks its window.
 | Siphoning | Everything | 500 L | 15 FE/t |
 | Panic | Everything | 1,000 L | 30 FE/t |
 
-A controller in Scrubbing mode always has it take **CO₂ and the toxic gases** (carbon monoxide and nitrous oxide). To pull other gases from a room, siphon with a [vent](Vent) or scrubber into a [filter](Filter).
+A controller in Scrubbing mode always has it take **CO₂ and the toxic gases** (carbon monoxide and nitrous oxide, and with [Mekanism](Mekanism#toxic-gases) also chlorine, hydrogen chloride and sulfur dioxide). To pull other gases from a room, siphon with a [vent](Vent) or scrubber into a [filter](Filter).
 
 ## The window
 

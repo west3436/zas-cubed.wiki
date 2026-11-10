@@ -173,3 +173,5 @@ Each mol of the reaction's *extent* consumes the reactants' coefficients in mol,
 - A pack replaces a shipped reaction with a file of the same id. It can't remove one except by replacing it with one whose conditions never hold.
 
 **Reaction types in code.** A mod registers one with `Reactions.registerType(id, type)` during setup, and a definition names it in `type` with its `parameters`. The definition's conditions still decide whether it runs, so `reactants`, `products`, `enthalpy`, `rate` and `incomplete_combustion` aren't allowed with it. See the [API guide](API-Guide).
+
+**In JEI and EMI.** The server sends its reactions to each player when they join and after `/reload`, and [JEI and EMI](JEI-and-EMI) show each as a page. A code type's page shows its type id and its conditions. `parameters` and `sources` stay on the server.

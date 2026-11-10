@@ -9,7 +9,7 @@ Each player's own file, in `config/`. The simulation works in kPa and K. These k
 | `[units] pressure` | `KPA` | `KPA`, `ATM`, `BAR`, `PSI` |
 | `[units] temperature` | `CELSIUS` | `KELVIN`, `CELSIUS`, `FAHRENHEIT` |
 
-The units apply to the [HUD](HUD-and-Sounds), device windows, item tooltips and the debug overlay. [Commands](Commands) and other server messages always report kPa and K.
+The units apply to the [HUD](HUD-and-Sounds), device windows, item tooltips, the debug overlay, [Jade](Jade)'s readouts and the [JEI and EMI](JEI-and-EMI) pages. [Commands](Commands) and other server messages always report kPa and K.
 
 ## Keys
 

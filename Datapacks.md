@@ -15,6 +15,7 @@ Most of what ZAS³ knows about the world is data: the gases, each dimension's op
 | Reactions | `data/<ns>/zas/reaction/<path>.json` | [Fire and reactions](Datapack-Fire-and-Reactions#reactions) |
 | Hazard profiles | `data/<ns>/zas/hazard_profile/<path>.json` | [Life support](Datapack-Life-Support) |
 | Protection | `data/<ns>/zas/protection/<path>.json` | [Life support](Datapack-Life-Support#protection) |
+| Mekanism chemical map | `data/<ns>/zas/mekanism_chemical/<path>.json` | [Mekanism](Mekanism#datapack-the-chemical-map) |
 | Block, item and entity tags | `data/zas/tags/...` | [Tags](Datapack-Tags) |
 | Recipes | `data/zas_atmos/recipe/<item>.json` | [Recipes](#recipes) below |
 
@@ -38,6 +39,8 @@ Every recipe of the device mod is an ordinary crafting recipe in `data/zas_atmos
 Each shipped recipe loads only once every `zas_atmos` item it names exists. The recipes themselves are on each item's page, and on [Crafting](Crafting).
 
 The device mod's recipes, loot tables and tags come in a built-in datapack, **ZAS³ Atmospherics**. It's always on and sits below every other pack, so any datapack overrides it. With ZAS³ Atmospherics turned off in [`zas_atmos-startup.toml`](Server-Configuration#zas_atmos-startuptoml), it isn't loaded.
+
+With Mekanism or Ad Astra installed there is one more for each: **ZAS³ Mekanism** (the chemical map, six gases, their hazards and the MekaSuit's protection) and **ZAS³ Ad Astra** (suit ratings and a mob tag). See [Mekanism](Mekanism#datapack-the-chemical-map) and [Ad Astra](Ad-Astra#the-data-pack).
 
 ## Invalid files
 

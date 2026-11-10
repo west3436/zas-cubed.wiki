@@ -45,6 +45,9 @@ A mob in the tag doesn't spawn naturally where the air would kill it, such as a 
 
 Pressure and temperature harm every living entity, breathing or not, except these: the wither, the ender dragon, the iron golem and the snow golem. An immune entity still breathes if it's a breather. Creative and spectator players are spared every hazard.
 
+- **With [Mekanism](Mekanism#damage) installed,** also `mekanism:robit`.
+- **With [Ad Astra](Ad-Astra#mobs) installed,** also every mob in its `#ad_astra:lives_without_oxygen` and `#ad_astra:can_survive_in_space` tags.
+
 ### Airflow classes
 
 Airflow moves an entity once the pressure difference at a nearby opening reaches its class's threshold, set in the [server config](Server-Configuration)'s `[airflow]`. Tags are checked in this order:

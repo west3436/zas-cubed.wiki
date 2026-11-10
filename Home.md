@@ -19,6 +19,7 @@ Sealed rooms hold real air: oxygen, nitrogen, CO₂ and more, at a pressure and 
 - How the air works: [zones and pressure](Zones-and-Pressure), [gases](Gases), [heat](Heat), [fire](Fire), [airflow](Airflow)
 - Staying alive: [breathing and hazards](Breathing-and-Hazards), [suits and internals](Suits-and-Internals), [gas tanks](Gas-Tanks), [HUD and sounds](HUD-and-Sounds)
 - [Power](Power)
+- With other mods: [Mekanism](Mekanism), [Ad Astra](Ad-Astra), [Jade](Jade), [JEI and EMI](JEI-and-EMI)
 
 ## Server owners and pack makers
 
@@ -26,6 +27,7 @@ Sealed rooms hold real air: oxygen, nitrogen, CO₂ and more, at a pressure and 
 - [Server configuration](Server-Configuration) and [client configuration](Client-Configuration)
 - [Commands](Commands)
 - [Datapacks](Datapacks): gases, open air, fire, hazards, protection, heat and tags
+- Adapters for other mods: [Mekanism](Mekanism#settings) (settings, chemical map) and [Ad Astra](Ad-Astra#oxygen-distributors) (mode, data pack)
 
 ## Mod developers
 

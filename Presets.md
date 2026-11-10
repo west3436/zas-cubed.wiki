@@ -12,6 +12,8 @@ The atmosphere preset is **Normal** or **Hardcore**. It sets the defaults of a f
 | `leaf_photosynthesis_rate` | `0.0625` | `0.03125` | The same for a leaf block |
 | `container_explosions_break_blocks` | `false` | `true` | Whether [tank](Gas-Tanks) and [canister](Canister) explosions break blocks. They hurt entities either way |
 
+With Ad Astra installed, the preset also picks the [adapter's mode](Ad-Astra#oxygen-distributors): Cooperative under Normal, Authoritative under Hardcore.
+
 **What forms zones under both presets:** gas added to an enclosed room by a device, a leak or a command, and a breach of an existing zone. Hardcore adds combustion and planting on top. A trigger counts when it happens: a fire appearing, a block being lit, a plant being placed. Growing, going out and switching the preset don't count, so fires and plants already in place need relighting or replanting.
 
 ## Choosing the preset

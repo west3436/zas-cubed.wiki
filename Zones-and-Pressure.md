@@ -59,7 +59,7 @@ Opening and closing doors never rebuilds zones, so it costs nothing.
 A zone ends when its air matches the open air:
 
 - A zone open to the outside ends as soon as it's close enough.
-- A sealed zone ends after its air has matched for 60 seconds, unless an area air controller holds it.
+- A sealed zone ends after its air has matched for 60 seconds, unless an area air controller holds it or it holds a gas at half its lowest [hazard threshold](Datapack-Life-Support#hazard-profiles) or more. So a room with a harmful trace of carbon monoxide stays a zone, with its gas.
 
 ## Venting
 
@@ -89,7 +89,7 @@ Each dimension has fixed open air. It never changes, however much gas a room ven
 | Nether | Air, 101.3 kPa, 40 °C | Hot, CO₂-rich: 12 kPa CO₂, 340 K. Enough CO₂ to incapacitate |
 | End | Air, 101.3 kPa, 20 °C | Thin and cold: 40 kPa, 263 K. Too little O₂ to breathe or burn |
 
-**No dimension is vacuum by default.** A breach equalises toward normal air. Pack makers and other mods can add vacuum dimensions: see [Datapack: ambients](Datapack-Ambients).
+**No dimension is vacuum by default.** A breach equalises toward normal air. Pack makers and other mods can add vacuum dimensions: see [Datapack: ambients](Datapack-Ambients). With [Ad Astra](Ad-Astra#planets) installed, its airless planets are vacuum.
 
 ## Reading the air
 

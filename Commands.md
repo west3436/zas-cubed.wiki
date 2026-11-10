@@ -227,7 +227,7 @@ These only read. They show what breathing and the hazards make of an entity, so 
 
 | Command | Reports |
 |---|---|
-| `/zas life [<targets>]` | For each living target, or yourself: whether it can breathe, why, and what it breathes from; the hazards that harm it and what protects it; the pressure and temperature at its eyes, the pressure its protection lets through, and the damage per second of each hazard; its health and air |
+| `/zas life [<targets>]` | For each living target, or yourself: whether it can breathe, why, and what it breathes from; the hazards that harm it and what protects it; the pressure and temperature at its eyes, the pressure its protection lets through, and the damage per second of each hazard; its health and air. In another mod's breathable area, such as an Ad Astra oxygen distributor's, the pressure, temperature and damage are that area's, and the line says `local` |
 | `/zas hazards` | The comfort band and each hazard's switch and scale in your dimension, marking those a dimension override sets |
 
 A zombie in a pumped-down room:

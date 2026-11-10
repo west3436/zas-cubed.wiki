@@ -60,6 +60,12 @@
 - [Magnetic boots](Magnetic-Boots)
 - [Bike horn](Bike-Horn)
 
+**Other mods**
+- [Mekanism](Mekanism)
+- [Ad Astra](Ad-Astra)
+- [Jade](Jade)
+- [JEI and EMI](JEI-and-EMI)
+
 **Servers and packs**
 - [Presets](Presets)
 - [Server configuration](Server-Configuration)

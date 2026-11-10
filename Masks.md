@@ -16,6 +16,8 @@ Worn on the head. Both **seal your breathing**, so [internals](Suits-and-Interna
 
 The gas mask doesn't filter CO₂ and doesn't add oxygen. In a room short of O₂ or full of CO₂, you need internals.
 
+With [Mekanism](Mekanism#toxic-gases) installed, the gas mask also filters chlorine, hydrogen chloride and sulfur dioxide.
+
 ## Recipes
 
 ### Breath mask

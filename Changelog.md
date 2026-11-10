@@ -1,5 +1,29 @@
 # Changelog
 
+## Unreleased
+
+### Other mods
+
+- **Mekanism, 10.7.15 and newer: chemicals as gases.** Oxygen, hydrogen, water vapour, steam, chlorine, hydrogen chloride, sulfur dioxide, ethene, deuterium, tritium and fusion fuel are ZAS³ gases, at 1 mB to 1 L. The map is a datapack format. See [Mekanism](Mekanism).
+- **Mekanism: tubes, tanks and pipes.** Pressurized tubes, tanks and machines connect straight to pipes, with no block in between. Chemicals enter a pipe up to 4,500 kPa; gas leaves a pipe only while it is at least 99 % one gas. Nitrogen, carbon dioxide, nitrous oxide, carbon monoxide and methane are Mekanism chemicals, so its tanks and tubes hold every gas ZAS³ ships. See [Mekanism](Mekanism#tubes-tanks-and-pipes).
+- **Mekanism: venting.** Gas that Mekanism deletes is released into the room: chemical tanks, electrolytic separators and industrial turbines set to dump, dump buttons, gauge droppers and broken tubes. Capped at 20,000 mB a second from each source. Chlorine, hydrogen chloride and sulfur dioxide harm in tiny amounts: vent those outdoors. To vent on purpose, put a passive vent on a pressurized tube or against a machine's output. See [Mekanism](Mekanism#venting).
+- **Mekanism: breathing gear.** A running Scuba Mask and Scuba Tank supply oxygen anywhere and filter toxic gases, at Mekanism's own 1 mB a tick; a whole MekaSuit protects against every pressure and temperature; the Inhalation Purification Unit filters toxic gases. See [Mekanism](Mekanism#breathing-gear).
+- **Mekanism: heat.** Mekanism's heat blocks (heaters, conductors, boilers, reactor ports and the rest) exchange heat with the room they stand in, at 10 W/K a face and at most 50 kW a block or multiblock by default. A running Fusion Reactor makes a sealed room deadly in about 10 to 15 minutes unless it is cooled. See [Mekanism](Mekanism#heat).
+- **Ad Astra, 1.16.26 and later 1.16 versions.** Planets have real vacuum or air, a pressurised room is breathable without an oxygen distributor, Ad Astra's suits protect and their oxygen is breathed without the internals key, and Ad Astra's own oxygen and temperature damage gives way to ZAS³'s. See [Ad Astra](Ad-Astra).
+- **Jade, 15.1.6 and newer 15.x.** Looking at a pipe, canister, tank holder or device shows its pressure, temperature and gases, in your units. See [Jade](Jade).
+- **JEI and EMI.** With either installed, every gas and every gas reaction has a page in the recipe viewer, and a gas's uses and recipes list the reactions that take and make it. See [JEI and EMI](JEI-and-EMI).
+
+### Fixes
+
+- A sealed room holding a harmful trace of gas, such as carbon monoxide, no longer turns back into open air a minute after everyone leaves.
+- In another mod's breathable area, such as an Ad Astra oxygen distributor's, `/zas life` reported the open air's pressure, temperature and damage instead of the area's, and a creative player holding an analyzer saw the open air's pressure and temperature on the HUD beside the area's oxygen.
+
+### For mod developers
+
+- **Pipe parts are gas handlers** (`IGasHandler`): pipes, caps, valves, connector ports and devices' pipe faces. Another mod's pipes and machines can join a pipe network, and their fills stop at 4,500 kPa.
+- **For space mods:** `Atmospheres.preset` and `zoneTouches`, `Fires.canBurnIn`, `LocalAtmospheres`, `AmbientSeeds`, and `IInternalSupply.ITEM` and `alwaysOn()` for a suit's own oxygen. See [Working with a space mod](API-Guide#working-with-a-space-mod).
+- **Gases:** `GasProperties.isDefined(gas)`, `defined()`, `translationKey(gas)` and `name(gas)`.
+
 ## 0.1.0 (beta)
 
 The first release, a public beta on [GitHub Releases](https://github.com/west3436/zas-cubed/releases). Everything below is new.

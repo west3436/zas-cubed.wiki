@@ -19,9 +19,11 @@ F1 hides it with the rest of the HUD. There's no key or setting to turn it off.
 | Heat | <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/hud/temperature_hot_warning.png" width="32" height="32" alt=""> <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/hud/temperature_hot_danger.png" width="32" height="32" alt=""> | Above 340 K | Above 360 K |
 | Toxins | <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/hud/toxins.png" width="32" height="32" alt=""> | A gas's first threshold | A threshold that disables or hurts |
 
-Readings are what reaches you through your suit and mask. Holding the analyzer shows all four, with safe ones in white.
+Readings are what reaches you through your suit and mask. In another mod's breathable area, such as an [Ad Astra](Ad-Astra#oxygen-distributors) oxygen distributor's, they are that area's air. Holding the analyzer shows all four, with safe ones in white.
 
 Above the icons, an **internals row** shows whether [internals](Suits-and-Internals#internals) are off <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/hud/internals_off.png" width="32" height="32" alt="">, on <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/hud/internals_on.png" width="32" height="32" alt=""> or failing <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/hud/internals_failing.png" width="32" height="32" alt="">, and the tank's pressure.
+
+The row also reads on while you breathe from another mod's gear that needs no internals key: [Mekanism](Mekanism#scuba-gear)'s scuba gear or an [Ad Astra](Ad-Astra#suit-oxygen) suit.
 
 The HUD updates up to 4 times a second. Units follow your [client config](Client-Configuration).
 

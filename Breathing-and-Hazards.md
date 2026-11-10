@@ -44,6 +44,8 @@ Measured as partial pressure in the breath.
 
 A [gas mask](Masks) filters CO and N₂O. Nothing filters CO₂: get out, or breathe from a tank.
 
+With Mekanism installed, chlorine, hydrogen chloride and sulfur dioxide are toxic too, in far smaller amounts, and a gas mask filters them: see [Mekanism](Mekanism#toxic-gases).
+
 ## Pressure
 
 | Pressure you feel | Effect |

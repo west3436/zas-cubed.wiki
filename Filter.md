@@ -55,3 +55,4 @@ The list shows nitrogen, oxygen, the gases in the shipped tags, whatever is in t
 
 - **The target applies to both outlets.** When either one reaches it, the whole filter stops ("Filtered at target" or "At target"). Keep both outlets drained, for example into canisters.
 - Broken, a mirrored filter drops as a mirrored filter.
+- With [Mekanism](Mekanism#what-crosses), a filter is how one gas of a mixture gets into a Mekanism tank: only a nearly pure gas leaves a pipe for one.
