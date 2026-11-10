@@ -43,7 +43,7 @@ A block seals a face when its solid parts cover that face.
 A door is a boundary between zones.
 
 - **Closed,** it seals.
-- **Open,** gas flows through it, but the zones stay separate. Once their air is equal, they share it as one.
+- **Open,** gas flows through it, but the zones stay separate. Once their air is equal, they share it as one. A harmful trace of gas on one side isn't equal: it spreads through the door until the two rooms are alike.
 
 Opening and closing doors never rebuilds zones, so it costs nothing.
 
@@ -58,7 +58,7 @@ Opening and closing doors never rebuilds zones, so it costs nothing.
 
 A zone ends when its air matches the open air:
 
-- A zone open to the outside ends as soon as it's close enough.
+- A zone open to the outside ends as soon as it's close enough. A gas at half its lowest [hazard threshold](Datapack-Life-Support#hazard-profiles) or more isn't close enough: the room goes on [venting](#venting) until the gas is under that. With [Mekanism](Mekanism#toxic-gases)'s chlorine at the level that knocks a player out, that takes about 4 minutes for a 27-block room through one opening, and about 30 for 216 blocks.
 - A sealed zone ends after its air has matched for 60 seconds, unless an area air controller holds it or it holds a gas at half its lowest [hazard threshold](Datapack-Life-Support#hazard-profiles) or more. So a room with a harmful trace of carbon monoxide stays a zone, with its gas.
 
 ## Venting

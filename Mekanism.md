@@ -219,6 +219,8 @@ Three of the added gases harm, measured as partial pressure in the breath.
 
 These are tiny amounts: 1 mB of chlorine let into a sealed 27-block room is 0.004 kPa. A [gas mask](Masks), running scuba gear or an Inhalation Purification Unit keeps all three out. The numbers are [hazard profiles](Datapack-Life-Support#hazard-profiles) in the built-in datapack, so a datapack can change them.
 
+A room keeps a harmful trace. Opening a wall vents it over minutes, not at once, and it spreads through open doors to the rooms next door: see [Zones and pressure](Zones-and-Pressure#changes).
+
 ## Breathing gear
 
 | Gear | Breathing | Pressure | Temperature | Notes |

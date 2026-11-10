@@ -16,6 +16,8 @@
 ### Fixes
 
 - A sealed room holding a harmful trace of gas, such as carbon monoxide, no longer turns back into open air a minute after everyone leaves.
+- A room holding a harmful trace of gas no longer turns into open air the moment a wall is opened. It stays a zone and vents the gas at the ordinary rate, until the gas is under half its lowest hazard threshold.
+- A harmful trace of gas now spreads through an open door to the room next door, until the two rooms are alike. Before, it stayed on its side.
 - In another mod's breathable area, such as an Ad Astra oxygen distributor's, `/zas life` reported the open air's pressure, temperature and damage instead of the area's, and a creative player holding an analyzer saw the open air's pressure and temperature on the HUD beside the area's oxygen.
 
 ### For mod developers

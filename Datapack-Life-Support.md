@@ -35,7 +35,8 @@ So `data/zas/zas/hazard_profile/carbon_dioxide.json` is CO₂'s. Replace a shipp
 - **Effects add up;** an effect from several thresholds takes the highest amplifier. They last a second past the next check.
 - **Damage:** a gas deals the highest damage among its thresholds that apply. Different gases add up.
 - **A threshold with nothing in it** harms nothing. The [HUD](HUD-and-Sounds) warns at it.
-- **A sealed room keeps its zone** while a gas in it and the same gas in the open air are on different sides of any threshold, or of half the lowest. Where the open air has none of the gas, that's from half the lowest threshold up. Below that, a room whose air otherwise matches the open air turns back into open air after [`sealed_zone_dissolve_seconds`](Server-Configuration), and the trace goes.
+- **A room keeps its zone** while a gas in it and the same gas in the open air are on different sides of any threshold, or of half the lowest, and more than 5 % apart. Where the open air has none of the gas, that's from half the lowest threshold up. Below that, a sealed room whose air otherwise matches the open air turns back into open air after [`sealed_zone_dissolve_seconds`](Server-Configuration), and the trace goes. An opened room [vents](Zones-and-Pressure#venting) down to that first.
+- **Rooms joined by an open door share a gas** while they are on different sides of any of those levels and more than 5 % apart.
 - **A profile for a gas the server doesn't have** loads and never applies.
 
 **Effect levels:**
