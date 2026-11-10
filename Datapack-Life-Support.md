@@ -32,7 +32,7 @@ So `data/zas/zas/hazard_profile/carbon_dioxide.json` is CO₂'s. Replace a shipp
 | `damage` | number | no | HP per second while it applies. Default 0 |
 
 - **At each breath check** (every 2 s by default), every threshold the gas reaches, and has reached for its duration, applies. The duration starts again once the gas drops below.
-- **Effects add up;** an effect from several thresholds takes the highest amplifier. They last a second past the next check.
+- **Effects add up;** an effect from several thresholds takes the highest amplifier. They last a second past the next check. Nausea lasts three seconds more than that and Blindness one more, which the game needs to show them in full.
 - **Damage:** a gas deals the highest damage among its thresholds that apply. Different gases add up.
 - **A threshold with nothing in it** harms nothing. The [HUD](HUD-and-Sounds) warns at it.
 - **A room keeps its zone** while a gas in it and the same gas in the open air are on different sides of any threshold, or of half the lowest, and more than 5 % apart. Where the open air has none of the gas, that's from half the lowest threshold up. Below that, a sealed room whose air otherwise matches the open air turns back into open air after [`sealed_zone_dissolve_seconds`](Server-Configuration), and the trace goes. An opened room [vents](Zones-and-Pressure#venting) down to that first.
