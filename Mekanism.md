@@ -197,6 +197,8 @@ Six gases exist only while Mekanism is installed. None is visible.
 | `zas:deuterium` | D₂ | 0.004028 | 20.88 | |
 | `zas:tritium` | T₂ | 0.006032 | 20.79 | |
 
+In the analyzer and the other windows each has the colour of its Mekanism chemical.
+
 Gas masks filter the toxic ones, and scrubbers remove them. They harm: see [Toxic gases](#toxic-gases).
 
 If Mekanism is removed, worlds holding these gases still load; the gas is dropped as for any [removed gas](Datapack-Gases).
