@@ -24,6 +24,8 @@ A handheld scanner. It reads the gas in the air, a pipe, a canister or a tank: p
 | Any other block | The air in the block in front of the face you clicked |
 | Anything, with a gas tank in your other hand | The tank. The window opens on its Tank tab |
 
+Outside a zone, in a place another mod keeps breathable, such as an [Ad Astra](Ad-Astra#oxygen-distributors) oxygen distributor's area, it reads that air, as the HUD does.
+
 The window closes if you walk more than 4 blocks beyond your reach from what it reads.
 
 **Just holding it** shows the [HUD](HUD-and-Sounds) with all four readings (pressure, oxygen, temperature, toxins), even when they're safe.
@@ -33,7 +35,7 @@ The window closes if you walk more than 4 blocks beyond your reach from what it 
 | | |
 |---|---|
 | Gauge | A dial with the target's safe range and its danger bands |
-| Target | "Zone N", "Zone N, paused", "Open air" or "Unresolved". See [Zones and pressure](Zones-and-Pressure) |
+| Target | "Zone N", "Zone N, paused", "Open air", "Local air" or "Unresolved". "Local air" is another mod's air for the place. See [Zones and pressure](Zones-and-Pressure) |
 | Pressure, Temperature | In the units you chose in the [client config](Client-Configuration) |
 | Gas bar | Each gas's share of the mixture, in colour |
 | Gas list | Each gas's share and partial pressure. A trace, under 0.1 % or under 0.1 of your pressure unit, has two significant figures: `0.00089%`, `0.00091 kPa` |

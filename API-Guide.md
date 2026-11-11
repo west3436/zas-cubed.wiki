@@ -301,7 +301,7 @@ boolean burns = Fires.canBurnIn(Atmospheres.at(level, pos).mixture()); // enough
 
 - **Is there oxygen here?** Answer the other mod's check with `Breathing.of(entity).canBreathe()`.
 - **Leave zones alone:** skip the other mod's world effects (freezing water, killing plants) where `zoneTouches` is true. It's one lookup, and safe to call per block.
-- **Their breathable areas:** register a `LocalAtmosphereProvider` with `LocalAtmospheres`. Outside zones, living things at a point it answers for are in that air as far as breathing and hazards go. Atmosphere queries still report the open air, and no gas exists there.
+- **Their breathable areas:** register a `LocalAtmosphereProvider` with `LocalAtmospheres`. Outside zones, living things at a point it answers for are in that air as far as breathing and hazards go. Atmosphere queries still report the open air, and no gas exists there. To show a player the air at a point there, ask `LocalAtmospheres.at(level, point)` beside the atmosphere query: it is null wherever the atmosphere itself applies.
 - **Their planets:** register an [ambient seed](#supplying-a-dimensions-air).
 - **Their suits:** ship [protection data](Datapack-Life-Support#protection), and provide `IInternalSupply.ITEM` for the piece that holds the oxygen. Answer true from its `alwaysOn()` if the suit has no switch of its own: it's then breathed whenever the wearer's breathing is sealed, without the internals key.
 - **Without ZAS³** the preset is `NORMAL`, no zone touches anything, `canBurnIn` uses the default minimums, and providers and seeds are never asked.

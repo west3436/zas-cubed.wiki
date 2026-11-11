@@ -50,7 +50,7 @@ The adapter has two modes for the areas Ad Astra's oxygen distributors fill:
 
 - **Default:** Cooperative under the Normal preset, Authoritative under Hardcore.
 - **Inside a zone the zone's air counts,** in both modes.
-- **A distributor adds no gas.** An [analyzer](Atmos-Analyzer) used on the air there still reads the planet's open air. The [HUD](HUD-and-Sounds) and [`/zas life`](Commands#life-support) show the air you count as being in.
+- **A distributor adds no gas.** The [HUD](HUD-and-Sounds), an [analyzer](Atmos-Analyzer) and [`/zas life`](Commands#life-support) show the air you count as being in; the analyzer's Target row says "Local air". `/zas at` still reads the planet's open air.
 
 Set the mode in `zas-adastra-server.toml`, a [server config](Server-Configuration): `config/`, or `<world>/serverconfig/` for one world. The file exists only with Ad Astra installed.
 
