@@ -19,6 +19,10 @@
 - A room holding a harmful trace of gas no longer turns into open air the moment a wall is opened. It stays a zone and vents the gas at the ordinary rate, until the gas is under half its lowest hazard threshold.
 - A harmful trace of gas now spreads through an open door to the room next door, until the two rooms are alike. Before, it stayed on its side.
 - In another mod's breathable area, such as an Ad Astra oxygen distributor's, `/zas life` reported the open air's pressure, temperature and damage instead of the area's, and a creative player holding an analyzer saw the open air's pressure and temperature on the HUD beside the area's oxygen.
+- `/zas life` listed toxic gas and too little oxygen as hazards with no damage beside them. Its damage line now has both.
+- Nausea from a gas showed its icon and never wobbled the view. It does now, and Blindness from a gas no longer lets the room flash through.
+- Switching internals on or off took effect at the next breath check, up to 2 seconds later. It now takes effect on the next tick.
+- A toxic gas that harms at a small amount, such as chlorine, read `0.0 kPa` on the HUD while it hurt. A warning or danger reading under 0.1 of your pressure unit now has two significant figures, and so has a trace in the analyzer's list.
 
 ### For mod developers
 
@@ -26,6 +30,7 @@
 - **Pipe parts are gas handlers** (`IGasHandler`): pipes, caps, valves, connector ports and devices' pipe faces. Another mod's pipes and machines can join a pipe network, and their fills stop at 4,500 kPa.
 - **For space mods:** `Atmospheres.preset` and `zoneTouches`, `Fires.canBurnIn`, `LocalAtmospheres`, `AmbientSeeds`, and `IInternalSupply.ITEM` and `alwaysOn()` for a suit's own oxygen. See [Working with a space mod](API-Guide#working-with-a-space-mod).
 - **Gases:** `GasProperties.isDefined(gas)`, `defined()`, `translationKey(gas)` and `name(gas)`.
+- **Readings:** `DisplayUnits.reading(value, decimals)` writes a number as the HUD and the analyzer do, keeping two significant figures of a trace.
 
 ## 0.1.0 (beta)
 
