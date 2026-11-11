@@ -167,7 +167,7 @@ HazardHandlers.register(
 
 ## Blocks that store gas
 
-A block that stores gas provides `IGasHandler`, so pipes can fill and drain it. The context is the face asked about, or null.
+A block that stores gas provides `IGasHandler`, so pipes can fill and drain it. The context is the face asked about, or null. The analyzer reads a block that provides it: the handler on the face used, or else the one for no face. Answer for no face if every side should read the block; that handler can refuse every fill and drain.
 
 ```java
 event.registerBlockEntity(IGasHandler.BLOCK, MyBlocks.TANK_ENTITY.get(), (tank, side) -> tank);

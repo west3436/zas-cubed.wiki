@@ -24,11 +24,12 @@
 - Switching internals on or off took effect at the next breath check, up to 2 seconds later. It now takes effect on the next tick.
 - A toxic gas that harms at a small amount, such as chlorine, read `0.0 kPa` on the HUD while it hurt. A warning or danger reading under 0.1 of your pressure unit now has two significant figures, and so has a trace in the analyzer's list.
 - In another mod's breathable area, such as an Ad Astra oxygen distributor's, the analyzer read the open air, 0 kPa on the Moon, while the HUD showed the area's. It now reads the area's air and says "Local air".
+- An analyzer used on a Mekanism chemical tank read the room's air. It now reads the tank, and any other mod's block that provides the gas-handler capability.
 
 ### For mod developers
 
 - **API 0.2.0.** Additions only since 0.1.0: nothing was removed or changed, and every build is checked for binary compatibility against the 0.1.0 API.
-- **Pipe parts are gas handlers** (`IGasHandler`): pipes, caps, valves, connector ports and devices' pipe faces. Another mod's pipes and machines can join a pipe network, and their fills stop at 4,500 kPa.
+- **Pipe parts are gas handlers** (`IGasHandler`): pipes, caps, valves, connector ports and devices' pipe faces. Another mod's pipes and machines can join a pipe network, and their fills stop at 4,500 kPa. The analyzer reads any block that provides the capability, on the face used or for no face.
 - **For space mods:** `Atmospheres.preset` and `zoneTouches`, `Fires.canBurnIn`, `LocalAtmospheres` and its `at(level, point)`, `AmbientSeeds`, and `IInternalSupply.ITEM` and `alwaysOn()` for a suit's own oxygen. See [Working with a space mod](API-Guide#working-with-a-space-mod).
 - **Gases:** `GasProperties.isDefined(gas)`, `defined()`, `translationKey(gas)` and `name(gas)`.
 - **Readings:** `DisplayUnits.reading(value, decimals)` writes a number as the HUD and the analyzer do, keeping two significant figures of a trace.

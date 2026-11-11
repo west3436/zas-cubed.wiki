@@ -99,6 +99,7 @@ Not a [canister](Canister) or [radiator pipe](Radiator-Pipe): put a pipe or a co
 - **Sides are Mekanism's.** A pipe fills a tank only through a side set to input, and draws only from a side set to output. A newly placed chemical tank gives at its front and takes on its other five sides.
 - **Ejecting** tanks and machines push into the pipe as well, up to 4,500 kPa. Turn auto-eject off in the side configuration to have the pipe draw only down to level.
 - A pipe joins every side that has a chemical tank, as a tube does, even one no gas can go into. Nothing moves there, and the pipe's end is closed.
+- **An [analyzer](Atmos-Analyzer) used on a tank reads the tank,** on any side: a full one at 101.3 kPa, a half-full one at 50.7. A tank of a chemical that isn't a gas, and a tube, read the air in front of them.
 
 ### Radioactive chemicals
 

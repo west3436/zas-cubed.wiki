@@ -21,6 +21,7 @@ A handheld scanner. It reads the gas in the air, a pipe, a canister or a tank: p
 | A pipe | That pipe's network |
 | A pump, filter or mixer | The network of the port you clicked, or the nearest port |
 | A canister | The canister's gas |
+| Another mod's tank or machine that holds gas, such as a [Mekanism](Mekanism#tanks-and-machines) chemical tank | What it holds |
 | Any other block | The air in the block in front of the face you clicked |
 | Anything, with a gas tank in your other hand | The tank. The window opens on its Tank tab |
 
@@ -56,6 +57,8 @@ It updates 4 times a second.
 | Pipe network | 5,066 kPa | 10,132.5 kPa | 12,666 kPa |
 | Canister | 4,560 kPa | 9,120 kPa | 13,680 kPa |
 | Gas tank | 30 atm | 40 atm | 50 atm |
+
+Another mod's tank has no bands: its dial runs to one atmosphere, which is a full Mekanism tank.
 
 With [Jade](Jade) installed, looking at a pipe, canister or device shows its pressure, temperature and gases. The air still needs the analyzer.
 
