@@ -362,6 +362,8 @@ The API's values are always in kPa and K. `DisplayUnits` converts what you show 
 String shown = String.format("%.1f %s", DisplayUnits.pressure(kpa), DisplayUnits.pressureSymbol());
 ```
 
+`DisplayUnits.reading(value, decimals)` gives a reading's digits as the HUD and the analyzer write them: a trace, above zero and under 0.1, keeps two significant figures, so a little of a gas doesn't read as none.
+
 Without ZAS³, and on a server, the answers are in kPa and °C.
 
 ## If your code throws

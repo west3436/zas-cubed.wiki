@@ -36,7 +36,7 @@ The window closes if you walk more than 4 blocks beyond your reach from what it 
 | Target | "Zone N", "Zone N, paused", "Open air" or "Unresolved". See [Zones and pressure](Zones-and-Pressure) |
 | Pressure, Temperature | In the units you chose in the [client config](Client-Configuration) |
 | Gas bar | Each gas's share of the mixture, in colour |
-| Gas list | Each gas's share and partial pressure |
+| Gas list | Each gas's share and partial pressure. A trace, under 0.1 % or under 0.1 of your pressure unit, has two significant figures: `0.00089%`, `0.00091 kPa` |
 
 It updates 4 times a second.
 
