@@ -18,6 +18,8 @@ The gas mask doesn't filter COâ‚‚ and doesn't add oxygen. In a room short of Oâ‚
 
 With [Mekanism](Mekanism#toxic-gases) installed, the gas mask also filters chlorine, hydrogen chloride and sulfur dioxide.
 
+With [Curios or Accessories](Curios-and-Accessories#masks) installed, a mask also works from Curios' head slot or Accessories' face slot.
+
 ## Recipes
 
 ### Breath mask

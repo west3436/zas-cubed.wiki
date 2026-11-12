@@ -63,6 +63,8 @@ So `data/zas/zas/hazard_profile/carbon_dioxide.json` is CO₂'s. Replace a shipp
 
 The other built-in gases harm only by leaving too little O₂. With Mekanism installed, chlorine, hydrogen chloride and sulfur dioxide have profiles too: see [Mekanism](Mekanism#toxic-gases).
 
+A hazard that needs code, such as a dose that builds up, is a hazard handler: from a mod through the [API](API-Guide#a-hazard-of-your-own), or from a pack's script with [KubeJS](KubeJS#a-hazard-of-your-own).
+
 ## Protection
 
 Worn items can protect against pressure and temperature, seal the breathing for internals, filter toxic gas and resist airflow. An item gets this from its own code or, without that, from protection data:

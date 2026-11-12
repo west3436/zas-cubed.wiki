@@ -21,6 +21,10 @@ Turns and removes pipe parts.
 
 It works on [pipes](Pipe), [end caps](Pipe-End-Cap), [valves](Manual-Valve), [connector ports](Connector-Port), [vents](Vent), [passive vents](Passive-Vent), [scrubbers](Scrubber), [pumps](Pressure-Pump), [filters](Filter), [mixers](Mixer), [radiator pipes](Radiator-Pipe), [radiator adaptors](Radiator-Adaptor), [heat exchangers](Heat-Exchanger) and the [water electrolyzer](Water-Electrolyzer). It doesn't work on [canisters](Canister) or portable machines.
 
+*Not in 1.0.0. Arrives with the next release.*
+
+On a [pipe in a station wall](Station-Walls-and-Glass#pipes-through-walls), sneak and use takes the pipe out and leaves the wall. The pipe and its gas come out of the face you clicked, and the pressure limit below is measured against the air on that side.
+
 The wrench acts before the block does, so using it on a part never opens its window.
 
 ## Turning

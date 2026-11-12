@@ -28,6 +28,8 @@ Most of what ZAS³ knows about the world is data: the gases, each dimension's op
 
 A change to geometry overrides, heat data or block ignition gives blocks a new shape, so the zones are rebuilt. Clients receive the server's gas definitions when they join and after each `/reload`, so a server-only datapack is enough.
 
+What data can't say, a script can: with [KubeJS](KubeJS), a pack's server scripts react to zones and fires, change the air, and give a gas a hazard or a dimension its open air from code.
+
 ## Recipes
 
 Every recipe of the device mod is an ordinary crafting recipe in `data/zas_atmos/recipe/`. To replace one, ship a file of the same name, such as `data/zas_atmos/recipe/pipe_cap.json`. To remove one, ship a file holding only a failed condition:

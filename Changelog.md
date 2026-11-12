@@ -1,5 +1,32 @@
 # Changelog
 
+## Unreleased
+
+On `main`, for the next release. Changes since 1.0.0:
+
+### Devices and gear
+
+- **Pipes through station walls.** Use a pipe on a station wall or a reinforced station wall and it goes into the wall, which stays sealed, so a run passes from one room to the next with no gap. Use a wall on a placed pipe to build the wall round it; a wrench takes the pipe back out. See [Station walls and glass](Station-Walls-and-Glass#pipes-through-walls).
+
+### Other mods
+
+- **CC: Tweaked, 1.113.0 and newer.** Every device with a window is a peripheral: a computer reads what the window shows and sets what the window can set, under the same limits. A computer on an area air controller gets an event when the room is breached, sealed, catches fire or has its last fire go out. See [CC: Tweaked](CC-Tweaked).
+- **Curios, 9.2.0 and newer, and Accessories, 1.1.0-beta.3 and newer.** Tanks work from the back and belt slots and masks from the head slot (Accessories: face), and internals look there after your armour and before your offhand. See [Curios and Accessories](Curios-and-Accessories).
+- **KubeJS, 2101.7.0-build.131 and newer.** A pack's server scripts hear zone, fire and open-air events, call `Atmospheres`, `Breathing`, `GasMutations`, `HeatMutations`, `ZonePins` and `Fires`, and register gas hazards and a dimension's open air. A reload leaves exactly what the scripts register now. See [KubeJS](KubeJS).
+- **Ponder guides with Create.** The animated guides are now part of ZAS³ and show with [Create](https://modrinth.com/mod/create) 6.0.10 or newer, which brings Ponder. ZAS³ Ponder now only brings Ponder and Flywheel, for players without Create. See [Getting started](Getting-Started#installing).
+
+### Changes
+
+- **Ponder guide text** for resource packs and translations: its keys now start with `zas_atmos.ponder.` instead of `zas_ponder.ponder.`, and its category is `zas_atmos:atmospherics`.
+
+### Fixes
+
+- A cable or computer that was already beside a central atmospherics controller when the console was placed could miss the console's three blocks other than the lower left one, until it was replaced. It now sees all four.
+
+### For mod developers
+
+- **API 1.1.0, not released yet:** `ExtraSlots`, with `ExtraSlotProvider`, `ExtraSlotVisitor` and `ExtraSlotKind`. A mod with equipment slots of its own registers them, and tanks and masks work from them. Additions only; until the release it exists only as a snapshot. See [Suits and life support](API-Guide#suits-and-life-support).
+
 ## 1.0.0
 
 The first full release, on [GitHub Releases](https://github.com/west3436/zas-cubed/releases). Changes since the 0.1.0 beta:

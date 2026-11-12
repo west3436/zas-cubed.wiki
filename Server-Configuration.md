@@ -216,7 +216,7 @@ A [firelock](Firelock) draws nothing, so it has no key.
 
 ## `zas_atmos-startup.toml`
 
-Turns ZAS³ Atmospherics off, for a pack that wants the air alone. Turned off, it adds no blocks, items, recipes or loot, and ZAS³ Ponder shows nothing. The air works as before.
+Turns ZAS³ Atmospherics off, for a pack that wants the air alone. Turned off, it adds no blocks, items, recipes or loot, and no Ponder guides. The air works as before.
 
 It's read once, when the game starts, and isn't synced: set the same value on the server and every client. Turning it off in a world that has its blocks and items removes them from that world.
 

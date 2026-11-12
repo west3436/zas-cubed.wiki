@@ -65,6 +65,9 @@
 - [Ad Astra](Ad-Astra)
 - [Jade](Jade)
 - [JEI and EMI](JEI-and-EMI)
+- [CC: Tweaked](CC-Tweaked)
+- [Curios and Accessories](Curios-and-Accessories)
+- [KubeJS](KubeJS)
 
 **Servers and packs**
 - [Presets](Presets)

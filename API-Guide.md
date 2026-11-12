@@ -4,6 +4,7 @@ ZAS³'s API (mod id `zas`) lets other mods read the atmosphere, move gas and hea
 
 - **Source:** [`zas-api`](https://github.com/west3436/zas-cubed/tree/main/zas-api/src/main/java/io/github/west3436/zas/api) on GitHub. Every public type has javadoc. See [Javadoc](API-Javadoc).
 - **Example:** [`example-addon`](https://github.com/west3436/zas-cubed/tree/main/example-addon) is a small mod built on the API alone, with a working example of each extension point.
+- **Pack makers** get the same calls in scripts: see [KubeJS](KubeJS).
 - **Units:** pressures in kPa, temperatures in K, amounts in mol, volumes in L.
 
 ## Getting the API
@@ -11,6 +12,8 @@ ZAS³'s API (mod id `zas`) lets other mods read the atmosphere, move gas and hea
 The API is on Maven Central as `io.github.west3436:zas-api`, with sources and javadoc jars. Its jars are also attached to each [GitHub release](https://github.com/west3436/zas-cubed/releases).
 
 > **Snapshots**, built from `main`, are on the Central Portal's snapshots repository. They change without notice, and Sonatype deletes them after 90 days.
+
+> **1.1.0 isn't released yet.** It adds [extra equipment slots](#suits-and-life-support) and arrives with the next release of ZAS³. Until then it exists only as the snapshot `1.1.0-SNAPSHOT`, and the lines below stay at 1.0.0.
 
 With ModDevGradle:
 
@@ -116,12 +119,13 @@ static void capabilities(RegisterCapabilitiesEvent event) {
 ```
 
 - **Parts:** the pressure range (`minPressure`, `maxPressure`), the temperature range (`minTemperature`, `maxTemperature`), `sealedBreathing` and `gasFiltering` (head slot only), `airflowResistance` (0 to 1) and `internalSupply`.
-- **Tanks:** an item holding breathable gas returns an `IInternalSupply` from `internalSupply()`: its `contents()`, its `distributionPressure()` and `draw(moles)`, which must change what `contents()` answers next. Internals look in the armor slots (chest first), the offhand, the hotbar and the entity itself, and breathe from the first that holds at least its distribution pressure.
+- **Tanks:** an item holding breathable gas returns an `IInternalSupply` from `internalSupply()`: its `contents()`, its `distributionPressure()` and `draw(moles)`, which must change what `contents()` answers next. Internals look in the armor slots (chest first), extra equipment slots, the offhand, the hotbar and the entity itself, and breathe from the first that holds at least its distribution pressure.
 - **Gear with its own switch:** a supply that returns `true` from `alwaysOn()` delivers without the wearer's internals key. Give the supply only while the gear runs. If the wearer's key is on and the first supply found delivers, that one is used; otherwise the first always-on supply that delivers is.
 - **A tank without life support:** an item that only holds breathing gas, and gets its protection from [data](Datapack-Life-Support#protection) or has none, provides `IInternalSupply` for `IInternalSupply.ITEM`. Internals look for it in the same places. If the item also has an `ILifeSupport` with a supply, that supply is used.
+- *Not in 1.0.0. Arrives with the next release.* **Equipment slots of your own:** a mod that adds slots, as Curios and Accessories do, registers an `ExtraSlotProvider` with `ExtraSlots.register(id, provider)` during mod loading, such as in common setup. Asked for an entity, it gives the visitor each item worn in its slots, with `ExtraSlotKind.HEAD` for a slot on the head and `OTHER` for any other; give the stack in the slot, not a copy, give each once, and leave cosmetic slots out. Internals then look in those slots after the armor slots and before the offhand, and a head slot's item counts as the head piece for `sealedBreathing` and `gasFiltering`. Nothing in an extra slot covers the body or resists airflow. `ExtraSlots.forEach(entity, visitor)` gives what every provider gives, in order of provider id. Since API 1.1.0.
 - **Coverage:** each slot covers a share of the body (by default head 0.3, chest 0.4, legs 0.2, feet 0.1). An entity's own life support covers all of it. See [Suits and internals](Suits-and-Internals#how-protection-adds-up).
 - **Items you can't change** can get the same parts from [protection data](Datapack-Life-Support#protection).
-- **Without ZAS³** the capabilities exist but nothing reads them.
+- **Without ZAS³** the capabilities exist but nothing reads them, and a registered slot provider is never asked.
 
 ## Adjusting or cancelling a hazard
 
@@ -372,6 +376,7 @@ ZAS³ catches what your provider, handler, reaction type, capability or event li
 
 - An ambient provider's last good answer stands while it throws.
 - A life support or supply that throws gives nothing for that call: the wearer is exposed, or breathes the room.
+- A slot provider that throws is skipped for that check: what it gave before it threw still counts.
 - To limit your own logging the same way, ask `ThirdPartyFaults.shouldLog(source)` before you log.
 
 ## Versioning

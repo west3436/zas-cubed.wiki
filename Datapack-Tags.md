@@ -28,6 +28,21 @@ At `data/zas/tags/item/<name>.json`.
 | `#zas:shows_readings` | the atmos analyzer | Held in either hand, makes the HUD show all four readings, safe ones too |
 | `#zas_atmos:batteries` | the three [batteries](Batteries) | Items the heater, air conditioner, portables and recharger take as a battery |
 
+### Other mods' slots
+
+*Not in 1.0.0. Arrives with the next release.*
+
+With [Curios or Accessories](Curios-and-Accessories) installed, these tags of theirs say what fits a slot. ZAS³ Atmospherics adds its own items to them, at `data/curios/tags/item/<name>.json` and `data/accessories/tags/item/<name>.json`. With ZAS³ Atmospherics turned off it adds nothing.
+
+| Tag | ZAS³ Atmospherics adds | Slot |
+|---|---|---|
+| `#curios:back`, `#curios:belt` | empty tank, oxygen tank, air tank, emergency oxygen tank | Curios' back and belt |
+| `#curios:head` | breath mask, gas mask | Curios' head |
+| `#accessories:back`, `#accessories:belt` | the four tanks | Accessories' back and belt |
+| `#accessories:face` | breath mask, gas mask | Accessories' face |
+
+An item you add fits the slot. A tank works there; an item that seals breathing works only in a head slot. Curios also needs the slot given to the player: ZAS³ Atmospherics does that for head, back and belt, at `data/zas_atmos/curios/entities/gear.json`.
+
 ## Entity type tags
 
 At `data/zas/tags/entity_type/<name>.json`.

@@ -6,6 +6,8 @@
 
 Portable gas to breathe from. A tank holds a real gas mixture and delivers it at an **output pressure** you set. With [internals](Suits-and-Internals) on and a mask or helmet, you breathe the tank instead of the room.
 
+With [Curios or Accessories](Curios-and-Accessories) installed, a tank also works from the back or belt slot.
+
 ## The tanks
 
 | Tank | Volume | New | Default output | Lasts at default output |

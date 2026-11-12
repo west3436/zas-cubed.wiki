@@ -18,6 +18,8 @@ A mask alone gets you through smoke or low oxygen. Vacuum, crushing pressure, fi
 
 Other mods' gear counts too: [Mekanism](Mekanism#breathing-gear)'s scuba gear and MekaSuit, and [Ad Astra](Ad-Astra#suits)'s three suits.
 
+With [Curios or Accessories](Curios-and-Accessories) installed, a mask and a tank also work from those mods' slots.
+
 ## Internals
 
 Press **I** to switch internals on or off. Change the key in Minecraft's controls.
@@ -32,7 +34,7 @@ If one is missing, pressing **I** leaves internals off and says why.
 
 | Message | Meaning |
 |---|---|
-| Internals on: breathing from slot 3 tank | Working. Names where the tank is: a hotbar slot, offhand, head, chest, legs, feet or suit |
+| Internals on: breathing from slot 3 tank | Working. Names where the tank is: a hotbar slot, offhand, head, chest, legs, feet or suit, or "worn" for a [Curios or Accessories](Curios-and-Accessories) slot |
 | Internals off: missing mask or helmet | No sealing head item. You breathe the room |
 | Internals off: missing tank | No tank found |
 | Internals off: empty tank | The tank found is empty or closed |
@@ -47,6 +49,8 @@ Internals look in this order and **use the first tank they find, even if it's em
 1. Armour: chestplate (its tank slot), helmet, leggings, boots.
 2. Offhand.
 3. Hotbar, slots 1 to 9.
+
+With [Curios or Accessories](Curios-and-Accessories#tanks) installed, their slots come between the armour and the offhand.
 
 The main inventory isn't searched. Keep spare tanks there, and take empty ones out of the slots above.
 
@@ -76,6 +80,10 @@ Each armour slot covers part of the body:
 | 30 % | 40 % | 20 % | 10 % |
 
 A piece counts only if it protects against the current conditions. For example, softsuit pieces count in vacuum but not in high pressure.
+
+*Not in 1.0.0. Arrives with the next release.*
+
+Only the four armour slots cover the body. A helmet in a [Curios or Accessories](Curios-and-Accessories#masks) slot seals your breathing and covers nothing.
 
 **Pressure:** gaps hurt far more than their size. Missing pieces let the outside pressure through steeply:
 
