@@ -114,9 +114,11 @@ If the release has a new API version, set three lines in `gradle.properties` to 
 |---|---|---|---|---|---|
 | 2026-11-05 | `ce517988` with this checklist | Claude | All 426 and all 789 passed | 2023.420 mol, then 2023.417 and 2023.423. Conserved, no differences | Not a release commit |
 | 2026-11-09 | `b50eb857` (0.1.0) | Claude | All 514 and all 1028 passed | 2023.420 mol, then 2023.421 and 2023.417. Conserved, no `Conservation:` lines, no differences, both times | Port 25706, new flat world, default configs. Console via the `createServerLaunchScript` command, since Gradle doesn't pass console input on |
+| 2026-11-11 | `de8f8c70` (1.0.0) | Claude | All 552 and all 1077 passed | 2023.420 mol, then 2023.421 and 2023.417. Conserved, no `Conservation:` lines, no differences, both times | As for 0.1.0: port 25706, new flat world, default configs |
 
 ### Compatibility matrix
 
 | Date | Commit | Run by | Matrix headless | Client launch | Notes |
 |---|---|---|---|---|---|
 | 2026-11-09 | `b50eb857` (0.1.0) | Claude | All 1028 passed; ModernFix, FerriteCore and Lithium loaded | All 5 steps passed with ModernFix 5.27.27, FerriteCore 7.0.3, Lithium 0.15.4 and Sodium 0.8.13 | The four mods from `run/mods` (see Client launch). A local helper mod drove the client. These were the newest builds |
+| 2026-11-11 | `de8f8c70` (1.0.0) | Claude | All 1077 passed; ModernFix, FerriteCore and Lithium loaded | All 5 steps passed with ModernFix 5.27.27, FerriteCore 7.0.3, Lithium 0.15.4 and Sodium 0.8.13 | As for 0.1.0. These were still the newest builds |

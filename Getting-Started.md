@@ -4,7 +4,7 @@ ZAS³ gives Minecraft real air. Sealed rooms hold gas with a pressure, a tempera
 
 ## Installing
 
-Download the jars from [GitHub Releases](https://github.com/west3436/zas-cubed/releases). 0.1.0 is a beta: see the [Changelog](Changelog).
+Download the jars from [GitHub Releases](https://github.com/west3436/zas-cubed/releases). The [Changelog](Changelog) says what's new.
 
 It runs on Minecraft 1.21.1 with NeoForge. It comes as two jars:
 

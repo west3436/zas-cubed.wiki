@@ -1,6 +1,6 @@
 # Javadoc
 
-**Not on Maven Central yet.** The API's javadoc jar will be published there with the API, as `io.github.west3436:zas-api`, at 1.0.0. Until then it's attached to each [GitHub release](https://github.com/west3436/zas-cubed/releases). IDEs such as IntelliJ IDEA and Eclipse download it with the dependency and show it inline. This page will link to the hosted javadoc once it exists.
+The API's javadoc jar is on Maven Central with the API, as `io.github.west3436:zas-api`, and is attached to each [GitHub release](https://github.com/west3436/zas-cubed/releases). IDEs such as IntelliJ IDEA and Eclipse download it with the dependency and show it inline. This page will link to the hosted javadoc once it exists.
 
 Until then:
 

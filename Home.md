@@ -8,7 +8,7 @@ Sealed rooms hold real air: oxygen, nitrogen, CO₂ and more, at a pressure and 
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/area_air_controller.png" width="48" height="48" alt=""><br><sub><a href="Area-Air-Controller">Area Air Controller</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/vent.png" width="48" height="48" alt=""><br><sub><a href="Vent">Vent</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/scrubber.png" width="48" height="48" alt=""><br><sub><a href="Scrubber">Scrubber</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/canister.png" width="48" height="48" alt=""><br><sub><a href="Canister">Canister</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/atmos_analyzer.png" width="48" height="48" alt=""><br><sub><a href="Atmos-Analyzer">Atmos Analyzer</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/hardsuit_helmet.png" width="48" height="48" alt=""><br><sub><a href="Hardsuit">Hardsuit Helmet</a></sub></td></tr>
 </table>
 
-**Beta.** 0.1.0 is on [GitHub Releases](https://github.com/west3436/zas-cubed/releases): see the [Changelog](Changelog).
+**1.0.0** is on [GitHub Releases](https://github.com/west3436/zas-cubed/releases): see the [Changelog](Changelog).
 
 ## Players
 

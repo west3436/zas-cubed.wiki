@@ -8,9 +8,9 @@ ZAS³'s API (mod id `zas`) lets other mods read the atmosphere, move gas and hea
 
 ## Getting the API
 
-The API will be published to Maven Central as `io.github.west3436:zas-api`, with sources and javadoc jars, at 1.0.0. Until then its jars are attached to each [GitHub release](https://github.com/west3436/zas-cubed/releases).
+The API is on Maven Central as `io.github.west3436:zas-api`, with sources and javadoc jars. Its jars are also attached to each [GitHub release](https://github.com/west3436/zas-cubed/releases).
 
-> **Before 1.0.0** Maven Central has only snapshots, built from `main`. They change without notice, and Sonatype deletes them after 90 days. The API is `0.x`, with no compatibility guarantee, until 1.0.0.
+> **Snapshots**, built from `main`, are on the Central Portal's snapshots repository. They change without notice, and Sonatype deletes them after 90 days.
 
 With ModDevGradle:
 
@@ -26,13 +26,13 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.github.west3436:zas-api:0.2.0-SNAPSHOT'
+    implementation 'io.github.west3436:zas-api:1.0.0'
 
     // Nest the API with the range [your version, next major).
     jarJar('io.github.west3436:zas-api') {
         version {
-            strictly '[0.2.0-SNAPSHOT,1.0)'
-            prefer '0.2.0-SNAPSHOT'
+            strictly '[1.0.0,2.0)'
+            prefer '1.0.0'
         }
     }
 }
