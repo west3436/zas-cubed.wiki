@@ -16,7 +16,7 @@ Each living thing is checked every 2 seconds.
 
 You need 16 kPa of O₂ in your breath. Normal air has 21.3.
 
-Below that, your air bubbles drain, faster the less O₂ there is. When they're gone you take 2 HP a second. They refill as they do after swimming.
+Below that, your air bubbles turn grey and drain, faster the less O₂ there is. When they're gone you take 2 HP a second. They refill as they do after swimming.
 
 | O₂ in the breath | Air lasts |
 |---|---|
