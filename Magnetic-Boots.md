@@ -15,7 +15,7 @@ Boots that hold you to the floor. Switched on, rushing air can't push you.
 
 ## Using them
 
-Wear them and press **B** to switch them on or off. The key works only with magnetic boots on your feet: "Magnetic boots on", "Magnetic boots off" or "No magnetic boots". Change the key in Minecraft's controls.
+Wear them and press **B** to switch them on or off. The key works only with magnetic boots on your feet: "Magboots enabled", "Magboots disabled" or "No magboots". Change the key in Minecraft's controls.
 
 A green light shows on the boots while they're on. The boots remember their state.
 

@@ -28,13 +28,15 @@ Internals work when all three hold:
 2. A gas tank, with pressure at least its output pressure.
 3. The tank's output isn't Closed (0 kPa).
 
+If one is missing, pressing **I** leaves internals off and says why.
+
 | Message | Meaning |
 |---|---|
-| Internals on: breathing from the tank at X kPa | Working |
-| …nothing seals your breathing: wear a mask or a helmet | No sealing head item. You breathe the room |
-| …you have no tank | No tank found |
-| …the tank can't deliver: it is empty or set to 0 kPa | The tank found is empty or closed |
-| Internals off | |
+| Internals on: breathing from slot 3 tank | Working. Names where the tank is: a hotbar slot, offhand, head, chest, legs, feet or suit |
+| Internals off: missing mask or helmet | No sealing head item. You breathe the room |
+| Internals off: missing tank | No tank found |
+| Internals off: empty tank | The tank found is empty or closed |
+| Internals off | Switched off |
 
 The [HUD](HUD-and-Sounds) shows an internals row: off, on or failing, and the tank's pressure. Internals stay on through death.
 

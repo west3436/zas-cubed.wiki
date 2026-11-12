@@ -44,7 +44,7 @@ The emergency tank stays an emergency tank. The creative tab has filled versions
 
 1. Fill a [canister](Canister), for example from a [water electrolyzer](Water-Electrolyzer).
 2. Set the canister's release pressure to the pressure you want in the tank.
-3. **Use the tank on the canister.** It fills at once: "Filled the tank with X mol: now Y kPa".
+3. **Use the tank on the canister.** It fills at once: "Tank refilled".
 
 The tank fills to the canister's release pressure (10 to 1,013 kPa), and never above the canister's own pressure. Tanks fill at 20 °C.
 

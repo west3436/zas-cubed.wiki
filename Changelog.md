@@ -25,6 +25,11 @@
 - A toxic gas that harms at a small amount, such as chlorine, read `0.0 kPa` on the HUD while it hurt. A warning or danger reading under 0.1 of your pressure unit now has two significant figures, and so has a trace in the analyzer's list.
 - In another mod's breathable area, such as an Ad Astra oxygen distributor's, the analyzer read the open air, 0 kPa on the Moon, while the HUD showed the area's. It now reads the area's air and says "Local air".
 - An analyzer used on a Mekanism chemical tank read the room's air. It now reads the tank, and any other mod's block that provides the gas-handler capability.
+- Switching internals on with no mask or helmet, no tank, or an empty tank left them on, waiting. They now stay off and say why.
+
+### Changes
+
+- Shorter messages over the hotbar for internals, magnetic boots, filling a tank, a locked-down firelock, the wrench and the fire extinguisher. Internals name the slot of the tank they breathe from.
 
 ### For mod developers
 

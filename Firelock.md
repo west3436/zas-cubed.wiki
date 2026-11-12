@@ -36,7 +36,7 @@ A closed firelock **locks** while:
 - the pressure across it differs by 25 kPa or more, or
 - either side is 50 °C (323 K) or hotter, or 0 °C (273 K) or colder.
 
-A locked firelock won't open by hand. It bangs and says why, such as "Locked down: 80 kPa difference across it. Force it with a crowbar." A locked-down firelock the alarm closed waits for the lockdown to end before it reopens.
+A locked firelock won't open by hand. It bangs and says why: "Locked down: critical pressure", "Locked down: critical heat" or "Locked down: freezing". A locked-down firelock the alarm closed waits for the lockdown to end before it reopens.
 
 **Force it** with a [crowbar](Crowbar), which works even when it's locked. Check the far side first.
 

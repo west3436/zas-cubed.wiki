@@ -26,7 +26,7 @@ It's crafted full.
 |---|---|
 | Charges | 100 sprays (20 seconds of spraying) |
 | Tooltip | "N / 100 sprays" |
-| When empty | "The extinguisher is empty. Use it on water to refill it." |
+| When empty | "Empty". Use it on water to refill it |
 
 ## What it doesn't do
 

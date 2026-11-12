@@ -31,4 +31,4 @@ The wrench acts before the block does, so using it on a part never opens its win
 
 ## Removing
 
-The wrench refuses if the part holds more than **2 atm (202.65 kPa) over** the pressure where its gas would go. It says "Pressurized: N kPa over ambient". Empty the line first, or mine the part with a pickaxe and take the blast of gas.
+The wrench refuses if the part holds more than **2 atm (202.65 kPa) over** the pressure where its gas would go. It says "Pressure is too high". Empty the line first, or mine the part with a pickaxe and take the blast of gas.
