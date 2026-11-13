@@ -74,6 +74,7 @@ A tube connects wherever a [pipe](Pipe) would:
 - Any face of a pipe.
 - The face a [pipe end cap](Pipe-End-Cap) points at.
 - The bottom of a [connector port](Connector-Port).
+- *Not in 1.0.0. Arrives with the next release.* The underside of a [large gas tank](Large-Gas-Tank).
 - The pipe faces of a [manual valve](Manual-Valve), [redstone valve](Redstone-Valve), [pressure pump](Pressure-Pump), [volume pump](Volume-Pump), [filter](Filter), [mixer](Mixer), [vent](Vent), [scrubber](Scrubber), [passive vent](Passive-Vent), [heat exchanger](Heat-Exchanger), [radiator adaptor](Radiator-Adaptor) and [water electrolyzer](Water-Electrolyzer).
 
 Not a [canister](Canister) or [radiator pipe](Radiator-Pipe): put a pipe or a connector port between.

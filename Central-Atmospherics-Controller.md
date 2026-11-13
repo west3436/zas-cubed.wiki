@@ -29,6 +29,7 @@ Each second it claims every loaded area air controller in range that no other ce
 | Range | − and + buttons, 1 chunk up to the server's maximum (10 by default) |
 | One row per controller | Position, pressure, temperature, alarm, power ⚡ or ✕, priority, and Open |
 
+- *Not in 1.0.0. Arrives with the next release.* A [labelled](Labels) controller shows its label in place of its position. Hover over it for both.
 - **Priority** cycles Critical, Normal, Low. When power is short, Critical controllers are paid first.
 - **Open** shows that controller's own window, with a Back button. It works while the controller is loaded and running. Otherwise the row says "No contact" with its last readings dimmed.
 

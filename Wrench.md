@@ -19,11 +19,11 @@ Turns and removes pipe parts.
 | Use | Turns the part a quarter turn clockwise, seen from the face you clicked. Clicking along its axis flips it |
 | Sneak and use | Removes the part. It drops as an item and its gas goes into the block it stood in |
 
-It works on [pipes](Pipe), [end caps](Pipe-End-Cap), [valves](Manual-Valve), [connector ports](Connector-Port), [vents](Vent), [passive vents](Passive-Vent), [scrubbers](Scrubber), [pumps](Pressure-Pump), [filters](Filter), [mixers](Mixer), [radiator pipes](Radiator-Pipe), [radiator adaptors](Radiator-Adaptor), [heat exchangers](Heat-Exchanger) and the [water electrolyzer](Water-Electrolyzer). It doesn't work on [canisters](Canister) or portable machines.
+It works on [pipes](Pipe), [end caps](Pipe-End-Cap), [valves](Manual-Valve), [connector ports](Connector-Port), [large gas tanks](Large-Gas-Tank), [vents](Vent), [passive vents](Passive-Vent), [scrubbers](Scrubber), [pumps](Pressure-Pump), [filters](Filter), [mixers](Mixer), [radiator pipes](Radiator-Pipe), [radiator adaptors](Radiator-Adaptor), [heat exchangers](Heat-Exchanger) and the [water electrolyzer](Water-Electrolyzer). It doesn't work on [canisters](Canister) or portable machines.
 
 *Not in 1.0.0. Arrives with the next release.*
 
-On a [pipe in a station wall](Station-Walls-and-Glass#pipes-through-walls), sneak and use takes the pipe out and leaves the wall. The pipe and its gas come out of the face you clicked, and the pressure limit below is measured against the air on that side.
+On a [pipe in a station wall](Station-Walls-and-Glass#pipes-through-walls), sneak and use takes the pipe out and leaves the wall. The pipe and its gas come out of the face you clicked, and the pressure limit below is measured against the air on that side. A pipe in a [floor grille](Floor-Grille) comes out the same way, and the grille is left.
 
 The wrench acts before the block does, so using it on a part never opens its window.
 
@@ -31,8 +31,10 @@ The wrench acts before the block does, so using it on a part never opens its win
 
 - Parts that only face sideways, such as the electrolyzer, turn about the vertical whatever face you click.
 - Turning keeps a filter's or mixer's mirroring.
-- Plain pipes, connector ports and a valve clicked on its end don't turn: they shape themselves to their neighbours.
+- Plain pipes, connector ports and a valve clicked on its end don't turn: they shape themselves to their neighbours. A large gas tank doesn't turn either: it has no front.
 
 ## Removing
 
 The wrench refuses if the part holds more than **2 atm (202.65 kPa) over** the pressure where its gas would go. It says "Pressure is too high". Empty the line first, or mine the part with a pickaxe and take the blast of gas.
+
+*Not in 1.0.0. Arrives with the next release.* A large gas tank comes down as one part, whichever half you click.

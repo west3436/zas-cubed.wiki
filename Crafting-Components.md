@@ -94,7 +94,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 <tr><td width="96" height="72" align="center"><sub>Iron Ingot</sub></td><td width="96" height="72" align="center"><sub>Iron Bars</sub></td><td width="96" height="72" align="center"><sub>Iron Ingot</sub></td></tr>
 </table>
 
-**Used in:** [Air Conditioner](Air-Conditioner), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Water Electrolyzer](Water-Electrolyzer), [Generator](Generator), [Heater](Heater), [Portable Pump](Portable-Pump), [Portable Scrubber](Portable-Scrubber), [Recharger](Recharger)
+**Used in:** [Air Conditioner](Air-Conditioner), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Water Electrolyzer](Water-Electrolyzer), [Generator](Generator), [Heater](Heater), [Large Gas Tank](Large-Gas-Tank), [Portable Pump](Portable-Pump), [Portable Scrubber](Portable-Scrubber), [Recharger](Recharger)
 
 ### Micro-Laser
 
@@ -124,7 +124,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 <tr><td width="96" height="72" align="center"><sub>Iron Ingot</sub></td><td width="96" height="72" align="center"><sub>Obsidian</sub></td><td width="96" height="72" align="center"><sub>Iron Ingot</sub></td><td rowspan="1" align="center" width="40">→</td><td rowspan="1" align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/plasteel_sheet.png" width="48" height="48" alt=""><br><b>2 × Plasteel Sheet</b></td></tr>
 </table>
 
-**Used in:** [Firelock](Firelock), [Hardsuit Boots](Hardsuit), [Hardsuit Chestplate](Hardsuit), [Hardsuit Helmet](Hardsuit), [Hardsuit Leggings](Hardsuit), [Reinforced Glass](Station-Walls-and-Glass), [Reinforced Station Wall](Station-Walls-and-Glass)
+**Used in:** [Firelock](Firelock), [Hardsuit Boots](Hardsuit), [Hardsuit Chestplate](Hardsuit), [Hardsuit Helmet](Hardsuit), [Hardsuit Leggings](Hardsuit), [Large Gas Tank](Large-Gas-Tank), [Reinforced Glass](Station-Walls-and-Glass), [Reinforced Station Wall](Station-Walls-and-Glass)
 
 ## Better capacitors
 

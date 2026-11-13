@@ -202,7 +202,7 @@ The pump also has:
 | `getReadings()` | By reading: `{ pressure = { value = 101.3, danger = 0 }, … }`. Value in kPa, or K for `temperature`. Danger 0 to 2 |
 | `getThresholds()` | By reading, then bound: `{ pressure = { min2 = 81, min1 = 91, max1 = 111, max2 = 122 }, … }`. A bound that is off is left out |
 | `setThreshold(reading, bound, value)` | Sets one bound. With no value, turns it off |
-| `getParts()` | A list: `{ block = "zas_atmos:vent", x = …, y = …, z = …, inZone = true, linked = false, powered = true }` |
+| `getParts()` | A list: `{ block = "zas_atmos:vent", x = …, y = …, z = …, inZone = true, linked = false, powered = true }`. `label` is the part's [label](Labels), left out if it has none |
 | `getCentral()` | The position of the central controller that claimed it, or `nil` |
 | `hasBreach()`, `hasFire()` | Its two alarms, as its window shows them |
 
@@ -221,7 +221,7 @@ A computer attached to it also gets [events](#events).
 | `getRange()` | How far it reaches, chunks |
 | `getMaxRange()` | The farthest the server allows, chunks |
 | `setRange(chunks)` | 1 to the maximum |
-| `getControllers()` | A list, one for each area air controller it has claimed: `{ x = …, y = …, z = …, pressure = 101.3, temperature = 293.2, danger = 0, powered = true, priority = "normal", contact = true }`. Pressure and temperature are left out before its first reading |
+| `getControllers()` | A list, one for each area air controller it has claimed: `{ x = …, y = …, z = …, pressure = 101.3, temperature = 293.2, danger = 0, powered = true, priority = "normal", contact = true }`. Pressure and temperature are left out before its first reading. `label` is the controller's [label](Labels), left out if it has none |
 | `setPriority(x, y, z, priority)` | Sets that controller's zone to `critical`, `normal` or `low` |
 
 `setPriority` for a position it hasn't claimed raises `it has no area air controller at x, y, z`.

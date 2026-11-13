@@ -9,8 +9,8 @@ Pipes carry gas between devices, away from the room air. Every connected run of 
 
 ## Building one
 
-- **Pipes join by themselves** on all six faces to anything that offers a connection: pipes, caps, valves, the bottom of a [connector port](Connector-Port), the pipe faces of devices, and other mods' gas storage blocks.
-- **Other mods' pipes and machines join a network** where a pipe would: any face of a pipe, the face a cap points at, a valve's ends, the bottom of a [connector port](Connector-Port) and a device's pipe faces. Not a canister or radiator pipe. Gas they push in stops at 4,500 kPa; a shut valve passes none.
+- **Pipes join by themselves** on all six faces to anything that offers a connection: pipes, caps, valves, the bottom of a [connector port](Connector-Port), the underside of a [large gas tank](Large-Gas-Tank), the pipe faces of devices, and other mods' gas storage blocks.
+- **Other mods' pipes and machines join a network** where a pipe would: any face of a pipe, the face a cap points at, a valve's ends, the bottom of a [connector port](Connector-Port), the underside of a [large gas tank](Large-Gas-Tank) and a device's pipe faces. Not a canister or radiator pipe. Gas they push in stops at 4,500 kPa; a shut valve passes none.
 - **With Mekanism,** its tubes, tanks and machines join a network directly, and chemicals turn into gas as they cross: see [Mekanism](Mekanism#tubes-tanks-and-pipes).
 - **Colour doesn't separate pipes.** A dye colours a pipe, but differently coloured pipes still join. Leave a gap between parallel runs.
 - **Open ends leak.** A pipe with fewer than two connections leaks into the space around it. Close it with a [pipe end cap](Pipe-End-Cap).
@@ -28,6 +28,7 @@ A network's volume is the sum of its parts:
 | [Scrubber](Scrubber) | 200 L |
 | [Vent](Vent), [passive vent](Passive-Vent) | 400 L |
 | [Canister](Canister) on a port | 1,000 L |
+| [Large gas tank](Large-Gas-Tank) | 10,000 L |
 
 ## How it behaves
 
@@ -35,9 +36,9 @@ A network's volume is the sum of its parts:
 - **Gas reacts in pipes.** There's no spark in a pipe, so a fuel burns there only above its autoignition temperature.
 - **Splitting and joining share gas by volume.**
 - **Breaking a part** releases its share of the gas, by volume, into its block. The rest of the network keeps the rest.
-- **Bursting:** a pipe, cap, radiator pipe or radiator adaptor bursts when its network is more than 100 atm (10,132.5 kPa) above the air around it. One segment is destroyed, with no drop, and the whole network's gas pours into that block. Valves, ports and device bodies never burst. A [canister](Canister) on the network ruptures first, at 9,120 kPa.
+- **Bursting:** a pipe, cap, radiator pipe or radiator adaptor bursts when its network is more than 100 atm (10,132.5 kPa) above the air around it. One segment is destroyed, with no drop, and the whole network's gas pours into that block. Valves, ports and device bodies never burst. A [canister](Canister) or [large gas tank](Large-Gas-Tank) on the network ruptures first, at 9,120 kPa.
 - **The wrench won't remove a part** whose network is more than 2 atm (202.65 kPa) above the air around it. See [Wrench](Wrench).
 
 ## Reading a network
 
-Use the [atmos analyzer](Atmos-Analyzer) on any pipe to read its network's pressure, temperature and gases. With [Jade](Jade) installed, looking at any block of a network shows the same reading.
+Use the [atmos analyzer](Atmos-Analyzer) on any pipe to read its network's pressure, temperature and gases. With [Jade](Jade) installed, looking at any block of a network shows the same reading. A [gauge](Gauge) on a pipe shows one reading on a dial, all the time.

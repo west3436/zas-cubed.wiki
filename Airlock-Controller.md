@@ -70,6 +70,8 @@ A cycle needs both doors, the chamber sensor and the far side's sensor. It's ref
 | Cycle | Under Inner and under Outer |
 | Slots | One row each: the slot button, a status dot, the part's position, and ✕ to clear it |
 
+*Not in 1.0.0. Arrives with the next release.* A [labelled](Labels) part shows its label in its slot in place of its position.
+
 Clearing a door's slot unbolts that door and stops any cycle. Breaking the controller unbolts both doors.
 
 ## Power

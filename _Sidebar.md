@@ -23,11 +23,11 @@
 - [Pipe networks](Pipe-Networks)
 
 **Pipes**
-- [Pipe](Pipe) · [End cap](Pipe-End-Cap)
+- [Pipe](Pipe) · [End cap](Pipe-End-Cap) · [Floor grille](Floor-Grille)
 - [Manual valve](Manual-Valve) · [Redstone valve](Redstone-Valve)
-- [Connector port](Connector-Port)
+- [Connector port](Connector-Port) · [Large gas tank](Large-Gas-Tank)
 - [Radiator pipe](Radiator-Pipe) · [Adaptor](Radiator-Adaptor)
-- [Heat exchanger](Heat-Exchanger)
+- [Heat exchanger](Heat-Exchanger) · [Gauge](Gauge)
 - [Pressure pump](Pressure-Pump) · [Volume pump](Volume-Pump)
 - [Filter](Filter) · [Mixer](Mixer)
 - [Water electrolyzer](Water-Electrolyzer)
@@ -49,6 +49,7 @@
 - [Airlock controller](Airlock-Controller) · [Air sensor](Air-Sensor)
 - [Generator](Generator) · [Recharger](Recharger)
 - [Batteries](Batteries)
+- [Labels](Labels)
 
 **Tools and gear**
 - [Atmos analyzer](Atmos-Analyzer) · [Multitool](Multitool)

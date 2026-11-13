@@ -10,6 +10,8 @@ With [Jade](https://modrinth.com/mod/jade) installed, looking at an atmospherics
 
 Jade has to be on the server too, as for any of its readouts that come from the server. On a server without it, Jade shows the block's name and nothing more.
 
+*Not in 1.0.0. Arrives with the next release.* A device with a [label](Labels) shows the label as its name.
+
 ## What you see
 
 Under the block's name, in the units you chose in the [client config](Client-Configuration):
@@ -28,6 +30,7 @@ Under the block's name, in the units you chose in the [client config](Client-Con
 | [Pipe](Pipe), [end cap](Pipe-End-Cap), [manual valve](Manual-Valve), [redstone valve](Redstone-Valve), [connector port](Connector-Port), [radiator pipe](Radiator-Pipe), [adaptor](Radiator-Adaptor), [heat exchanger](Heat-Exchanger) | Its [network](Pipe-Networks)'s gas: pressure, temperature, gases. A shut valve reads its own body |
 | [Vent](Vent), [scrubber](Scrubber), [passive vent](Passive-Vent) | The network it is on, as a pipe |
 | [Canister](Canister) | Its gas |
+| [Large gas tank](Large-Gas-Tank), either half | Its gas |
 | [Portable pump](Portable-Pump), [portable scrubber](Portable-Scrubber) | The gas in its tank |
 | [Pressure pump](Pressure-Pump), [volume pump](Volume-Pump) | Pressure and temperature at the inlet and at the outlet, a line each |
 | [Filter](Filter), [mixer](Mixer) | Pressure and temperature at each of the three ports: in, out, side |
@@ -36,6 +39,7 @@ Under the block's name, in the units you chose in the [client config](Client-Con
 | [Tank transfer valve](Tank-Transfer-Valve) | Each fitted tank's pressure and temperature. With one tank, its gases too |
 | [Area air controller](Area-Air-Controller) | The room's pressure and temperature, while it has power |
 | [Air sensor](Air-Sensor) | The pressure it reads |
+| [Gauge](Gauge) | What it is on, as one body of gas: pressure, temperature, gases. On a pump, filter or mixer, the port it reads |
 | [Airlock controller](Airlock-Controller) | Its chamber's pressure, once a chamber sensor is linked |
 | [Heater](Heater), [air conditioner](Air-Conditioner) | The room's temperature, while switched on. Nothing in the open air |
 | Anything else, or the air | Nothing |
