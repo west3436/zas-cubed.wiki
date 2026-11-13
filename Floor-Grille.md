@@ -1,7 +1,5 @@
 # Floor grille
 
-*Not in 1.0.0. Arrives with the next release.*
-
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/floor_grille.png" width="96" height="96" align="right" alt="Floor Grille">
 
 A grating of dark iron bars that is a full block. You walk on it, no air passes it, and you see through it. A [pipe](Pipe) goes into it as into a [station wall](Station-Walls-and-Glass#pipes-through-walls), so a run can lie in a floor and stay in view.

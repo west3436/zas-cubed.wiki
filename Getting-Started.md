@@ -15,8 +15,6 @@ It runs on Minecraft 1.21.1 with NeoForge. It comes as two jars:
 
 Install ZAS³ on the server and every client. ZAS³ Ponder only goes on clients.
 
-*Not in 1.0.0. Arrives with the next release.*
-
 The animated guides are part of ZAS³ and show whenever Ponder is installed. Ponder comes with [Create](https://modrinth.com/mod/create) 6.0.10 or newer, and with ZAS³ Ponder, which now holds only Ponder and Flywheel: with Create you don't need it. Hold the Ponder key (**W**) over a device or tool in an inventory, or look under **ZAS³ Atmospherics** in Ponder's index.
 
 For the air without the blocks and items, turn ZAS³ Atmospherics off in `zas_atmos-startup.toml`: see [Server configuration](Server-Configuration#zas_atmos-startuptoml).

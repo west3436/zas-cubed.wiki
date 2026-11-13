@@ -45,6 +45,6 @@ The multitool only acts where it has something to do. Anywhere else, the block r
 
 A sneak-click never reaches the block. It tells you why the multitool can't act, such as "Select an area air controller first", or "No firelock fitted" on an airlock without one.
 
-*Not in 1.0.0. Arrives with the next release.* A part or controller with a [label](Labels) is named by it: "Linked Supply north to the area air controller Bridge". One without is named by its position, as before.
+A part or controller with a [label](Labels) is named by it: "Linked Supply north to the area air controller Bridge". One without is named by its position, as before.
 
 All messages show above the hotbar.

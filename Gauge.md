@@ -1,7 +1,5 @@
 # Gauge
 
-*Not in 1.0.0. Arrives with the next release.*
-
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/gauge.png" width="96" height="96" align="right" alt="Gauge">
 
 A small dial for a pipe, a canister or a [large gas tank](Large-Gas-Tank). Its needle shows a reading at a glance, with no window to open.

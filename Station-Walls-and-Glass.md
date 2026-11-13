@@ -18,8 +18,6 @@ Ordinary glass can burst when the pressure difference across it is large: see [A
 
 ## Pipes through walls
 
-*Not in 1.0.0. Arrives with the next release.*
-
 A [pipe](Pipe) can run through a station wall or a reinforced station wall. The wall stays a sealed full block, so the rooms either side keep their own air.
 
 - **Use a pipe on the wall** to put it in. Sneak and use places the pipe against the wall instead.

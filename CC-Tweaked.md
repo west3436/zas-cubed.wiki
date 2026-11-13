@@ -1,7 +1,5 @@
 # CC: Tweaked
 
-*Not in 1.0.0. Arrives with the next release.*
-
 With [CC: Tweaked](https://modrinth.com/mod/cc-tweaked) installed, every atmospherics device that has a window is a peripheral, sixteen types in all. A computer reads what the window shows, changes what the window can change, and hears when an [area air controller](Area-Air-Controller)'s room is breached or catches fire. Tools are not: the [tank transfer valve](Tank-Transfer-Valve) and the [atmos analyzer](Atmos-Analyzer) have no peripheral.
 
 Nothing is needed but both mods: the adapter is inside the ZAS³ jar and turns itself on.

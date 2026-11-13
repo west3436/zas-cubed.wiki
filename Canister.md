@@ -4,7 +4,7 @@
 
 A 1,000 L gas bottle. It releases gas into a room, fills [tanks](Gas-Tanks), and stands on a [connector port](Connector-Port) to join a pipe network.
 
-*Not in 1.0.0. Arrives with the next release.* For bulk storage that stays in place, see the [large gas tank](Large-Gas-Tank). A [gauge](Gauge) on a canister shows its pressure at a glance.
+For bulk storage that stays in place, see the [large gas tank](Large-Gas-Tank). A [gauge](Gauge) on a canister shows its pressure at a glance.
 
 ## Recipe
 

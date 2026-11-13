@@ -30,8 +30,6 @@ At `data/zas/tags/item/<name>.json`.
 
 ### Other mods' slots
 
-*Not in 1.0.0. Arrives with the next release.*
-
 With [Curios or Accessories](Curios-and-Accessories) installed, these tags of theirs say what fits a slot. ZAS³ Atmospherics adds its own items to them, at `data/curios/tags/item/<name>.json` and `data/accessories/tags/item/<name>.json`. With ZAS³ Atmospherics turned off it adds nothing.
 
 | Tag | ZAS³ Atmospherics adds | Slot |

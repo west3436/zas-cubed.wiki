@@ -10,7 +10,7 @@ With [Jade](https://modrinth.com/mod/jade) installed, looking at an atmospherics
 
 Jade has to be on the server too, as for any of its readouts that come from the server. On a server without it, Jade shows the block's name and nothing more.
 
-*Not in 1.0.0. Arrives with the next release.* A device with a [label](Labels) shows the label as its name.
+A device with a [label](Labels) shows the label as its name.
 
 ## What you see
 

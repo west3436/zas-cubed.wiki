@@ -88,7 +88,7 @@ The header shows its status, its power ("X / Y FE", red below 15 %), whether the
 | **Thresholds** | The four bounds for each reading. Click a bound, then step it by −10, −1, −0.1, +0.1, +1, +10, or turn it on or off |
 | **Parts** | Every device it runs: where it is, whether it's in the room or linked, and whether it has power |
 
-*Not in 1.0.0. Arrives with the next release.* A [labelled](Labels) part shows its label in place of its kind, and a labelled central controller its label in place of its position. Hover over either for what it stands in for.
+A [labelled](Labels) part shows its label in place of its kind, and a labelled central controller its label in place of its position. Hover over either for what it stands in for.
 
 ## Power
 

@@ -1,7 +1,5 @@
 # Curios and Accessories
 
-*Not in 1.0.0. Arrives with the next release.*
-
 With [Curios](https://modrinth.com/mod/curios) or [Accessories](https://modrinth.com/mod/accessories) installed, [gas tanks](Gas-Tanks) and [masks](Masks) work from the equipment slots those mods add: a tank on your back or belt, a mask on your head, and your armour and hands free.
 
 Nothing is needed but the mods: the adapters are inside the ZAS³ jar and turn themselves on.

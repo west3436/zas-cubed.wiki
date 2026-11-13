@@ -9,8 +9,8 @@ Everything is made on a crafting table. Each device's page shows its recipe. Mos
 | Item | Made from |
 |---|---|
 | [Pipe](Pipe) (8) | Copper ingots |
-| [Floor grille](Floor-Grille) (4) | Iron bars. *Not in 1.0.0* |
-| [Gauge](Gauge) | A pipe, a copper ingot, a glass pane and an iron nugget. *Not in 1.0.0* |
+| [Floor grille](Floor-Grille) (4) | Iron bars. |
+| [Gauge](Gauge) | A pipe, a copper ingot, a glass pane and an iron nugget. |
 | [Wrench](Wrench), [Crowbar](Crowbar) | Iron ingots |
 | [Canister](Canister), [Empty tank](Gas-Tanks), [Emergency oxygen tank](Gas-Tanks) | Iron ingots and a lever |
 | [Breath mask](Masks) | Leather, string, iron nugget |
@@ -21,7 +21,7 @@ Everything is made on a crafting table. Each device's page shows its recipe. Mos
 
 **Then the basic components:** [cable coil](Crafting-Components#cable-coil) (copper and dried kelp), [circuit boards](Crafting-Components#circuit-board), [capacitors](Crafting-Components#capacitor), [electronics](Crafting-Components#electronics) and a [machine frame](Crafting-Components#machine-frame). With these you can build an [area air controller](Area-Air-Controller), [vents](Vent), [scrubbers](Scrubber), a [generator](Generator) and the [atmos analyzer](Atmos-Analyzer).
 
-**Later:** [plasteel](Crafting-Components#plasteel-sheet), from obsidian, for the [hardsuit](Hardsuit), [firelocks](Firelock), the [large gas tank](Large-Gas-Tank) (not in 1.0.0) and reinforced blocks. [Bluespace crystals](Crafting-Components#bluespace-crystal), from ender pearls, for the super-capacity battery.
+**Later:** [plasteel](Crafting-Components#plasteel-sheet), from obsidian, for the [hardsuit](Hardsuit), [firelocks](Firelock), the [large gas tank](Large-Gas-Tank) and reinforced blocks. [Bluespace crystals](Crafting-Components#bluespace-crystal), from ender pearls, for the super-capacity battery.
 
 ## The steps up
 

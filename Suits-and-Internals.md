@@ -81,8 +81,6 @@ Each armour slot covers part of the body:
 
 A piece counts only if it protects against the current conditions. For example, softsuit pieces count in vacuum but not in high pressure.
 
-*Not in 1.0.0. Arrives with the next release.*
-
 Only the four armour slots cover the body. A helmet in a [Curios or Accessories](Curios-and-Accessories#masks) slot seals your breathing and covers nothing.
 
 **Pressure:** gaps hurt far more than their size. Missing pieces let the outside pressure through steeply:

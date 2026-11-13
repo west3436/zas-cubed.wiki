@@ -1,7 +1,5 @@
 # Large gas tank
 
-*Not in 1.0.0. Arrives with the next release.*
-
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/large_gas_tank.png" width="96" height="96" align="right" alt="Large Gas Tank">
 
 A fixed 10,000 L gas store standing upright, one block wide and two high: ten [canisters](Canister)' worth on a [pipe network](Pipe-Networks).

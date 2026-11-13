@@ -1,7 +1,5 @@
 # Labels
 
-*Not in 1.0.0. Arrives with the next release.*
-
 A name you give a device, so you can tell several of one kind apart: "Supply north" instead of the third vent in a list.
 
 ## What takes a label

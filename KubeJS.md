@@ -1,7 +1,5 @@
 # KubeJS
 
-*Not in 1.0.0. Arrives with the next release.*
-
 With [KubeJS](https://modrinth.com/mod/kubejs) installed, a pack's server scripts hear ZAS³'s events, read and change the air, and give gases hazards and dimensions their open air. Nothing is needed but both mods: the adapter is inside the ZAS³ jar and turns itself on.
 
 | | |

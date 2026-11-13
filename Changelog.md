@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
-On `main`, for the next release. Changes since 1.0.0:
+On [GitHub Releases](https://github.com/west3436/zas-cubed/releases/tag/v1.1.0). Changes since 1.0.0:
 
 ### Devices and gear
 
@@ -21,6 +21,7 @@ On `main`, for the next release. Changes since 1.0.0:
 
 ### Changes
 
+- **Fusion 1.2.9 or newer** for the station blocks' connected textures, up from 1.1.1.
 - **Ponder guide text** for resource packs and translations: its keys now start with `zas_atmos.ponder.` instead of `zas_ponder.ponder.`, and its category is `zas_atmos:atmospherics`.
 
 ### Fixes
@@ -29,7 +30,7 @@ On `main`, for the next release. Changes since 1.0.0:
 
 ### For mod developers
 
-- **API 1.1.0, not released yet:** `ExtraSlots`, with `ExtraSlotProvider`, `ExtraSlotVisitor` and `ExtraSlotKind`. A mod with equipment slots of its own registers them, and tanks and masks work from them. Additions only; until the release it exists only as a snapshot. See [Suits and life support](API-Guide#suits-and-life-support).
+- **API 1.1.0:** `ExtraSlots`, with `ExtraSlotProvider`, `ExtraSlotVisitor` and `ExtraSlotKind`. A mod with equipment slots of its own registers them, and tanks and masks work from them. Additions only. The jar is on the release; Maven Central gets it later. See [Suits and life support](API-Guide#suits-and-life-support).
 
 ## 1.0.0
 

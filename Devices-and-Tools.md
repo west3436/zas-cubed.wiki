@@ -2,8 +2,6 @@
 
 Every block and item in ZAS³. Click one for its recipe and how to use it.
 
-*The floor grille, the gauge and the large gas tank are not in 1.0.0. They arrive with the next release.*
-
 ## Pipes and valves
 
 How pipes join and share gas: [Pipe networks](Pipe-Networks).
@@ -37,7 +35,7 @@ How pipes join and share gas: [Pipe networks](Pipe-Networks).
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/area_air_controller.png" width="48" height="48" alt=""><br><sub><a href="Area-Air-Controller">Area Air Controller</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/central_atmos_controller.png" width="48" height="48" alt=""><br><sub><a href="Central-Atmospherics-Controller">Central Atmospherics Controller</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/fire_alarm.png" width="48" height="48" alt=""><br><sub><a href="Fire-Alarm">Fire Alarm</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/airlock_controller.png" width="48" height="48" alt=""><br><sub><a href="Airlock-Controller">Airlock Controller</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/air_sensor.png" width="48" height="48" alt=""><br><sub><a href="Air-Sensor">Air Sensor</a></sub></td></tr>
 </table>
 
-*Not in 1.0.0. Arrives with the next release.* Any part a controller links, and the controllers themselves, can be given a [label](Labels).
+Any part a controller links, and the controllers themselves, can be given a [label](Labels).
 
 ## Doors
 

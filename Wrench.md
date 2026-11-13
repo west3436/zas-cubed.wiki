@@ -21,8 +21,6 @@ Turns and removes pipe parts.
 
 It works on [pipes](Pipe), [end caps](Pipe-End-Cap), [valves](Manual-Valve), [connector ports](Connector-Port), [large gas tanks](Large-Gas-Tank), [vents](Vent), [passive vents](Passive-Vent), [scrubbers](Scrubber), [pumps](Pressure-Pump), [filters](Filter), [mixers](Mixer), [radiator pipes](Radiator-Pipe), [radiator adaptors](Radiator-Adaptor), [heat exchangers](Heat-Exchanger) and the [water electrolyzer](Water-Electrolyzer). It doesn't work on [canisters](Canister) or portable machines.
 
-*Not in 1.0.0. Arrives with the next release.*
-
 On a [pipe in a station wall](Station-Walls-and-Glass#pipes-through-walls), sneak and use takes the pipe out and leaves the wall. The pipe and its gas come out of the face you clicked, and the pressure limit below is measured against the air on that side. A pipe in a [floor grille](Floor-Grille) comes out the same way, and the grille is left.
 
 The wrench acts before the block does, so using it on a part never opens its window.
@@ -37,4 +35,4 @@ The wrench acts before the block does, so using it on a part never opens its win
 
 The wrench refuses if the part holds more than **2 atm (202.65 kPa) over** the pressure where its gas would go. It says "Pressure is too high". Empty the line first, or mine the part with a pickaxe and take the blast of gas.
 
-*Not in 1.0.0. Arrives with the next release.* A large gas tank comes down as one part, whichever half you click.
+A large gas tank comes down as one part, whichever half you click.

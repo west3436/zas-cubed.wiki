@@ -16,8 +16,8 @@ Carries gas. Connected pipes and the devices on them form one [network](Pipe-Net
 - **Other mods' pipes and machines join it too,** on any face: to them a pipe is a gas store holding its whole network. What they push in stops at 4,500 kPa, a pump's highest pressure.
 - **Mekanism's** pressurized tubes, tanks and machines join it: see [Mekanism](Mekanism#tubes-tanks-and-pipes).
 - **Open ends leak.** A pipe with fewer than two connections leaks into its block's air. Cap it with a [pipe end cap](Pipe-End-Cap), or end it on a device or a shut valve.
-- *Not in 1.0.0. Arrives with the next release.* **Through a station wall:** use a pipe on a [station wall](Station-Walls-and-Glass#pipes-through-walls) and it goes into the wall, which stays sealed. A pipe in a wall never leaks.
-- *Not in 1.0.0. Arrives with the next release.* **In a floor:** use a pipe on a [floor grille](Floor-Grille), or a grille on a placed pipe, and the pipe lies in a full, sealed block that you can walk on and see it through. A pipe in a grille never leaks.
+- **Through a station wall:** use a pipe on a [station wall](Station-Walls-and-Glass#pipes-through-walls) and it goes into the wall, which stays sealed. A pipe in a wall never leaks.
+- **In a floor:** use a pipe on a [floor grille](Floor-Grille), or a grille on a placed pipe, and the pipe lies in a full, sealed block that you can walk on and see it through. A pipe in a grille never leaks.
 - **Dye** colours it: use a dye on it, and one dye is used. Pick-block and mining keep the colour. Colours are only for looks: differently coloured pipes still join, so leave a gap between parallel runs.
 
 ## Numbers
