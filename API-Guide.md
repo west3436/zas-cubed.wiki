@@ -13,8 +13,6 @@ The API is on Maven Central as `io.github.west3436:zas-api`, with sources and ja
 
 > **Snapshots**, built from `main`, are on the Central Portal's snapshots repository. They change without notice, and Sonatype deletes them after 90 days.
 
-> **1.1.0** adds [extra equipment slots](#suits-and-life-support). It is on the [1.1.0 release](https://github.com/west3436/zas-cubed/releases/tag/v1.1.0) as `zas-api-1.1.0.jar`, with its sources and javadoc, and reaches Maven Central later. Until it does, the lines below stay at 1.0.0.
-
 With ModDevGradle:
 
 ```groovy
@@ -29,13 +27,13 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.github.west3436:zas-api:1.0.0'
+    implementation 'io.github.west3436:zas-api:1.1.0'
 
     // Nest the API with the range [your version, next major).
     jarJar('io.github.west3436:zas-api') {
         version {
-            strictly '[1.0.0,2.0)'
-            prefer '1.0.0'
+            strictly '[1.1.0,2.0)'
+            prefer '1.1.0'
         }
     }
 }

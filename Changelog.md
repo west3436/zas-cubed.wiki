@@ -30,7 +30,7 @@ On [GitHub Releases](https://github.com/west3436/zas-cubed/releases/tag/v1.1.0).
 
 ### For mod developers
 
-- **API 1.1.0:** `ExtraSlots`, with `ExtraSlotProvider`, `ExtraSlotVisitor` and `ExtraSlotKind`. A mod with equipment slots of its own registers them, and tanks and masks work from them. Additions only. The jar is on the release; Maven Central gets it later. See [Suits and life support](API-Guide#suits-and-life-support).
+- **API 1.1.0:** `ExtraSlots`, with `ExtraSlotProvider`, `ExtraSlotVisitor` and `ExtraSlotKind`. A mod with equipment slots of its own registers them, and tanks and masks work from them. Additions only. On Maven Central and the release. See [Suits and life support](API-Guide#suits-and-life-support).
 
 ## 1.0.0
 
