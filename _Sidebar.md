@@ -73,6 +73,7 @@
 - [Applied Energistics 2](Applied-Energistics-2)
 - [Create Aeronautics](Create-Aeronautics)
 - [NuclearCraft](NuclearCraft)
+- [Sable](Sable)
 - [Fluid tanks of other mods](Datapack-Fluid-Gases)
 
 **Servers and packs**

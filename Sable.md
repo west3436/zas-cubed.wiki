@@ -1,0 +1,33 @@
+# Sable
+
+*Not in 1.1.0. Arrives with the next release.*
+
+With [Sable](https://modrinth.com/mod/sable) installed, rooms on its moving structures (sub-levels: the ships of [Create Aeronautics](Create-Aeronautics), and anything built with `/sable assemble`) work as rooms anywhere do. They [keep their air](#rooms-keep-their-air) as the structure is built, moves, unloads and comes back; you [breathe the cabin](#on-board) you stand in; and a hole in the hull lets in the dimension's open air.
+
+Nothing is needed but the mods: the adapter is inside the ZAS³ jar and turns itself on. It works with Sable alone, and with any mod built on it.
+
+| | |
+|---|---|
+| Supported | Sable 2.0.0 and newer, for Minecraft 1.21.1 |
+| Older Sable | The adapter stays off, with one warning in the log. All the mods still run |
+| No Sable | Nothing of the adapter loads |
+
+## Rooms keep their air
+
+A room on a structure keeps its gas and its temperature when:
+
+- **the structure is built:** the room's blocks become a sub-level, and the room goes with them;
+- **it splits:** the room goes with the part it is in;
+- **it is taken apart:** the room goes back into the world with its blocks, turned as they are;
+- **it unloads** as it flies where no player is, and loads again when one comes near;
+- **the server restarts.**
+
+Nothing breaches or vents on the way. A room goes only if all of it is among the blocks that move: the air of a hangar the ship leaves stays in the hangar.
+
+A structure that is destroyed, or falls out of the world, takes its air with it.
+
+## On board
+
+- **You breathe the cabin you stand in,** as the world shows it, wherever the structure flies and however it turns. The [HUD](HUD-and-Sounds) and the [hazards](Breathing-and-Hazards) read it, and so do your [internals](Suits-and-Internals), [fire](Fire) and the [multitool](Multitool).
+- **A hole in the hull** opens the cabin to the open air of the dimension the structure is in, as a hole in any room does.
+- **Off the structure,** you breathe the air where you are.
