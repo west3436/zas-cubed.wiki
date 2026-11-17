@@ -16,7 +16,7 @@ Worn on the head. Both **seal your breathing**, so [internals](Suits-and-Interna
 
 The gas mask doesn't filter CO₂ and doesn't add oxygen. In a room short of O₂ or full of CO₂, you need internals.
 
-With [Mekanism](Mekanism#toxic-gases) installed, the gas mask also filters chlorine, hydrogen chloride and sulfur dioxide.
+With [Mekanism](Mekanism#toxic-gases) installed, the gas mask also filters chlorine, hydrogen chloride and sulfur dioxide. With [NuclearCraft](NuclearCraft#toxic-gases), it filters its seven toxic gases, and with Nuclear Radiation both masks keep [its radioactive gas](NuclearCraft#nuclear-radiation) out.
 
 With [Curios or Accessories](Curios-and-Accessories#masks) installed, a mask also works from Curios' head slot or Accessories' face slot.
 

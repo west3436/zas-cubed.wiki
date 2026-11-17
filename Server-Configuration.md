@@ -10,6 +10,7 @@ ZAS³'s config files are split by who owns each setting. Data that pack makers t
 | `zas-adastra-server.toml` | The server operator | The [Ad Astra](Ad-Astra#oxygen-distributors) adapter's mode. Only there with Ad Astra installed |
 | `zas-ae2-server.toml` | The server operator | The [Applied Energistics 2](Applied-Energistics-2#settings) adapter. Only there with AE2 installed |
 | `zas-aeronautics-server.toml` | The server operator | The [Create Aeronautics](Create-Aeronautics#settings) adapter. Only there with Aeronautics installed |
+| `zas-nuclearcraft-server.toml` | The server operator | The [NuclearCraft](NuclearCraft#settings) adapter's reactor heat. Only there with NuclearCraft installed |
 | `zas_atmos-startup.toml` | The installation, the same on the server and every client | Whether ZAS³ Atmospherics loads at all: see [below](#zas_atmos-startuptoml) |
 | `zas-common.toml`, `zas-client.toml` | The installation and each player | Threads, display units: see [Client configuration](Client-Configuration) |
 
@@ -33,6 +34,7 @@ NeoForge reloads a config file when it changes on disk, so edits need no restart
 | `zas-mekanism-server.toml` | The next time each setting is used |
 | `zas-adastra-server.toml` | Each entity's next check |
 | `zas-ae2-server.toml` | The next gas to leave ME storage |
+| `zas-nuclearcraft-server.toml` | The next atmos tick |
 
 **Restart-only** settings keep the value they had at startup: `[atmos] single_threaded` and the common config's `worker_threads`. In singleplayer, leaving and reloading the world counts as a restart. `zas_atmos-startup.toml` is read once when the game starts, so it needs the game itself restarted.
 

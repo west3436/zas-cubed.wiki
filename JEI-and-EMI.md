@@ -65,7 +65,7 @@ Devices and blocks that make or use gas aren't in the viewer:
 
 ## For pack makers
 
-- **Colour.** A gas shows in its `visibility.color`. Without one, the eight built-in gases keep the colours the device windows use, and any other gas is grey. `visibility` also makes the gas show in the world.
+- **Colour.** A gas shows in its `visibility.color`. Without one, the eight built-in gases and those the [Mekanism](Mekanism#gases-the-adapter-adds) and [NuclearCraft](NuclearCraft#gases) adapters add keep the colours the device windows use, and any other gas is grey. `visibility` also makes the gas show in the world.
 - **Gas names** come from the gas's `name` translation key.
 - **Tag names** come from the translation key `gas_tag.<namespace>.<path>`. A tag without one shows as `#namespace:path`.
 - **Reactions** resend to players after `/reload`.

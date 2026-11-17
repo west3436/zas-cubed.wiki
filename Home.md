@@ -19,7 +19,7 @@ Sealed rooms hold real air: oxygen, nitrogen, CO₂ and more, at a pressure and 
 - How the air works: [zones and pressure](Zones-and-Pressure), [gases](Gases), [heat](Heat), [fire](Fire), [airflow](Airflow)
 - Staying alive: [breathing and hazards](Breathing-and-Hazards), [suits and internals](Suits-and-Internals), [gas tanks](Gas-Tanks), [HUD and sounds](HUD-and-Sounds)
 - [Power](Power)
-- With other mods: [Mekanism](Mekanism), [Ad Astra](Ad-Astra), [Jade](Jade), [JEI and EMI](JEI-and-EMI), [CC: Tweaked](CC-Tweaked), [Curios and Accessories](Curios-and-Accessories), [PneumaticCraft](PneumaticCraft), [Applied Energistics 2](Applied-Energistics-2), [Create Aeronautics](Create-Aeronautics), and [other mods' gas tanks](Datapack-Fluid-Gases)
+- With other mods: [Mekanism](Mekanism), [Ad Astra](Ad-Astra), [Jade](Jade), [JEI and EMI](JEI-and-EMI), [CC: Tweaked](CC-Tweaked), [Curios and Accessories](Curios-and-Accessories), [PneumaticCraft](PneumaticCraft), [Applied Energistics 2](Applied-Energistics-2), [Create Aeronautics](Create-Aeronautics), [NuclearCraft](NuclearCraft), and [other mods' gas tanks](Datapack-Fluid-Gases)
 
 ## Server owners and pack makers
 
