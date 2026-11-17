@@ -44,7 +44,7 @@ Each piece is a tank for [internals](Suits-and-Internals#internals) while it hol
 
 - **Switch internals on** with the ZAS³ internals key.
 - **It delivers at 101.3 kPa,** as a gas tank does.
-- **Which piece:** internals look in their [usual order](Suits-and-Internals#which-tank): chestplate, helmet, leggings, boots. A piece under 1 bar is passed over, so when the chestplate runs low the helmet takes over.
+- **Which piece:** internals look in their [usual order](Suits-and-Internals#which-tank): chestplate, helmet, leggings, boots. A piece under 1 bar is passed over, so when the chestplate runs low the helmet takes over. When every piece is under 1 bar and you carry no other tank, internals switch off.
 - **The air is taken out of the piece.** Its pressure falls as PneumaticCraft shows it, and its upgrades have less to run on.
 - **How long:** from 10 bar, the chestplate lasts about an hour, each other piece about half an hour. The whole set lasts about two and a half hours, less what the upgrades use.
 - A piece in your hotbar or offhand counts too, as a gas tank there would.

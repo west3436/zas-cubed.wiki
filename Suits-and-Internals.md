@@ -30,7 +30,7 @@ Internals work when all three hold:
 2. A gas tank, with pressure at least its output pressure.
 3. The tank's output isn't Closed (0 kPa).
 
-If one is missing, pressing **I** leaves internals off and says why.
+If one is missing, pressing **I** leaves internals off and says why. Take the mask or helmet off, or the tank away, and internals switch themselves off within 2 seconds, with the same message. An empty tank leaves them on, failing, until you refill or switch them off.
 
 | Message | Meaning |
 |---|---|
@@ -40,7 +40,7 @@ If one is missing, pressing **I** leaves internals off and says why.
 | Internals off: empty tank | The tank found is empty or closed |
 | Internals off | Switched off |
 
-The [HUD](HUD-and-Sounds) shows an internals row: off, on or failing, and the tank's pressure. Internals stay on through death.
+The [HUD](HUD-and-Sounds) shows an internals row: off, on or failing, and the tank's pressure. Internals stay on through death if you keep your mask and tank. Respawn without them and internals are off.
 
 ### Which tank
 

@@ -11,6 +11,8 @@
 - **NuclearCraft: Neoteric, 1.3.2 and newer.** Its gases are ZAS³ gases, in its tanks and in ZAS³'s pipes: argon, neon, helium, helium-3, radon, fluoromethane and seven toxic ones that a gas mask filters. Its steams are water vapour at their own temperatures. A fission reactor's heat warms the room it stands in, and the HEV suit is rated as the MekaSuit. With Nuclear Radiation, ZAS³'s masks keep its radioactive gas out. Chlorine, sulfur dioxide, ethene, deuterium and tritium, which it shares with Mekanism, now come with either mod, and another mod's fluids of them join a pipe. See [NuclearCraft](NuclearCraft).
 - **Sable, 2.0.0 and newer.** Rooms on its moving structures, such as Create Aeronautics' ships, keep their air when the structure is built, split, taken apart, unloaded and reloaded, and across a restart. You breathe the cabin you stand in, and the HUD and hazards read it; a hole in the hull lets in the dimension's open air. See [Sable](Sable).
 - **ME gas cells.** Gas storage cells, 1k to 256k, hold gas in AE2's drives and ME chests, 325,120 mol of one gas in a 1k, up to 18 gases each. Portable gas cells carry their own terminal. Make them from a gold gas cell housing and AE2's storage components; an empty cell comes apart again. See [Applied Energistics 2](Applied-Energistics-2#gas-cells).
+- Internals stayed on after the mask or the tank was taken away, so pressing **I** to put them back on switched them off. They now switch off on their own within 2 seconds and say why, and a respawn without a mask and tank starts with them off. An empty tank still leaves them on.
+- EMI and other recipe viewers show names for ZAS³'s tags, such as Shows HUD and Batteries.
 
 ## 1.1.0
 
