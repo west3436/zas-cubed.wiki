@@ -50,6 +50,8 @@ Methane has two pages. The second, marked O₂ <18%, is how it burns in thin oxy
 
 Temperatures and pressures are in [your units](Client-Configuration).
 
+**With [Applied Energistics 2](Applied-Energistics-2)** *(not in 1.1.0)*, drag a gas from EMI onto a bus's or level emitter's filter to set it to that gas. Only EMI does this: AE2 for 1.21.1 takes nothing dragged from JEI.
+
 The pages show what the server sends, so a datapack's gases and reactions are there too. The oxygen fire needs comes from the server's settings.
 
 ## What the pages don't show

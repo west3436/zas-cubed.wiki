@@ -5,6 +5,7 @@
 - **Other mods' gas tanks.** A ZAS³ pipe joins any mod's fluid tank of oxygen, hydrogen, steam or another gas, matched by shared fluid tags such as `#c:oxygen`, and other mods' fluid pipes fill and drain ZAS³'s pipes. 1 mB is 1 L at one atmosphere, for every mod: the setting moved from `zas-mekanism-server.toml` to `[units]` in `zas-server.toml`. A datapack maps more tags. See [Fluid gases](Datapack-Fluid-Gases).
 - **API 1.2.0:** `Millibuckets`, `GasPurity` and `GasHandlerView`, and `ZasApiProvider.litresPerMillibucket()`. Additions only.
 - **PneumaticCraft: Repressurized, 8.0.3 and newer.** Pneumatic Armor is rated as the softsuit, and its air feeds your internals. Machines and tubes that leak fill the room with standard air, and its heat blocks warm and cool the rooms they stand in. See [PneumaticCraft](PneumaticCraft).
+- **Applied Energistics 2, 19.0.24 and newer.** Each gas is a type of stack in ME, shown in moles with its icon. Storage buses keep gas in large gas tanks, pipes and connector ports, or any mod's gas block; import and export buses move it in and out, gas by gas. With EMI, drag a gas onto a bus's filter. Gas leaves ME at 293.15 K, which a server can change. See [Applied Energistics 2](Applied-Energistics-2).
 
 ## 1.1.0
 

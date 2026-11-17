@@ -70,6 +70,7 @@
 - [Curios and Accessories](Curios-and-Accessories)
 - [KubeJS](KubeJS)
 - [PneumaticCraft](PneumaticCraft)
+- [Applied Energistics 2](Applied-Energistics-2)
 - [Fluid tanks of other mods](Datapack-Fluid-Gases)
 
 **Servers and packs**
