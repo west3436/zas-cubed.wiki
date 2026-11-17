@@ -214,6 +214,7 @@ Fired on `NeoForge.EVENT_BUS`, on the server thread, when the atmos tick that ca
 | `ZoneDissolvedEvent` | A zone is gone with its gas, not by merging |
 | `ZonePausedEvent` | A zone stopped being simulated, say because part of it unloaded |
 | `ZoneResumedEvent` | A paused zone is simulated again |
+| `ZoneRelocatedEvent` | A zone arrived where a mover put its blocks. `from()` and `fromDimension()` say where it was. Not in 1.1.0. See [Moving blocks with their air](#moving-blocks-with-their-air) |
 
 ```java
 @SubscribeEvent
@@ -307,6 +308,34 @@ boolean burns = Fires.canBurnIn(Atmospheres.at(level, pos).mixture()); // enough
 - **Their planets:** register an [ambient seed](#supplying-a-dimensions-air).
 - **Their suits:** ship [protection data](Datapack-Life-Support#protection), and provide `IInternalSupply.ITEM` for the piece that holds the oxygen. Answer true from its `alwaysOn()` if the suit has no switch of its own: it's then breathed whenever the wearer's breathing is sealed, without the internals key.
 - **Without ZAS³** the preset is `NORMAL`, no zone touches anything, `canBurnIn` uses the default minimums, and providers and seeds are never asked.
+
+## Moving blocks with their air
+
+*Not in 1.1.0. Arrives with the next release.*
+
+For a mod that moves a box of blocks: a ship that takes off, a structure picked up and set down, a sub-level moved to a plot far away. Each room wholly inside the box goes with the blocks, within a dimension or into another, with or without a quarter turn. It arrives with the same moles of each gas, the same temperature and the same pins. Nothing breaches, vents or pushes on the way, and an entity you carry along keeps breathing and isn't hurt.
+
+```java
+RelocationTicket ticket = Relocations.begin(level, box, SourceId.of("mymod", "ship"));
+// Copy the blocks, block entities and entities, then take them away and set them down,
+// each block state turned with destination.rotation().
+Destination destination = new Destination(targetLevel, pivot, target, Rotation.CLOCKWISE_90);
+Relocations.complete(ticket, destination).thenAccept(result -> {
+    // result.outcome(): MOVED, or why nothing moved
+    // result.zones(): each room's id before and after
+    // result.left(): rooms the box cut through, which stayed
+});
+```
+
+- **Order:** begin before any block changes, and complete once every block is in place, in the same game tick if you can. Begin and complete may be called in the same tick. Or `cancel(ticket)` if the move doesn't happen.
+- **Where blocks go:** `Destination` puts the block at `pivot` at `target` and turns the rest about it, as a structure template is placed. `Destination.offset(level, offset)` is a move without a turn. The far plot of a sub-level mod is a same-level move, so a `Destination` from the world position to the plot covers it.
+- **Rooms the box cuts through** stay, and react to the blocks leaving as to any change: a hangar the box cuts loses the cells of the ship's hull and keeps its air. A room that lands where another room was takes those cells, and that room keeps its gas.
+- **Block entities** that hand gas back to the world when removed check `Relocations.isMoving(level, pos)` and keep it, since you carry their data. ZAS³'s own pipes, devices and canisters do, so copy each block entity's data before you remove its block. `BlocksMovedEvent` fires when you complete, so a block that links to others by position can follow them; ZAS³'s controllers do.
+- **Events:** each room fires `ZoneRelocatedEvent` where it arrives, with its id there, `from()` and `fromDimension()`.
+- **Refusals:** a move fails whole, with the reason in the outcome: `PAUSED` (a room or the dimension is paused), `BUSY` (another move holds a room), `TOO_LARGE` (more cells than [`relocation_max_cells`](Server-Configuration#atmos-the-simulation)), `UNLOADED` (a chunk isn't loaded; at complete the ticket stays open, so complete again), `TIMED_OUT` (not completed within `relocation_timeout_seconds`) and `ENDED`.
+- **A save or a restart** mid-move loses and doubles nothing: until it completes, the rooms are saved where they started, and a restart cancels the ticket. Once they have left, the destination's data holds them until they arrive.
+- **Threads:** server thread only. Futures complete when the atmos tick that applies the step is applied.
+- **Without ZAS³** every step completes at once with `ABSENT`, and `isMoving` is false.
 
 ## Fire
 
