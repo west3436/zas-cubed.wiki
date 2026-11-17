@@ -22,6 +22,7 @@ NeoForge reloads a config file when it changes on disk, so edits need no restart
 | `preset`, `[preset_options]`, `excluded_dimensions` | The next lookup; for the simulation, its next atmos tick |
 | `[atmos]`, except `single_threaded` | The next atmos tick |
 | `[heat]` | The next atmos tick |
+| `[units]` | The next time gas crosses to or from another mod |
 | `[breathing]`, `[hazards]`, `[protection]` | Each entity's next check, at most `check_interval_ticks` away |
 | `[airflow]` | The next game tick. Which blocks break, the next atmos tick |
 | `[fire]` | The next check; for gas fires, the next atmos tick |
@@ -67,6 +68,14 @@ A value out of range takes its default when the file is read, with a warning in 
 | `wall_thickness` | `3` | How many blocks deep a wall is searched for the space beyond it, 1 to 16. Past that, heat goes to the ground at the open air's temperature |
 | `near_vacuum_percent` | `1.0` | A zone thinner than this percentage of standard air's density neither conducts nor radiates |
 | `emissivity` | `0.9` | The emissivity of a wall's outer face toward a vacuum, 0 to 1 |
+
+### `[units]`
+
+*Not in 1.1.0. Arrives with the next release.*
+
+| Key | Default | Meaning |
+|---|---|---|
+| `litres_per_millibucket` | `1.0` | Litres of gas, at 101.325 kPa and 20 °C, in 1 mB of any other mod's gas: a [Mekanism](Mekanism#amounts) chemical or a [fluid](Datapack-Fluid-Gases#amounts). 0.001 to 1,000. Until 1.1.0 it was Mekanism's own setting |
 
 ### `[breathing]`
 
@@ -212,6 +221,7 @@ A [firelock](Firelock) draws nothing, so it has no key.
 | `[containers] explosion_power_cap` | `16.0` | The most power a tank or canister explosion can have, 0 to 64. TNT is 4 |
 | `[gear] hardsuit_slowdown` | `0.1` | The share of movement speed each hardsuit piece takes away, 0 to 0.25. At 0.1, the full suit leaves 60 %. 0 turns it off |
 | `[radiators] conductance` | `20.0` | Each radiator pipe segment's heat exchange with the gas around it, in W/K, 0 to 10,000. 0 stops it; it still radiates in a vacuum |
+| `[fluids] min_purity` | `0.99` | The least share, 0 to 1, that one gas must be of a pipe's contents for that gas to leave into [another mod's fluid tank](Datapack-Fluid-Gases). Only as much leaves as keeps what stays at this share. `0`: each gas leaves on its own. Not in 1.1.0 |
 | `[radiators] emissivity` | `0.9` | Each radiator pipe segment's emissivity in a vacuum, over 1 m², 0 to 1. 0 stops it radiating |
 
 ## `zas_atmos-startup.toml`

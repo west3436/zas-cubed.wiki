@@ -30,7 +30,7 @@ Mekanism counts chemicals in mB. ZAS³ counts gas in moles.
 
 Gas turns into whole mB only, rounded down. The rest stays where it was, so nothing is made or lost.
 
-The factor is a [server setting](#settings).
+The factor is ZAS³'s own server setting, `[units] litres_per_millibucket` in [`zas-server.toml`](Server-Configuration#units), shared with [other mods' fluid tanks](Datapack-Fluid-Gases). Until 1.1.0 it was in `zas-mekanism-server.toml`.
 
 ## Which chemicals are gases
 
@@ -54,6 +54,8 @@ The factor is a [server setting](#settings).
 | `zas:methane` | `zas:methane` | |
 
 Every other chemical stays in Mekanism: liquids such as brine and sulfuric acid, metals, radioactive chemicals, infuse types, pigments and slurries. A [datapack](#datapack-the-chemical-map) can add more.
+
+Mekanism's fluids are not gases either. Its liquid oxygen, liquid hydrogen and the other liquefied gases are in `#zas_atmos:never_gas`, so they stay out of pipes even though they carry the gases' `c:` tags. A Mekanism block with both a chemical tank and a fluid tank joins a pipe through its chemicals only. See [Fluid gases](Datapack-Fluid-Gases).
 
 ## Tubes, tanks and pipes
 
@@ -308,7 +310,6 @@ A reactor's ports are heat blocks, so a reactor in a sealed, pressurised room wa
 
 | Key | Default | Meaning |
 |---|---|---|
-| `[units] litres_per_millibucket` | `1.0` | Litres of gas, at 101.325 kPa and 20 °C, in 1 mB of any chemical, 0.001 to 1,000 |
 | `[connection] min_purity` | `0.99` | The least share, 0 to 1, that one gas must be of a pipe's contents for that gas to leave into a tube, tank or machine. Only as much leaves as keeps what stays at this share. `0`: each gas leaves on its own |
 | `[gear] scuba_protects` | `false` | `true`: a Scuba Mask and Scuba Tank worn together protect against every pressure and temperature, switched on or not |
 | `[venting] enabled` | `true` | Release what Mekanism deletes as gas. `false`: Mekanism deletes it, as without ZAS³ |

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Other mods' gas tanks.** A ZAS³ pipe joins any mod's fluid tank of oxygen, hydrogen, steam or another gas, matched by shared fluid tags such as `#c:oxygen`, and other mods' fluid pipes fill and drain ZAS³'s pipes. 1 mB is 1 L at one atmosphere, for every mod: the setting moved from `zas-mekanism-server.toml` to `[units]` in `zas-server.toml`. A datapack maps more tags. See [Fluid gases](Datapack-Fluid-Gases).
+- **API 1.2.0:** `Millibuckets`, `GasPurity` and `GasHandlerView`, and `ZasApiProvider.litresPerMillibucket()`. Additions only.
+
 ## 1.1.0
 
 On [GitHub Releases](https://github.com/west3436/zas-cubed/releases/tag/v1.1.0). Changes since 1.0.0:

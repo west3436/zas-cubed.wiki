@@ -16,6 +16,7 @@ Most of what ZAS³ knows about the world is data: the gases, each dimension's op
 | Hazard profiles | `data/<ns>/zas/hazard_profile/<path>.json` | [Life support](Datapack-Life-Support) |
 | Protection | `data/<ns>/zas/protection/<path>.json` | [Life support](Datapack-Life-Support#protection) |
 | Mekanism chemical map | `data/<ns>/zas/mekanism_chemical/<path>.json` | [Mekanism](Mekanism#datapack-the-chemical-map) |
+| Fluid gases (a fluid tag's gas) | `data/<ns>/zas/fluid_gas/<path>.json` | [Fluid gases](Datapack-Fluid-Gases) |
 | Block, item and entity tags | `data/zas/tags/...` | [Tags](Datapack-Tags) |
 | Recipes | `data/zas_atmos/recipe/<item>.json` | [Recipes](#recipes) below |
 

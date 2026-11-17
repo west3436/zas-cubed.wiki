@@ -69,6 +69,7 @@
 - [CC: Tweaked](CC-Tweaked)
 - [Curios and Accessories](Curios-and-Accessories)
 - [KubeJS](KubeJS)
+- [Fluid tanks of other mods](Datapack-Fluid-Gases)
 
 **Servers and packs**
 - [Presets](Presets)
@@ -82,6 +83,7 @@
   - [Fire and reactions](Datapack-Fire-and-Reactions)
   - [Life support](Datapack-Life-Support)
   - [Tags](Datapack-Tags)
+  - [Fluid gases](Datapack-Fluid-Gases)
 
 **Developers**
 - [API guide](API-Guide)
