@@ -2,7 +2,7 @@
 
 *Not in 1.1.0. Arrives with the next release.*
 
-With [Applied Energistics 2](https://modrinth.com/mod/ae2) installed, each gas is a type of stack your ME network holds, next to items and fluids. Import, export and storage buses work on [pipes](Pipe), [connector ports](Connector-Port), [large gas tanks](Large-Gas-Tank), and any other mod's block that offers ZAS³ gas.
+With [Applied Energistics 2](https://modrinth.com/mod/ae2) installed, each gas is a type of stack your ME network holds, next to items and fluids. [Gas cells](#gas-cells) hold it in drives, and import, export and storage buses work on [pipes](Pipe), [connector ports](Connector-Port), [large gas tanks](Large-Gas-Tank), and any other mod's block that offers ZAS³ gas.
 
 Nothing is needed but the mods: the adapter is inside the ZAS³ jar and turns itself on.
 
@@ -15,7 +15,9 @@ Nothing is needed but the mods: the adapter is inside the ZAS³ jar and turns it
 
 ## Where the gas is kept
 
-AE2's storage cells hold items or fluids, so none holds gas. **Gas is kept in your tanks**, behind storage buses:
+Gas is kept in [gas cells](#gas-cells) or **in your tanks**, behind storage buses. AE2's own cells hold items or fluids, not gas.
+
+To keep it in your tanks:
 
 1. Put a [large gas tank](Large-Gas-Tank) down, or a pipe network with [canisters](Canister) on [connector ports](Connector-Port).
 2. Put a **storage bus** against a part of it, on a cable of your network.
@@ -36,11 +38,39 @@ The other way round too: where a mod such as NuclearCraft stores a gas as a flui
 
 A canister has no face for a bus. Stand it on a connector port and put the bus under the port.
 
+## Gas cells
+
+**Gas storage cells** hold gas the way AE2's fluid cells hold fluids. Put one in an ME drive or an ME chest. They sit in AE2's own creative tab.
+
+| Cell | Holds, of one gas | Idle power |
+|---|---|---|
+| 1k ME Gas Storage Cell | 325,120 mol | 0.5 AE/t |
+| 4k ME Gas Storage Cell | 1,300,480 mol | 1 AE/t |
+| 16k ME Gas Storage Cell | 5,201,920 mol | 1.5 AE/t |
+| 64k ME Gas Storage Cell | 20,807,680 mol | 2 AE/t |
+| 256k ME Gas Storage Cell | 83,230,720 mol | 2.5 AE/t |
+
+- A cell holds up to 18 gases. Each gas it holds takes room, as a type does in a fluid cell, so a cell of many gases holds less.
+- A byte is 320 mol. A 1k cell holds about what a 1k fluid cell holds in mB, counting 1 mB as 1 L at one atmosphere.
+- The light on a cell in a drive shows how full it is, as for AE2's cells.
+- In a **cell workbench**, set the gases a cell may take, drag them in from [EMI](JEI-and-EMI), and add an inverter, equal distribution or void card.
+
+### Making them
+
+- **ME Gas Cell Housing:** quartz glass and redstone over three gold ingots. AE2's item housing is iron, its fluid housing copper.
+- **A cell:** a housing and one of AE2's storage components, 1k to 256k. Or craft it whole, with the component in the middle of the housing's recipe.
+- **A bigger cell:** a cell and a bigger storage component make the bigger cell, with the gas still in it, and give the smaller component back.
+- **Take one apart:** use an empty cell while sneaking. You get the housing and the component back. A cell with gas in it stays whole.
+
+### Portable gas cells
+
+A **portable gas cell**, 1k to 256k, is a gas cell with its own terminal: use it to see the gases it holds. A gas has no container to take out by hand, as a fluid has its bucket. Make it from an ME chest, an energy cell, a gas cell housing and a storage component. It holds half what a storage cell of its size holds, 161,280 mol for a 1k, and runs on AE power: charge it in an ME charger. It takes energy cards, and the cards a storage cell takes. Used empty while sneaking, it comes apart.
+
 ## Keeping gases apart
 
 ME counts each gas on its own, but a tank holds a mixture. To store gases separately:
 
-- Give each tank its own storage bus.
+- Give each tank its own storage bus. A [gas cell](#gas-cells) is set to its gases in a cell workbench.
 - Set each bus's filter to one gas: use the bus's **partition** button while its tank holds only that gas, or drag the gas in from [EMI](JEI-and-EMI).
 
 An import bus on a tank of air then sends the oxygen to one tank and the nitrogen to the other.
