@@ -336,6 +336,7 @@ Relocations.complete(ticket, destination).thenAccept(result -> {
 - **Refusals:** a move fails whole, with the reason in the outcome: `PAUSED` (a room or the dimension is paused), `BUSY` (another move holds a room), `TOO_LARGE` (more cells than [`relocation_max_cells`](Server-Configuration#atmos-the-simulation)), `UNLOADED` (a chunk isn't loaded; at complete the ticket stays open, so complete again), `TIMED_OUT` (not completed within `relocation_timeout_seconds`) and `ENDED`.
 - **A save or a restart** mid-move loses and doubles nothing: until it completes, the rooms are saved where they started, and a restart cancels the ticket. Once they have left, the destination's data holds them until they arrive.
 - **Threads:** server thread only. Futures complete when the atmos tick that applies the step is applied.
+- **Blocks shown elsewhere:** to name a position to a player, `Relocations.shownAt(level, point)` gives where the world shows it: on a sub-level, where the sub-level is now; anywhere else, the point itself. It works on either side.
 - **Without ZAS³** every step completes at once with `ABSENT`, and `isMoving` is false.
 
 ## Fire

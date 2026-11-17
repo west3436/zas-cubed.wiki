@@ -29,5 +29,6 @@ A structure that is destroyed, or falls out of the world, takes its air with it.
 ## On board
 
 - **You breathe the cabin you stand in,** as the world shows it, wherever the structure flies and however it turns. The [HUD](HUD-and-Sounds) and the [hazards](Breathing-and-Hazards) read it, and so do your [internals](Suits-and-Internals), [fire](Fire) and the [multitool](Multitool).
-- **A hole in the hull** opens the cabin to the open air of the dimension the structure is in, as a hole in any room does.
+- **A hole in the hull** opens the cabin to the open air of the dimension the structure is in, as a hole in any room does. It hisses and puffs at the hole where the structure is, the puffs going out the way it faces, and the rushing air pushes you and mobs on board towards the hole.
+- **Coordinates** that the [Atmos Analyzer](Atmos-Analyzer) and the [controller](Area-Air-Controller) windows show are where the world shows the block. `/zas at` still takes the coordinates where Sable keeps the blocks.
 - **Off the structure,** you breathe the air where you are.

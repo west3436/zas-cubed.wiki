@@ -37,7 +37,7 @@ The window closes if you walk more than 4 blocks beyond your reach from what it 
 | | |
 |---|---|
 | Gauge | A dial with the target's safe range and its danger bands |
-| Target | "Zone N", "Zone N, paused", "Open air", "Local air" or "Unresolved". "Local air" is another mod's air for the place. See [Zones and pressure](Zones-and-Pressure) |
+| Target | Where it reads, as `x, y, z` where the world shows the block (on a [Sable](Sable) structure, where the structure is), then "Zone N", "Zone N, paused", "Open air", "Local air" or "Unresolved". "Local air" is another mod's air for the place. See [Zones and pressure](Zones-and-Pressure) |
 | Pressure, Temperature | In the units you chose in the [client config](Client-Configuration) |
 | Gas bar | Each gas's share of the mixture, in colour |
 | Gas list | Each gas's share and partial pressure. A trace, under 0.1 % or under 0.1 of your pressure unit, has two significant figures: `0.00089%`, `0.00091 kPa` |
