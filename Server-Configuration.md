@@ -9,6 +9,7 @@ ZAS³'s config files are split by who owns each setting. Data that pack makers t
 | `zas-mekanism-server.toml` | The server operator | The [Mekanism](Mekanism#settings) adapter. Only there with Mekanism installed |
 | `zas-adastra-server.toml` | The server operator | The [Ad Astra](Ad-Astra#oxygen-distributors) adapter's mode. Only there with Ad Astra installed |
 | `zas-ae2-server.toml` | The server operator | The [Applied Energistics 2](Applied-Energistics-2#settings) adapter. Only there with AE2 installed |
+| `zas-aeronautics-server.toml` | The server operator | The [Create Aeronautics](Create-Aeronautics#settings) adapter. Only there with Aeronautics installed |
 | `zas_atmos-startup.toml` | The installation, the same on the server and every client | Whether ZAS³ Atmospherics loads at all: see [below](#zas_atmos-startuptoml) |
 | `zas-common.toml`, `zas-client.toml` | The installation and each player | Threads, display units: see [Client configuration](Client-Configuration) |
 

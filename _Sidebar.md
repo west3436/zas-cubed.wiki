@@ -71,6 +71,7 @@
 - [KubeJS](KubeJS)
 - [PneumaticCraft](PneumaticCraft)
 - [Applied Energistics 2](Applied-Energistics-2)
+- [Create Aeronautics](Create-Aeronautics)
 - [Fluid tanks of other mods](Datapack-Fluid-Gases)
 
 **Servers and packs**

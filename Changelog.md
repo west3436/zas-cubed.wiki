@@ -7,6 +7,7 @@
 - **API 1.2.0:** `Millibuckets`, `GasPurity` and `GasHandlerView`, and `ZasApiProvider.litresPerMillibucket()`. `Relocations`, with `RelocationTicket`, `Destination`, `RelocationResult` and `RelocationOutcome`, and the events `ZoneRelocatedEvent` and `BlocksMovedEvent`. Additions only.
 - **PneumaticCraft: Repressurized, 8.0.3 and newer.** Pneumatic Armor is rated as the softsuit, and its air feeds your internals. Machines and tubes that leak fill the room with standard air, and its heat blocks warm and cool the rooms they stand in. See [PneumaticCraft](PneumaticCraft).
 - **Applied Energistics 2, 19.0.24 and newer.** Each gas is a type of stack in ME, shown in moles with its icon. Storage buses keep gas in large gas tanks, pipes and connector ports, or any mod's gas block; import and export buses move it in and out, gas by gas. With EMI, drag a gas onto a bus's filter. Gas leaves ME at 293.15 K, which a server can change. See [Applied Energistics 2](Applied-Energistics-2).
+- **Create Aeronautics, 1.3.0 and newer.** Balloons, wings and propellers follow the density of the open air: less lift in thin or hot air, none in a vacuum, unchanged in the Overworld. A dimension with no air of its own takes it from Sable's `dimension_physics` `base_pressure`. A server setting turns each off. See [Create Aeronautics](Create-Aeronautics).
 
 ## 1.1.0
 
