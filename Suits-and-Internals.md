@@ -16,7 +16,7 @@ A mask alone gets you through smoke or low oxygen. Vacuum, crushing pressure, fi
 | [Magnetic boots](Magnetic-Boots) | | All (feet) | All (feet) | Stop airflow pushing you |
 | Vanilla armour | | No | Heat up to 400 K | |
 
-Other mods' gear counts too: [Mekanism](Mekanism#breathing-gear)'s scuba gear and MekaSuit, and [Ad Astra](Ad-Astra#suits)'s three suits.
+Other mods' gear counts too: [Mekanism](Mekanism#breathing-gear)'s scuba gear and MekaSuit, [Ad Astra](Ad-Astra#suits)'s three suits, and [PneumaticCraft](PneumaticCraft#pneumatic-armor)'s Pneumatic Armor, whose air feeds internals.
 
 With [Curios or Accessories](Curios-and-Accessories) installed, a mask and a tank also work from those mods' slots.
 

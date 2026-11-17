@@ -69,6 +69,7 @@
 - [CC: Tweaked](CC-Tweaked)
 - [Curios and Accessories](Curios-and-Accessories)
 - [KubeJS](KubeJS)
+- [PneumaticCraft](PneumaticCraft)
 - [Fluid tanks of other mods](Datapack-Fluid-Gases)
 
 **Servers and packs**
