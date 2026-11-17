@@ -32,6 +32,8 @@ A bus can touch:
 
 A gas bus leaves alone a tank that holds gas as a fluid or as a [Mekanism](Mekanism) chemical. AE2 reaches those as what they are: a fluid tank with its own fluid buses, a Mekanism tank with Applied Mekanistics. Through both, the same gas would be counted twice.
 
+The other way round too: where a mod such as NuclearCraft stores a gas as a fluid, ZAS³'s gas blocks also show their gas as that fluid to other mods' pipes, but never to AE2. A storage bus on a tank of nitrogen lists the nitrogen once, as gas.
+
 A canister has no face for a bus. Stand it on a connector port and put the bus under the port.
 
 ## Keeping gases apart

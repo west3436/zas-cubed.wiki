@@ -98,6 +98,16 @@ Some mods tag a liquefied gas with its gas's `c:` tag: Mekanism's liquid oxygen 
 
 in `data/zas_atmos/tags/fluid/never_gas.json`.
 
+### No fluid view
+
+A block that reaches ZAS³ gas as gas, and would also reach it as a fluid, would count it twice. Put such blocks in the block tag `#zas_atmos:no_fluid_view` and a gas block next to them shows them no fluid. AE2's cable bus is in it, for [Applied Energistics 2](Applied-Energistics-2)'s buses.
+
+```json
+{ "values": [ { "id": "mymod:gas_port", "required": false } ] }
+```
+
+in `data/zas_atmos/tags/block/no_fluid_view.json`.
+
 ## Invalid files
 
 An invalid file is logged as an error naming the file and the field at fault, and skipped:
