@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+*Not in 1.2.0. Arrives with the next release.*
+
+- **Flung bodies tumble.** Players and mobs a breach lifts off their feet tumble end over end until they land, on any model and with no other mod. Your own view never spins. A client setting, `[effects] tumble`, turns it off. See [Airflow](Airflow#tumbling).
+
 ## 1.2.0
 
 On [GitHub Releases](https://github.com/west3436/zas-cubed/releases/tag/v1.2.0). Changes since 1.1.0:

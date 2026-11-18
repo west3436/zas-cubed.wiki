@@ -24,6 +24,10 @@ At a full atmosphere's difference, the flow next to the opening moves at about 2
 
 If the opening is low, you're pulled into a crawl.
 
+## Tumbling
+
+Players and mobs the flow lifts off their feet tumble end over end, faster the faster they fly, until they land, reach water or lava, or grab a ladder. Your view never spins: you see your own tumble only in third person. Each player can turn it off with `[effects] tumble` in [client configuration](Client-Configuration).
+
 ## Impact
 
 Thrown against a block, you take damage from the speed you lose: up to about 7 HP at a full atmosphere's difference, and at most 12. Armour helps against this.

@@ -2,12 +2,13 @@
 
 ## `zas-client.toml`
 
-Each player's own file, in `config/`. The simulation works in kPa and K. These keys only change how this client shows values.
+Each player's own file, in `config/`. The simulation works in kPa and K. These keys only change what this client shows.
 
 | Key | Default | Choices |
 |---|---|---|
 | `[units] pressure` | `KPA` | `KPA`, `ATM`, `BAR`, `PSI` |
 | `[units] temperature` | `CELSIUS` | `KELVIN`, `CELSIUS`, `FAHRENHEIT` |
+| `[effects] tumble` | `true` | `true`, `false`: whether players and mobs a breach flings [tumble](Airflow#tumbling) |
 
 The units apply to the [HUD](HUD-and-Sounds), device windows, item tooltips, the debug overlay, [Jade](Jade)'s readouts and the [JEI and EMI](JEI-and-EMI) pages. [Commands](Commands) and other server messages always report kPa and K.
 
