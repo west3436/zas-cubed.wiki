@@ -1,7 +1,5 @@
 # Create Aeronautics
 
-*Not in 1.1.0. Arrives with the next release.*
-
 With [Create Aeronautics](https://modrinth.com/mod/create-aeronautics) installed, its balloons, wings and propellers [follow the open air](#lift-follows-the-air): they lift less in thin or hot air and not at all in a vacuum. A dimension with no air of its own can [take it from Sable's data](#air-from-sables-data).
 
 Nothing is needed but the mods: the adapter is inside the ZAS³ jar and turns itself on. Aeronautics needs Create and Sable, as it always does.

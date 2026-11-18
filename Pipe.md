@@ -15,7 +15,7 @@ Carries gas. Connected pipes and the devices on them form one [network](Pipe-Net
 - Joins by itself, on all six faces, to anything that connects back: pipes, caps, valve ends, the bottom of a [connector port](Connector-Port), the underside of a [large gas tank](Large-Gas-Tank), devices' pipe faces, and other mods' gas storage blocks.
 - **Other mods' pipes and machines join it too,** on any face: to them a pipe is a gas store holding its whole network. What they push in stops at 4,500 kPa, a pump's highest pressure.
 - **Mekanism's** pressurized tubes, tanks and machines join it: see [Mekanism](Mekanism#tubes-tanks-and-pipes).
-- **Other mods' fluid tanks** of a gas, such as oxygen or steam, join it, and their fluid pipes fill and drain it: see [Fluid gases](Datapack-Fluid-Gases). Not in 1.1.0.
+- **Other mods' fluid tanks** of a gas, such as oxygen or steam, join it, and their fluid pipes fill and drain it: see [Fluid gases](Datapack-Fluid-Gases).
 - **Open ends leak.** A pipe with fewer than two connections leaks into its block's air. Cap it with a [pipe end cap](Pipe-End-Cap), or end it on a device or a shut valve.
 - **Through a station wall:** use a pipe on a [station wall](Station-Walls-and-Glass#pipes-through-walls) and it goes into the wall, which stays sealed. A pipe in a wall never leaks.
 - **In a floor:** use a pipe on a [floor grille](Floor-Grille), or a grille on a placed pipe, and the pipe lies in a full, sealed block that you can walk on and see it through. A pipe in a grille never leaks.

@@ -27,13 +27,13 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.github.west3436:zas-api:1.1.0'
+    implementation 'io.github.west3436:zas-api:1.2.0'
 
     // Nest the API with the range [your version, next major).
     jarJar('io.github.west3436:zas-api') {
         version {
-            strictly '[1.1.0,2.0)'
-            prefer '1.1.0'
+            strictly '[1.2.0,2.0)'
+            prefer '1.2.0'
         }
     }
 }
@@ -214,7 +214,7 @@ Fired on `NeoForge.EVENT_BUS`, on the server thread, when the atmos tick that ca
 | `ZoneDissolvedEvent` | A zone is gone with its gas, not by merging |
 | `ZonePausedEvent` | A zone stopped being simulated, say because part of it unloaded |
 | `ZoneResumedEvent` | A paused zone is simulated again |
-| `ZoneRelocatedEvent` | A zone arrived where a mover put its blocks. `from()` and `fromDimension()` say where it was. Not in 1.1.0. See [Moving blocks with their air](#moving-blocks-with-their-air) |
+| `ZoneRelocatedEvent` | A zone arrived where a mover put its blocks. `from()` and `fromDimension()` say where it was. See [Moving blocks with their air](#moving-blocks-with-their-air) |
 
 ```java
 @SubscribeEvent
@@ -310,8 +310,6 @@ boolean burns = Fires.canBurnIn(Atmospheres.at(level, pos).mixture()); // enough
 - **Without ZAS³** the preset is `NORMAL`, no zone touches anything, `canBurnIn` uses the default minimums, and providers and seeds are never asked.
 
 ## Moving blocks with their air
-
-*Not in 1.1.0. Arrives with the next release.*
 
 For a mod that moves a box of blocks: a ship that takes off, a structure picked up and set down, a sub-level moved to a plot far away. Each room wholly inside the box goes with the blocks, within a dimension or into another, with or without a quarter turn. It arrives with the same moles of each gas, the same temperature and the same pins. Nothing breaches, vents or pushes on the way, and an entity you carry along keeps breathing and isn't hurt.
 

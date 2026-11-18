@@ -30,7 +30,7 @@ Mekanism counts chemicals in mB. ZAS³ counts gas in moles.
 
 Gas turns into whole mB only, rounded down. The rest stays where it was, so nothing is made or lost.
 
-The factor is ZAS³'s own server setting, `[units] litres_per_millibucket` in [`zas-server.toml`](Server-Configuration#units), shared with [other mods' fluid tanks](Datapack-Fluid-Gases). Until 1.1.0 it was in `zas-mekanism-server.toml`.
+The factor is ZAS³'s own server setting, `[units] litres_per_millibucket` in [`zas-server.toml`](Server-Configuration#units), shared with [other mods' fluid tanks](Datapack-Fluid-Gases). Before 1.2.0 it was in `zas-mekanism-server.toml`.
 
 ## Which chemicals are gases
 

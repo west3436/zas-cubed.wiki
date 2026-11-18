@@ -1,7 +1,5 @@
 # Sable
 
-*Not in 1.1.0. Arrives with the next release.*
-
 With [Sable](https://modrinth.com/mod/sable) installed, rooms on its moving structures (sub-levels: the ships of [Create Aeronautics](Create-Aeronautics), and anything built with `/sable assemble`) work as rooms anywhere do. They [keep their air](#rooms-keep-their-air) as the structure is built, moves, unloads and comes back; you [breathe the cabin](#on-board) you stand in; and a hole in the hull lets in the dimension's open air.
 
 Nothing is needed but the mods: the adapter is inside the ZAS³ jar and turns itself on. It works with Sable alone, and with any mod built on it.

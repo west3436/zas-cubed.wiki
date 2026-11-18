@@ -1,7 +1,5 @@
 # PneumaticCraft
 
-*Not in 1.1.0. Arrives with the next release.*
-
 With [PneumaticCraft: Repressurized](https://modrinth.com/mod/pneumaticcraft-repressurized) installed:
 
 - Pneumatic Armor [is a suit](#pneumatic-armor), and its air [feeds your internals](#its-air-for-internals).

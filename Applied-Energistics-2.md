@@ -1,7 +1,5 @@
 # Applied Energistics 2
 
-*Not in 1.1.0. Arrives with the next release.*
-
 With [Applied Energistics 2](https://modrinth.com/mod/ae2) installed, each gas is a type of stack your ME network holds, next to items and fluids. [Gas cells](#gas-cells) hold it in drives, and import, export and storage buses work on [pipes](Pipe), [connector ports](Connector-Port), [large gas tanks](Large-Gas-Tank), and any other mod's block that offers ZAS³ gas.
 
 Nothing is needed but the mods: the adapter is inside the ZAS³ jar and turns itself on.

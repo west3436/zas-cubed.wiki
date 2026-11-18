@@ -1,7 +1,5 @@
 # NuclearCraft
 
-*Not in 1.1.0. Arrives with the next release.*
-
 With [NuclearCraft: Neoteric](https://modrinth.com/mod/nuclearcraft-neoteric) installed:
 
 - Its gases [are ZAS³ gases](#gases), in its tanks and in ZAS³'s pipes. The toxic ones [harm](#toxic-gases), and a gas mask filters them.

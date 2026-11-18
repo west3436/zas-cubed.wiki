@@ -63,8 +63,8 @@ A value out of range takes its default when the file is read, with a warning in 
 | `delete_displaced_gas` | `false` | When a block fills a cell: `false` keeps its gas in the zone, so pressure rises; `true` deletes it, as SS13 does |
 | `sealed_zone_dissolve_seconds` | `60` | How long a sealed room's air must match the open air before its zone dissolves, in seconds. Pinned zones never dissolve, nor does a room holding a gas at half its lowest [hazard threshold](Datapack-Life-Support#hazard-profiles) or more |
 | `enclosure_max_cells` | `102400` | The most cells a sealed space can have and still become a zone, 1 to 102,400: by default a hall 5 × 5 chunks wide and 16 blocks high. Larger spaces count as open air. A higher limit costs more worker time when large roofed spaces or caves are checked. Zones that formed under another limit stay as they are |
-| `relocation_max_cells` | `102400` | The most cells the rooms of one move by another mod can have, 0 to 16,777,216, such as a ship taking off. A larger move fails and its rooms stay where they are. See [Moving blocks with their air](API-Guide#moving-blocks-with-their-air). Not in 1.1.0 |
-| `relocation_timeout_seconds` | `30` | How long another mod may take to complete a move, 1 to 3,600 s. After that it is cancelled and the rooms carry on where they are. Not in 1.1.0 |
+| `relocation_max_cells` | `102400` | The most cells the rooms of one move by another mod can have, 0 to 16,777,216, such as a ship taking off. A larger move fails and its rooms stay where they are. See [Moving blocks with their air](API-Guide#moving-blocks-with-their-air) |
+| `relocation_timeout_seconds` | `30` | How long another mod may take to complete a move, 1 to 3,600 s. After that it is cancelled and the rooms carry on where they are |
 
 ### `[heat]`
 
@@ -78,11 +78,9 @@ A value out of range takes its default when the file is read, with a warning in 
 
 ### `[units]`
 
-*Not in 1.1.0. Arrives with the next release.*
-
 | Key | Default | Meaning |
 |---|---|---|
-| `litres_per_millibucket` | `1.0` | Litres of gas, at 101.325 kPa and 20 °C, in 1 mB of any other mod's gas: a [Mekanism](Mekanism#amounts) chemical or a [fluid](Datapack-Fluid-Gases#amounts). 0.001 to 1,000. Until 1.1.0 it was Mekanism's own setting |
+| `litres_per_millibucket` | `1.0` | Litres of gas, at 101.325 kPa and 20 °C, in 1 mB of any other mod's gas: a [Mekanism](Mekanism#amounts) chemical or a [fluid](Datapack-Fluid-Gases#amounts). 0.001 to 1,000. Before 1.2.0 it was Mekanism's own setting |
 
 ### `[breathing]`
 
@@ -228,7 +226,7 @@ A [firelock](Firelock) draws nothing, so it has no key.
 | `[containers] explosion_power_cap` | `16.0` | The most power a tank or canister explosion can have, 0 to 64. TNT is 4 |
 | `[gear] hardsuit_slowdown` | `0.1` | The share of movement speed each hardsuit piece takes away, 0 to 0.25. At 0.1, the full suit leaves 60 %. 0 turns it off |
 | `[radiators] conductance` | `20.0` | Each radiator pipe segment's heat exchange with the gas around it, in W/K, 0 to 10,000. 0 stops it; it still radiates in a vacuum |
-| `[fluids] min_purity` | `0.99` | The least share, 0 to 1, that one gas must be of a pipe's contents for that gas to leave into [another mod's fluid tank](Datapack-Fluid-Gases). Only as much leaves as keeps what stays at this share. `0`: each gas leaves on its own. Not in 1.1.0 |
+| `[fluids] min_purity` | `0.99` | The least share, 0 to 1, that one gas must be of a pipe's contents for that gas to leave into [another mod's fluid tank](Datapack-Fluid-Gases). Only as much leaves as keeps what stays at this share. `0`: each gas leaves on its own |
 | `[radiators] emissivity` | `0.9` | Each radiator pipe segment's emissivity in a vacuum, over 1 m², 0 to 1. 0 stops it radiating |
 
 ## `zas_atmos-startup.toml`

@@ -1,7 +1,5 @@
 # Fluid gases
 
-*Not in 1.1.0. Arrives with the next release.*
-
 Many mods keep their gases as fluids: oxygen, hydrogen or steam in a fluid tank, moved by fluid pipes. ZAS³ matches those fluids to its gases by **fluid tag**, so a tank of another mod's oxygen joins a ZAS³ pipe, and a pipe of oxygen fills that mod's fluid pipes, with no adapter for that mod.
 
 This page is for pack makers: which tags are mapped, how to map more, and how fluid amounts become gas.

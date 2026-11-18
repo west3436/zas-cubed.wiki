@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
+
+On [GitHub Releases](https://github.com/west3436/zas-cubed/releases/tag/v1.2.0). Changes since 1.1.0:
 
 - **Other mods' gas tanks.** A ZAS³ pipe joins any mod's fluid tank of oxygen, hydrogen, steam or another gas, matched by shared fluid tags such as `#c:oxygen`, and other mods' fluid pipes fill and drain ZAS³'s pipes. 1 mB is 1 L at one atmosphere, for every mod: the setting moved from `zas-mekanism-server.toml` to `[units]` in `zas-server.toml`. A datapack maps more tags. See [Fluid gases](Datapack-Fluid-Gases).
 - **Rooms move with their blocks.** A mod that moves blocks, such as a ship that takes off or a sub-level, can carry the rooms inside along, into another dimension too. They keep their gas, temperature and pins, nothing breaches or vents on the way, and ZAS³'s pipes, devices and controllers keep their gas and links. Two new settings in `[atmos]`: `relocation_max_cells` and `relocation_timeout_seconds`. See [Moving blocks with their air](API-Guide#moving-blocks-with-their-air).
