@@ -30,6 +30,12 @@ The controller sets its mode every second and locks its window.
 
 A controller in Scrubbing mode always has it take **CO₂ and the toxic gases** (carbon monoxide and nitrous oxide, and with [Mekanism](Mekanism#toxic-gases) also chlorine, hydrogen chloride and sulfur dioxide). To pull other gases from a room, siphon with a [vent](Vent) or scrubber into a [filter](Filter).
 
+## Cooling
+
+*Not in 1.2.0. Arrives with the next release.*
+
+A scrubber has an air conditioner built in. While its controller's [thermostat](Area-Air-Controller#thermostat) is cooling and the scrubber is in any mode but Off, it cools the block in front of it, up to an [air conditioner's](Air-Conditioner) power (5,000 W), for an air conditioner's power draw on top of its own. The heat leaves the world. It has no thermostat of its own.
+
 ## The window
 
 | Control or readout | |
@@ -37,6 +43,7 @@ A controller in Scrubbing mode always has it take **CO₂ and the toxic gases** 
 | Mode | Off, Scrubbing, Siphoning, Panic |
 | State | Taking gas, Settling, Nothing to take, Network full |
 | Network | The pipes' pressure |
+| ▼ W | The heat it takes, while cooling |
 | Gases | Toggles for CO₂, CO, N₂O, O₂, N₂, H₂, CH₄ and water vapour, and the tags Toxic gases, Flammable gases and Oxidizers. Default: CO₂ and Toxic gases |
 
 Under a controller every control is greyed.
@@ -47,4 +54,8 @@ Under a controller every control is greyed.
 |---|---|
 | Volume in its network | 200 L |
 | Stalls | At 50 atm (5,066 kPa) in its network: about 415 mol for a scrubber on its own |
-| Power | As in the table, whenever it's in that mode, even with nothing to take |
+| Power | As in the table, whenever it's in that mode, even with nothing to take. Cooling adds up to 60 FE/t |
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. Under an area air controller's orders it runs only if both let it. See [Automation](Automation#redstone-setting).

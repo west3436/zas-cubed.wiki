@@ -48,7 +48,8 @@ Any part a controller links, and the controllers themselves, can be given a [lab
 How power reaches devices: [Power](Power).
 
 <table>
-<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/generator.png" width="48" height="48" alt=""><br><sub><a href="Generator">Generator</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/recharger.png" width="48" height="48" alt=""><br><sub><a href="Recharger">Recharger</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/battery.png" width="48" height="48" alt=""><br><sub><a href="Batteries">Battery</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/high_capacity_battery.png" width="48" height="48" alt=""><br><sub><a href="Batteries">High-Capacity Battery</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/super_capacity_battery.png" width="48" height="48" alt=""><br><sub><a href="Batteries">Super-Capacity Battery</a></sub></td></tr>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/generator.png" width="48" height="48" alt=""><br><sub><a href="Generator">Generator</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/teg.png" width="48" height="48" alt=""><br><sub><a href="Thermoelectric-Generator">Thermoelectric Generator</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/turbine.png" width="48" height="48" alt=""><br><sub><a href="Gas-Turbine">Gas Turbine</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/turbine_controller.png" width="48" height="48" alt=""><br><sub><a href="Gas-Turbine">Turbine Controller</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/recharger.png" width="48" height="48" alt=""><br><sub><a href="Recharger">Recharger</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/battery.png" width="48" height="48" alt=""><br><sub><a href="Batteries">Battery</a></sub></td></tr>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/high_capacity_battery.png" width="48" height="48" alt=""><br><sub><a href="Batteries">High-Capacity Battery</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/super_capacity_battery.png" width="48" height="48" alt=""><br><sub><a href="Batteries">Super-Capacity Battery</a></sub></td></tr>
 </table>
 
 ## Building blocks
@@ -61,6 +62,10 @@ How power reaches devices: [Power](Power).
 
 <table>
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/atmos_analyzer.png" width="48" height="48" alt=""><br><sub><a href="Atmos-Analyzer">Atmos Analyzer</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/multitool.png" width="48" height="48" alt=""><br><sub><a href="Multitool">Multitool</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/wrench.png" width="48" height="48" alt=""><br><sub><a href="Wrench">Wrench</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/crowbar.png" width="48" height="48" alt=""><br><sub><a href="Crowbar">Crowbar</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/fire_extinguisher.png" width="48" height="48" alt=""><br><sub><a href="Fire-Extinguisher">Fire Extinguisher</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/tank_transfer_valve.png" width="48" height="48" alt=""><br><sub><a href="Tank-Transfer-Valve">Tank Transfer Valve</a></sub></td></tr>
+</table>
+
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/remote_signaler.png" width="48" height="48" alt=""><br><sub><a href="Remote-Signaler">Remote Signaler</a></sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/proximity_sensor.png" width="48" height="48" alt=""><br><sub><a href="Proximity-Sensor">Proximity Sensor</a></sub></td></tr>
 </table>
 
 ## Breathing gear
@@ -81,6 +86,12 @@ How power reaches devices: [Power](Power).
 
 <table>
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/bike_horn.png" width="48" height="48" alt=""><br><sub><a href="Bike-Horn">Bike Horn</a></sub></td></tr>
+</table>
+
+## Creative only
+
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/gas_miner.png" width="48" height="48" alt=""><br><sub><a href="Gas-Miner">Gas Miner</a></sub></td></tr>
 </table>
 
 ## Components

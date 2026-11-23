@@ -29,7 +29,7 @@ The **mirrored filter** has its side outlet on the other side. Convert either in
 ## Setting it up
 
 1. **Place it in a pipe line, looking the way the gas should go.** Back is the input, front the main output.
-2. **The side outlet** is on your right as you face the way the gas goes; on the mirrored filter, on your left. Facing up or down, it's east (west for the mirrored one). Nothing in game flips it later: craft the other kind.
+2. **The side outlet** is on your right as you face the way the gas goes; on the mirrored filter, on your left. Facing up or down, it's east (west for the mirrored one), and a structure or ship that is turned round takes it round with it. Nothing in game flips it later: craft the other kind.
 3. **Pipe all three ports.** Power it from an [area air controller](Area-Air-Controller) and switch it on.
 
 ## Using it
@@ -56,3 +56,7 @@ The list shows nitrogen, oxygen, the gases in the shipped tags, whatever is in t
 - **The target applies to both outlets.** When either one reaches it, the whole filter stops ("Filtered at target" or "At target"). Keep both outlets drained, for example into canisters.
 - Broken, a mirrored filter drops as a mirrored filter.
 - With [Mekanism](Mekanism#what-crosses), a filter is how one gas of a mixture gets into a Mekanism tank: only a nearly pure gas leaves a pipe for one.
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. See [Automation](Automation#redstone-setting).

@@ -52,3 +52,5 @@ For the exact number, use the analyzer on the gauge, or look at it with [Jade](J
 ## Redstone
 
 A comparator reads the needle: 0 at rest, 15 at the top.
+
+*Not in 1.2.0.* A computer reads it and turns it. See [CC: Tweaked](CC-Tweaked#gauge-and-air-sensor).

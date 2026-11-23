@@ -48,3 +48,7 @@ Use it with an empty hand to open its window. Shift-click puts a battery or tank
 - **A tank in its slot can fail.** A tank leaks above 30 atm and explodes above 50, so a release target above about 3,000 kPa can blow it up. See [Gas tanks](Gas-Tanks#failure).
 - Mined with a pickaxe, it keeps its stored gas. The battery and tank drop separately.
 - The [wrench](Wrench) doesn't work on it.
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. A comparator reads its store: 15 near 50 atm. See [Automation](Automation#redstone-setting).

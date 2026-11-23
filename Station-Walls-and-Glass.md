@@ -23,10 +23,10 @@ A [pipe](Pipe) can run through a station wall or a reinforced station wall. The 
 - **Use a pipe on the wall** to put it in. Sneak and use places the pipe against the wall instead.
 - **Use a wall on a placed pipe** to build the wall round it. The pipe keeps its gas, its network and its dye.
 - The pipe's end shows on each face it comes out of, in the pipe's dye. The other faces are the wall's own.
-- It is a pipe like any other: it joins on all six faces, holds 70 L, takes dye and can burst. **It never leaks**, so a run can end inside a wall.
+- It is a pipe like any other: it joins on all six faces, holds 70 L, takes dye and can burst. **Its open end never leaks**, so a run can end inside a wall.
 - It is still the wall: as tough, mined with the same pickaxe, and it lets no heat through. Mining it drops the wall and the pipe, and releases the pipe's share of the gas.
 - A [wrench](Wrench), sneak and use, takes the pipe out and leaves the wall. The pipe and its gas come out of the face you click.
-- If the pipe bursts, the wall stays and the gas pours out beside it.
+- If the pipe bursts, the wall stays and the gas pours out beside it. A pipe [leak](Pipe#notes) comes out beside it too.
 
 Plain pipes only: end caps, valves and radiator pipes don't go into walls, and reinforced glass takes no pipe.
 

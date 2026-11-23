@@ -19,7 +19,7 @@ Air is a mixture. ZAS³ tracks how much of each gas is in every room and every p
 
 For their effects on you, see [Breathing and hazards](Breathing-and-Hazards#toxic-gases). For burning, see [Fire](Fire).
 
-With [JEI or EMI](JEI-and-EMI) installed, each gas has a page with its molar mass, heat capacity and tags. With [Mekanism](Mekanism#gases-the-adapter-adds) installed there are six more gases, three of them toxic in tiny amounts. With [NuclearCraft](NuclearCraft#gases) there are eighteen more, nine of them toxic.
+With [JEI or EMI](JEI-and-EMI) installed, each gas has a page with its molar mass, heat capacity and tags. With [Mekanism](Mekanism#gases-the-adapter-adds) installed there are six more gases, three of them toxic in tiny amounts. With [NuclearCraft](NuclearCraft#gases) there are eighteen more, nine of them toxic. With [Modern Industrialization](Modern-Industrialization#gases), seven more, one of them toxic.
 
 ## Pressure and partial pressure
 

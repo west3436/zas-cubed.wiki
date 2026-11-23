@@ -36,7 +36,7 @@ Thirteen gases exist only while NuclearCraft is installed. None is visible.
 | `zas:diborane` | B₂H₆ | 0.027668 | 49.79 | toxic |
 | `zas:sulfur_trioxide` | SO₃ | 0.080057 | 42.35 | toxic |
 
-Five more it shares with Mekanism: chlorine, sulfur dioxide, ethene, deuterium and tritium, as on the [Mekanism](Mekanism#gases-the-adapter-adds) page. With both mods they are defined once.
+Five more it shares with Mekanism: chlorine, sulfur dioxide, ethene, deuterium and tritium, as on the [Mekanism](Mekanism#gases-the-adapter-adds) page. Argon, helium and helium-3 come with [Modern Industrialization](Modern-Industrialization) too. With both mods they are defined once.
 
 Molar masses are CIAAW 2024 standard atomic weights; helium-3's and radon-222's are their atomic masses. Heat capacities are C_p at 298.15 K from the NIST-JANAF tables, less R. Each file cites its sources.
 

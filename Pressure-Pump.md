@@ -42,3 +42,7 @@ Use it to open its window:
 - "Input joined to output" means both sides are one network, through another path.
 - Switch it off to save power: an idle pump still draws.
 - Breaking it releases the gas in its ports.
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. See [Automation](Automation#redstone-setting).

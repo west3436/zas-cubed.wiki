@@ -27,3 +27,7 @@ Place it on a wall, then link it to an airlock controller's sensor slot with the
 | Cycling | Its airlock is cycling |
 | Alert | The pressure is below 81 or above 122 kPa |
 | Standby | Otherwise |
+
+## Redstone
+
+*Not in 1.2.0.* A comparator reads it, linked or not: the pressure, 0 to 2 atm, so 1 atm reads 8. **Sneak and use it** with an empty hand to turn it to the temperature or a gas's share, as a [gauge](Gauge) turns; the action bar names it. Pressing it still calls the airlock. See [Automation](Automation#comparators).

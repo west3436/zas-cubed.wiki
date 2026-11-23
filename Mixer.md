@@ -54,3 +54,7 @@ The **mirrored mixer** has its side input on the other side. Convert either into
 - **Shares are of the pressure gained,** so at equal temperatures they're shares by moles too. To make air, set 79 % nitrogen on input 1 and 21 % oxygen on input 2.
 - If one input can't keep up, both slow together, so the mix stays right.
 - An input with a share above 0 that runs dry stops the mixer: "Input empty". An input set to 0 % may be empty.
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. See [Automation](Automation#redstone-setting).

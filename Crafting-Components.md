@@ -20,7 +20,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 
 *Shapeless: any arrangement.*
 
-**Used in:** [Air Conditioner](Air-Conditioner), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Water Electrolyzer](Water-Electrolyzer), [Electronics](Crafting-Components#electronics), [Filter](Filter), [Generator](Generator), [Heater](Heater), [Igniter](Igniter), [Igniter Assembly](Crafting-Components#igniter-assembly), [Magnetic Boots](Magnetic-Boots), [Mixer](Mixer), [Pressure Pump](Pressure-Pump), [Recharger](Recharger), [Scrubber](Scrubber), [Subspace Transmitter](Crafting-Components#subspace-transmitter), [Timer Assembly](Crafting-Components#timer-assembly), [Vent](Vent), [Volume Pump](Volume-Pump)
+**Used in:** [Air Conditioner](Air-Conditioner), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Compressor](Gas-Turbine), [Water Electrolyzer](Water-Electrolyzer), [Electronics](Crafting-Components#electronics), [Filter](Filter), [Generator](Generator), [Heater](Heater), [Igniter](Igniter), [Igniter Assembly](Crafting-Components#igniter-assembly), [Magnetic Boots](Magnetic-Boots), [Mixer](Mixer), [Pressure Pump](Pressure-Pump), [Proximity Sensor](Proximity-Sensor), [Recharger](Recharger), [Remote Signaler](Remote-Signaler), [Scrubber](Scrubber), [Subspace Transmitter](Crafting-Components#subspace-transmitter), [Thermoelectric Generator](Thermoelectric-Generator), [Timer Assembly](Crafting-Components#timer-assembly), [Gas Turbine](Gas-Turbine), [Turbine Controller](Gas-Turbine), [Vent](Vent), [Volume Pump](Volume-Pump)
 
 ### Circuit Board
 
@@ -31,7 +31,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 
 *Shapeless: any arrangement.*
 
-**Used in:** [Air Conditioner](Air-Conditioner), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Water Electrolyzer](Water-Electrolyzer), [Electronics](Crafting-Components#electronics), [Filter](Filter), [Generator](Generator), [Heater](Heater), [Mixer](Mixer), [Multitool](Multitool), [Pressure Pump](Pressure-Pump), [Recharger](Recharger), [Scrubber](Scrubber), [Subspace Ansible](Crafting-Components#subspace-ansible), [Vent](Vent), [Volume Pump](Volume-Pump)
+**Used in:** [Air Conditioner](Air-Conditioner), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Circulator](Thermoelectric-Generator), [Compressor](Gas-Turbine), [Water Electrolyzer](Water-Electrolyzer), [Electronics](Crafting-Components#electronics), [Filter](Filter), [Generator](Generator), [Heater](Heater), [Mixer](Mixer), [Multitool](Multitool), [Pressure Pump](Pressure-Pump), [Recharger](Recharger), [Scrubber](Scrubber), [Subspace Ansible](Crafting-Components#subspace-ansible), [Thermoelectric Generator](Thermoelectric-Generator), [Gas Turbine](Gas-Turbine), [Vent](Vent), [Volume Pump](Volume-Pump)
 
 ### Capacitor
 
@@ -42,7 +42,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 
 *Shapeless: any arrangement.*
 
-**Used in:** [Advanced Capacitor](Crafting-Components#advanced-capacitor), [Area Air Controller](Area-Air-Controller), [Atmos Analyzer](Atmos-Analyzer), [Battery](Batteries), [Generator](Generator), [Igniter Assembly](Crafting-Components#igniter-assembly), [Magnetic Boots](Magnetic-Boots), [Portable Pump](Portable-Pump), [Portable Scrubber](Portable-Scrubber), [Recharger](Recharger), [Subspace Ansible](Crafting-Components#subspace-ansible), [Subspace Transmitter](Crafting-Components#subspace-transmitter), [Volume Pump](Volume-Pump)
+**Used in:** [Advanced Capacitor](Crafting-Components#advanced-capacitor), [Area Air Controller](Area-Air-Controller), [Atmos Analyzer](Atmos-Analyzer), [Battery](Batteries), [Generator](Generator), [Igniter Assembly](Crafting-Components#igniter-assembly), [Magnetic Boots](Magnetic-Boots), [Portable Pump](Portable-Pump), [Portable Scrubber](Portable-Scrubber), [Proximity Sensor](Proximity-Sensor), [Recharger](Recharger), [Remote Signaler](Remote-Signaler), [Subspace Ansible](Crafting-Components#subspace-ansible), [Subspace Transmitter](Crafting-Components#subspace-transmitter), [Thermoelectric Generator](Thermoelectric-Generator), [Gas Turbine](Gas-Turbine), [Volume Pump](Volume-Pump)
 
 ### Electronics
 
@@ -52,7 +52,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 
 *Shapeless: any arrangement.*
 
-**Used in:** [Air Sensor](Air-Sensor), [Airlock](Airlock), [Airlock Controller](Airlock-Controller), [Area Air Controller](Area-Air-Controller), [Fire Alarm](Fire-Alarm), [Firelock](Firelock), [Large Airlock](Large-Airlock)
+**Used in:** [Air Sensor](Air-Sensor), [Airlock](Airlock), [Airlock Controller](Airlock-Controller), [Area Air Controller](Area-Air-Controller), [Fire Alarm](Fire-Alarm), [Firelock](Firelock), [Large Airlock](Large-Airlock), [Turbine Controller](Gas-Turbine)
 
 ### Micro-Manipulator
 
@@ -63,7 +63,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 
 *Shapeless: any arrangement.*
 
-**Used in:** [Airlock](Airlock), [Filter](Filter), [Firelock](Firelock), [Large Airlock](Large-Airlock), [Mixer](Mixer), [Pressure Pump](Pressure-Pump), [Redstone Valve](Redstone-Valve), [Scrubber](Scrubber), [Vent](Vent), [Volume Pump](Volume-Pump)
+**Used in:** [Airlock](Airlock), [Circulator](Thermoelectric-Generator), [Compressor](Gas-Turbine), [Filter](Filter), [Firelock](Firelock), [Large Airlock](Large-Airlock), [Mixer](Mixer), [Pressure Pump](Pressure-Pump), [Redstone Valve](Redstone-Valve), [Scrubber](Scrubber), [Vent](Vent), [Volume Pump](Volume-Pump)
 
 ### Scanning Module
 
@@ -74,7 +74,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 
 *Shapeless: any arrangement.*
 
-**Used in:** [Air Sensor](Air-Sensor), [Area Air Controller](Area-Air-Controller), [Atmos Analyzer](Atmos-Analyzer), [Filter](Filter), [Fire Alarm](Fire-Alarm), [Recharger](Recharger), [Scrubber](Scrubber)
+**Used in:** [Air Sensor](Air-Sensor), [Area Air Controller](Area-Air-Controller), [Atmos Analyzer](Atmos-Analyzer), [Filter](Filter), [Fire Alarm](Fire-Alarm), [Proximity Sensor](Proximity-Sensor), [Recharger](Recharger), [Scrubber](Scrubber)
 
 ### Console Screen
 
@@ -84,7 +84,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 
 *Shapeless: any arrangement.*
 
-**Used in:** [Air Conditioner](Air-Conditioner), [Airlock Controller](Airlock-Controller), [Area Air Controller](Area-Air-Controller), [Atmos Analyzer](Atmos-Analyzer), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Heater](Heater)
+**Used in:** [Air Conditioner](Air-Conditioner), [Airlock Controller](Airlock-Controller), [Area Air Controller](Area-Air-Controller), [Atmos Analyzer](Atmos-Analyzer), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Heater](Heater), [Turbine Controller](Gas-Turbine)
 
 ### Machine Frame
 
@@ -94,7 +94,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 <tr><td width="96" height="72" align="center"><sub>Iron Ingot</sub></td><td width="96" height="72" align="center"><sub>Iron Bars</sub></td><td width="96" height="72" align="center"><sub>Iron Ingot</sub></td></tr>
 </table>
 
-**Used in:** [Air Conditioner](Air-Conditioner), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Water Electrolyzer](Water-Electrolyzer), [Generator](Generator), [Heater](Heater), [Large Gas Tank](Large-Gas-Tank), [Portable Pump](Portable-Pump), [Portable Scrubber](Portable-Scrubber), [Recharger](Recharger)
+**Used in:** [Air Conditioner](Air-Conditioner), [Central Atmospherics Controller](Central-Atmospherics-Controller), [Circulator](Thermoelectric-Generator), [Compressor](Gas-Turbine), [Water Electrolyzer](Water-Electrolyzer), [Generator](Generator), [Heater](Heater), [Large Gas Tank](Large-Gas-Tank), [Portable Pump](Portable-Pump), [Portable Scrubber](Portable-Scrubber), [Recharger](Recharger), [Thermoelectric Generator](Thermoelectric-Generator), [Gas Turbine](Gas-Turbine)
 
 ### Micro-Laser
 
@@ -124,7 +124,7 @@ Most devices are built from these parts. Each entry shows its recipe and what it
 <tr><td width="96" height="72" align="center"><sub>Iron Ingot</sub></td><td width="96" height="72" align="center"><sub>Obsidian</sub></td><td width="96" height="72" align="center"><sub>Iron Ingot</sub></td><td rowspan="1" align="center" width="40">→</td><td rowspan="1" align="center" width="110"><img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/plasteel_sheet.png" width="48" height="48" alt=""><br><b>2 × Plasteel Sheet</b></td></tr>
 </table>
 
-**Used in:** [Firelock](Firelock), [Hardsuit Boots](Hardsuit), [Hardsuit Chestplate](Hardsuit), [Hardsuit Helmet](Hardsuit), [Hardsuit Leggings](Hardsuit), [Large Gas Tank](Large-Gas-Tank), [Reinforced Glass](Station-Walls-and-Glass), [Reinforced Station Wall](Station-Walls-and-Glass)
+**Used in:** [Compressor](Gas-Turbine), [Firelock](Firelock), [Hardsuit Boots](Hardsuit), [Hardsuit Chestplate](Hardsuit), [Hardsuit Helmet](Hardsuit), [Hardsuit Leggings](Hardsuit), [Large Gas Tank](Large-Gas-Tank), [Reinforced Glass](Station-Walls-and-Glass), [Reinforced Station Wall](Station-Walls-and-Glass), [Gas Turbine](Gas-Turbine)
 
 ## Better capacitors
 

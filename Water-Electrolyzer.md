@@ -44,3 +44,7 @@ No settings. The [wrench](Wrench) turns it.
 - **A full hydrogen line stops oxygen too.** Keep the hydrogen draining, or vent it somewhere safe.
 - **Never pipe both outlets into one network:** hydrogen and oxygen make a flammable mix. See [Fire](Fire).
 - Mining it loses its water and releases the gas in its ports.
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. A comparator reads its water: 15 near 4,000 mB. See [Automation](Automation#redstone-setting).

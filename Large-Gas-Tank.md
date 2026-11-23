@@ -65,3 +65,7 @@ It is rated as a [canister](Canister#failure) is:
 - Both halves go together: breaking one breaks the other.
 - Pistons don't move it.
 - With [Mekanism](Mekanism#tubes-tanks-and-pipes), a pressurized tube under it connects to it, as a pipe does.
+
+## Redstone
+
+*Not in 1.2.0.* A comparator at either half reads its pressure: 0 empty, 8 at 4,560 kPa, 15 near 9,120 kPa, where it ruptures. See [Automation](Automation#comparators).

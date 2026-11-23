@@ -15,6 +15,7 @@
 - [Suits and internals](Suits-and-Internals)
 - [HUD and sounds](HUD-and-Sounds)
 - [Power](Power)
+- [Automation](Automation)
 
 **Building**
 - [Devices and tools](Devices-and-Tools)
@@ -48,6 +49,7 @@
 - [Airlock](Airlock) · [Large airlock](Large-Airlock)
 - [Airlock controller](Airlock-Controller) · [Air sensor](Air-Sensor)
 - [Generator](Generator) · [Recharger](Recharger)
+- [Thermoelectric generator](Thermoelectric-Generator) · [Gas turbine](Gas-Turbine)
 - [Batteries](Batteries)
 - [Labels](Labels)
 
@@ -56,10 +58,12 @@
 - [Wrench](Wrench) · [Crowbar](Crowbar)
 - [Fire extinguisher](Fire-Extinguisher)
 - [Tank transfer valve](Tank-Transfer-Valve)
+- [Remote signaler](Remote-Signaler) · [Proximity sensor](Proximity-Sensor)
 - [Gas tanks](Gas-Tanks) · [Masks](Masks)
 - [Softsuit](Softsuit) · [Hardsuit](Hardsuit)
 - [Magnetic boots](Magnetic-Boots)
 - [Bike horn](Bike-Horn)
+- [Gas miner](Gas-Miner)
 
 **Other mods**
 - [Mekanism](Mekanism)
@@ -72,7 +76,10 @@
 - [PneumaticCraft](PneumaticCraft)
 - [Applied Energistics 2](Applied-Energistics-2)
 - [Create Aeronautics](Create-Aeronautics)
+- [Create Cosmonautics](Create-Cosmonautics)
+- [Create: Northstar – Redux](Northstar)
 - [NuclearCraft](NuclearCraft)
+- [Modern Industrialization](Modern-Industrialization)
 - [Sable](Sable)
 - [Fluid tanks of other mods](Datapack-Fluid-Gases)
 

@@ -11,7 +11,7 @@ Generator ──► Area air controller ──► every device in its room, and 
          Central atmospherics controller (optional)
 ```
 
-1. **A source** sits against an [area air controller](Area-Air-Controller) or a [central atmospherics controller](Central-Atmospherics-Controller). A [generator](Generator) works, or any other mod's FE block.
+1. **A source** sits against an [area air controller](Area-Air-Controller) or a [central atmospherics controller](Central-Atmospherics-Controller). A [generator](Generator), [thermoelectric generator](Thermoelectric-Generator) or [gas turbine](Gas-Turbine)'s controller works, or any other mod's FE block.
 2. **The area air controller** pays its devices from its store each second. A device counts if it's in the controller's room, or linked with the [multitool](Multitool).
 3. **A central controller,** if you have one, tops up every area air controller in range.
 
@@ -62,5 +62,6 @@ The [redstone valve](Redstone-Valve) needs only redstone.
 | Area air controller | 10,000 |
 | Central atmospherics controller | 100,000 |
 | Generator | 8,000 |
+| Thermoelectric generator, turbine controller | 100,000 |
 
 A server can change all of these: see [Server configuration](Server-Configuration).

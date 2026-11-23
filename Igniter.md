@@ -24,6 +24,7 @@ A floor plate that sparks while it has a redstone signal and power. It lights a 
 - With a signal but no power, it clicks but doesn't spark.
 - Losing the signal stops it at once.
 - It lights only a mixture that can burn: see [Fire](Fire#gas-fires).
+- Linked to a [gas turbine](Gas-Turbine)'s controller, it also sparks when the controller says so, with no signal or power.
 
 ## Numbers
 

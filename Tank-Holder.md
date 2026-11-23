@@ -24,3 +24,7 @@ No window, no hoppers, no power.
 
 - Tanks in a holder don't react, leak or fail.
 - Broken, it always drops its tanks. The holder itself drops only to a pickaxe.
+
+## Redstone
+
+*Not in 1.2.0.* A comparator reads how many tanks it holds: 15 with all 10. See [Automation](Automation#comparators).

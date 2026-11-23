@@ -1,6 +1,8 @@
 # CC: Tweaked
 
-With [CC: Tweaked](https://modrinth.com/mod/cc-tweaked) installed, every atmospherics device that has a window is a peripheral, sixteen types in all. A computer reads what the window shows, changes what the window can change, and hears when an [area air controller](Area-Air-Controller)'s room is breached or catches fire. Tools are not: the [tank transfer valve](Tank-Transfer-Valve) and the [atmos analyzer](Atmos-Analyzer) have no peripheral.
+With [CC: Tweaked](https://modrinth.com/mod/cc-tweaked) installed, every atmospherics device that has a window is a peripheral, sixteen types in all. A computer reads what the window shows, changes what the window can change, and hears when an [area air controller](Area-Air-Controller)'s room is breached or catches fire. Tools are not: the [atmos analyzer](Atmos-Analyzer) has no peripheral.
+
+*From the next release, not in 1.2.0:* twelve more devices are peripherals, from the [gauge](#gauge-and-air-sensor) to the [gas miner](#gas-miner), and every device with a [redstone setting](#redstone-setting) has it. See [Automation](Automation).
 
 Nothing is needed but both mods: the adapter is inside the ZAS³ jar and turns itself on.
 
@@ -47,6 +49,17 @@ mode must be one of: off, blow, siphon
 
 What the window refuses a player, the peripheral refuses a computer. A computer can't move items: batteries, tanks and fuel are put in by hand.
 
+## Redstone setting
+
+*Not in 1.2.0.* The pumps, filter, mixer, electrolyzer, vent, scrubber, heater, air conditioner, portables, generator, thermoelectric generator core, gas turbine controller and gas miner each have:
+
+| Method | Returns or does |
+|---|---|
+| `getRedstoneMode()` | `ignored`, `high` or `low` |
+| `setRedstoneMode(mode)` | One of those. Allowed while an area air controller orders a vent or scrubber |
+
+Redstone only ever stops a device. See [Automation](Automation#redstone-setting).
+
 ## Devices
 
 ### Canister
@@ -74,6 +87,7 @@ What the window refuses a player, the peripheral refuses a computer. A computer 
 | `setMode(mode)` | One of those |
 | `getState()` | What it did last: `off`, `moving`, `waiting`, `network_empty`, `room_empty`, `network_bound` or `room_bound` |
 | `getNetworkPressure()` | Its pipe network's pressure, kPa |
+| `getHeatingPower()` | The heat its heater added at its last step, W: 0 unless its controller's thermostat is heating. *Not in 1.2.0* |
 | `getExternalBound()` | The room pressure it works to, kPa |
 | `setExternalBound(kPa)` | 0 to 5066 |
 | `getInternalBound()` | The network pressure it works to, kPa |
@@ -82,7 +96,7 @@ What the window refuses a player, the peripheral refuses a computer. A computer 
 | `isControlled()` | Whether an area air controller orders it |
 | `getController()` | That controller's position, or `nil` |
 
-While an area air controller orders it, every setter raises `an area air controller controls this vent`.
+While an area air controller orders it, every setter raises `an area air controller controls this vent`, but for `setRedstoneMode`.
 
 ### Scrubber
 
@@ -94,13 +108,14 @@ While an area air controller orders it, every setter raises `an area air control
 | `setMode(mode)` | One of those |
 | `getState()` | What it did last: `off`, `moving`, `waiting`, `nothing` or `stalled` |
 | `getNetworkPressure()` | Its pipe network's pressure, kPa |
+| `getCoolingPower()` | The heat its air conditioner took at its last step, W: 0 unless its controller's thermostat is cooling. *Not in 1.2.0* |
 | `getScrubbed()` | Each gas and gas tag its window offers, and whether it scrubs it: `{ ["zas:carbon_dioxide"] = true, ["#zas:toxic"] = false }` |
 | `setScrubbed(option, scrubbed)` | Scrubs one of those, or stops |
 | `isPowered()` | Whether it has power |
 | `isControlled()` | Whether an area air controller orders it |
 | `getController()` | That controller's position, or `nil` |
 
-While an area air controller orders it, every setter raises `an area air controller controls this scrubber`. A gas or tag its window doesn't offer raises `a scrubber has no option …`.
+While an area air controller orders it, every setter raises `an area air controller controls this scrubber`, but for `setRedstoneMode`. A gas or tag its window doesn't offer raises `a scrubber has no option …`.
 
 ### Pumps, filter, mixer and electrolyzer
 
@@ -174,7 +189,7 @@ The pump also has:
 
 ### Generator
 
-`zas_generator`. See [Generator](Generator). It has nothing to set.
+`zas_generator`. See [Generator](Generator). It has nothing to set but its [redstone setting](#redstone-setting).
 
 | Method | Returns |
 |---|---|
@@ -182,6 +197,116 @@ The pump also has:
 | `getBurnTime()` | How long the piece it is burning still lasts, s |
 | `getBurnTotal()` | How long that piece lasts in all, s |
 | `getEnergy()`, `getEnergyCapacity()` | The FE it holds and can hold |
+
+### Gauge and air sensor
+
+*Not in 1.2.0.* `zas_gauge` and `zas_air_sensor`. See [Gauge](Gauge) and [Air sensor](Air-Sensor).
+
+| Method | Returns or does |
+|---|---|
+| `getPressure()` | The pressure, kPa. A gauge's of what it is on; a sensor's of the air in front of it at its last step |
+| `getTemperature()` | The temperature, K. `nil` with no gas |
+| `getReading()` | What a comparator reads: `pressure`, `temperature`, or a gas by name, such as `oxygen` or `carbon_dioxide` |
+| `setReading(reading)` | One of those. A gauge's dial turns with it |
+| `getValue()` | That reading's value: kPa, K, or a share from 0 to 1 |
+| `getSignal()` | What a comparator reads, 0 to 15 |
+
+The gauge also has `getContents()`, mol of each gas in what it is on, and its values are `nil` once that is gone. The sensor also has `getGases()`, each gas's share from 0 to 1, `getStatus()`, `standby`, `cycling` or `alert`, and `getController()`, the airlock controller that links it or `nil`. Before its first step its values are `nil`.
+
+### Large gas tank, tank holder and recharger
+
+*Not in 1.2.0.* See [Large gas tank](Large-Gas-Tank), [Tank holder](Tank-Holder) and [Recharger](Recharger). Either half of a large gas tank is its peripheral.
+
+| Type | Method | Returns |
+|---|---|---|
+| `zas_large_gas_tank` | `getPressure()`, `getAmount()`, `getContents()` | As a canister's |
+| | `getTemperature()` | K. `nil` with no gas |
+| `zas_tank_holder` | `getCount()`, `getCapacity()` | Its tanks, and its places: 10 |
+| | `getTanks()` | A list, lower shelf first: `{ name = "zas_atmos:oxygen_tank", pressure = 3039.8, temperature = 293.15, contents = { … } }` |
+| `zas_recharger` | `getState()` | `no_battery`, `full`, `unpowered` or `charging` |
+| | `hasBattery()`, `getEnergy()`, `getEnergyCapacity()` | Its battery, FE. 0 with none |
+| | `isPowered()` | Whether it has power |
+
+### Igniter, fire alarm and firelock
+
+*Not in 1.2.0.* Read only. See [Igniter](Igniter), [Fire alarm](Fire-Alarm) and [Firelock](Firelock).
+
+| Type | Method | Returns |
+|---|---|---|
+| `zas_igniter` | `hasSignal()` | Whether it gets a redstone signal. A computer gives one with its own `redstone` API |
+| | `isSparking()`, `isPowered()` | A signal and power; power |
+| `zas_fire_alarm` | `getState()` | `unpowered`, `normal` or `alarm` |
+| | `isTriggered()`, `isPowered()` | Whether it saw a fire or heat at its last step; power |
+| `zas_firelock` | `isOpen()` | Whether it is open |
+| | `isAlarmed()`, `isClosedByAlarm()` | Whether a controller covering it is at danger 2; whether the alarm closed it |
+| | `getLockdown()` | `{ reason = "pressure", value = 52.1 }`, or `nil`. Reason `pressure`, `hot` or `cold`; value the difference in kPa or the side's K |
+
+A firelock is the standalone one, a door's firelock (its lower half), or an airlock fitted with one.
+
+### Tank transfer valve
+
+*Not in 1.2.0.* `zas_tank_transfer_valve`, a placed one. Read only: a computer can't open its valve or start its timer. See [Tank transfer valve](Tank-Transfer-Valve).
+
+| Method | Returns |
+|---|---|
+| `isValveOpen()` | Whether its valve is open |
+| `getTimer()` | What its timer is set to, s |
+| `getTanks()` | Its tanks, as a tank holder's |
+
+### Thermoelectric generator
+
+*Not in 1.2.0.* `zas_teg`, the core. See [Thermoelectric generator](Thermoelectric-Generator).
+
+| Method | Returns or does |
+|---|---|
+| `isOn()`, `setOn(on)` | Its switch |
+| `getState()` | `running`, `no_circulators`, `no_flow`, `no_difference`, `full` or `off` |
+| `getPower()` | What it made at its last step, FE/t |
+| `getHot()`, `getCold()` | `{ temperatureIn, temperatureOut, pressureIn, pressureOut }`, K and kPa |
+| `getEnergy()`, `getEnergyCapacity()` | The FE it holds and can hold |
+| `getRedstoneMode()`, `setRedstoneMode(mode)` | Its [redstone setting](#redstone-setting) |
+
+### Gas turbine controller
+
+*Not in 1.2.0.* `zas_turbine_controller`, on the turbine controller. The turbine and the compressor are no peripherals. See [Gas turbine](Gas-Turbine).
+
+| Method | Returns or does |
+|---|---|
+| `isOn()`, `setOn(on)` | Its switch |
+| `getState()` | `running`, `idle`, `no_fuel`, `unlinked`, `no_compressor`, `chamber_open` or `off` |
+| `getFuel()`, `setFuel(gas)` | The fuel the compressor feeds, or `nil` |
+| `getOxidizer()`, `setOxidizer(gas)` | The oxidizer it feeds, or `nil` |
+| `getFuels()`, `getOxidizers()` | Every gas the window offers for each |
+| `getBurnRate()`, `setBurnRate(rate)`, `getMaxBurnRate()` | The burn rate, mol of fuel a second |
+| `isAutoIgnite()`, `setAutoIgnite(on)` | Whether it relights the chamber by itself |
+| `ignite()` | Sparks its igniter once. `false` with none linked |
+| `getLinks()` | `{ turbine = true, compressor = true, igniter = false }` |
+| `getRpm()`, `getMaxRpm()` | The shaft's speed and top speed |
+| `getChamber()` | `{ pressure, temperature }`, kPa and K. `nil` with no turbine |
+| `getBuffer()` | The compressor's buffer: `{ pressure, temperature, contents }`. `nil` with no compressor |
+| `getPower()` | What it made at its last step, FE/t |
+| `getEnergy()`, `getEnergyCapacity()` | The FE it holds and can hold |
+| `getRedstoneMode()`, `setRedstoneMode(mode)` | `ignored`, `high` or `low` |
+
+A gas the fire doesn't burn that way is refused: `not a fuel: zas:nitrogen`.
+
+### Gas miner
+
+*Not in 1.2.0.* `zas_gas_miner`. See [Gas miner](Gas-Miner).
+
+| Method | Returns or does |
+|---|---|
+| `isOn()`, `setOn(on)` | Its switch |
+| `getState()` | `off`, `filling`, `at_target`, `open_air` or `waiting` |
+| `getGas()` | The gas it makes, such as `zas:oxygen` |
+| `setGas(id)` | Any gas the server defines |
+| `getGases()` | Every gas it can make |
+| `getTargetPressure()` | The pressure it fills to, kPa |
+| `setTargetPressure(kPa)` | 0 to 10,000 |
+| `getTemperature()` | Its gas's temperature, K |
+| `setTemperature(kelvin)` | 3 to 2,000 |
+| `getRoomPressure()` | The pressure in front of it, kPa. `nil` while off or with no reading |
+| `getRedstoneMode()`, `setRedstoneMode(mode)` | Its [redstone setting](#redstone-setting) |
 
 ### Area air controller
 
@@ -200,6 +325,9 @@ The pump also has:
 | `getReadings()` | By reading: `{ pressure = { value = 101.3, danger = 0 }, … }`. Value in kPa, or K for `temperature`. Danger 0 to 2 |
 | `getThresholds()` | By reading, then bound: `{ pressure = { min2 = 81, min1 = 91, max1 = 111, max2 = 122 }, … }`. A bound that is off is left out |
 | `setThreshold(reading, bound, value)` | Sets one bound. With no value, turns it off |
+| `getTargetTemperature()` | Its [thermostat's](Area-Air-Controller#thermostat) target, K, or `nil` while it is off. *Not in 1.2.0* |
+| `setTargetTemperature(kelvin)` | 73 to 573. With no value, turns the thermostat off |
+| `getThermostat()` | What its thermostat did last: `off`, `idle`, `heating` or `cooling` |
 | `getParts()` | A list: `{ block = "zas_atmos:vent", x = …, y = …, z = …, inZone = true, linked = false, powered = true }`. `label` is the part's [label](Labels), left out if it has none |
 | `getCentral()` | The position of the central controller that claimed it, or `nil` |
 | `hasBreach()`, `hasFire()` | Its two alarms, as its window shows them |

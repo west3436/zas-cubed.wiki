@@ -32,6 +32,13 @@ There's no distance limit. Links are saved and survive restarts. The controller'
 
 The airlock controller guesses which door is inner and which outer. To put a part in a particular slot, use the multitool on the selected controller to open its window, and click that slot's button first. See [Airlock controller](Airlock-Controller#linking-its-parts).
 
+## Linking a gas turbine
+
+1. **Use** the multitool on a turbine controller to select it.
+2. **Use** it on the turbine, the compressor and the [igniter](Igniter). Use one again to unlink it.
+
+One of each. See [Gas turbine](Gas-Turbine#linking).
+
 ## Moving a controller to another central
 
 Select an area air controller, then use the multitool on any block of a [central atmospherics controller](Central-Atmospherics-Controller). The area air controller must be loaded and in that central's range.

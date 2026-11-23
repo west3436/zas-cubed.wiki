@@ -33,3 +33,7 @@ No window, no hoppers. Breaking it drops the battery.
 | Time to fill from empty | Battery about 3 min. High-capacity about 30 min. Super-capacity about 1 hour |
 
 It's last in line for power: when the controller runs short, it stops first.
+
+## Redstone
+
+*Not in 1.2.0.* A comparator reads its battery's charge: 0 with none. See [Automation](Automation#comparators).

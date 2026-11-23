@@ -36,3 +36,7 @@ As for the [pressure pump](Pressure-Pump): place it in a pipe line looking the w
 
 - **It will drive a pipe line until it bursts,** at 100 atm over the air around the pipe. Use a [pressure pump](Pressure-Pump) where you want a limit.
 - A network made only of device ports never bursts.
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. See [Automation](Automation#redstone-setting).

@@ -37,3 +37,7 @@ The [heater](Heater)'s opposite: a battery-powered floor machine that cools the 
 Everything else is as for the [heater](Heater).
 
 A sealed room with a running Mekanism Fusion Reactor in it needs two to eight of these to stay under 360 K: see [Mekanism](Mekanism#reactors).
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. A comparator reads its battery. See [Automation](Automation#redstone-setting).

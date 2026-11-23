@@ -37,3 +37,7 @@ Its window is the [portable pump](Portable-Pump)'s without Mode or Target: a sta
 
 - **Its store has no outlet.** Mining it keeps the gas in the item, so a full scrubber stays full. For lasting scrubbing, use a piped [scrubber](Scrubber).
 - The [wrench](Wrench) doesn't work on it.
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. A comparator reads its store: 15 near 50 atm. See [Automation](Automation#redstone-setting).

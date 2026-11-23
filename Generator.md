@@ -43,3 +43,7 @@ A fuel slot, a burn bar with the seconds left, and its store, "X / 8,000 FE".
 
 - It glows while burning.
 - Breaking it drops its fuel. Its stored power is lost.
+
+## Redstone
+
+*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. Held, it keeps the fuel it was burning. A comparator reads its store of FE. See [Automation](Automation#redstone-setting).

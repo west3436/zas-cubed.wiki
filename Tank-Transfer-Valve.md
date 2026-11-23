@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/tank_transfer_valve.png" width="96" height="96" align="right" alt="Tank Transfer Valve">
 
-Two [gas tanks](Gas-Tanks) joined by a valve, with a timer. Open the valve and the first tank's gas moves into the second. Pack the second tank too full and it bursts or explodes. Prime the timer, and it does that later: thrown from your hand, or where it stands on the ground.
+Two [gas tanks](Gas-Tanks) joined by a valve, with a timer or a [trigger](#triggers). Open the valve and the first tank's gas moves into the second. Pack the second tank too full and it bursts or explodes. Prime the timer, and it does that later: thrown from your hand, or where it stands on the ground.
 
 ## Recipe
 
@@ -44,8 +44,9 @@ Use it to open its window.
 |---|---|
 | Tank 1, Tank 2 | Each tank's slot, name, pressure and temperature. The arrow between them is green while the valve is open |
 | Valve | Open or Closed. It opens only with both tanks in |
-| Timer | −10, −1, +1, +10 s; 0 to 600 s; Default button (10 s) |
-| Start timer | Primes it. Click twice to confirm |
+| Trigger slot | Right of the tanks: a [remote signaler](Remote-Signaler) or [proximity sensor](Proximity-Sensor) in place of the timer |
+| Timer | −10, −1, +1, +10 s; 0 to 600 s; Default button (10 s). With a signaler: its frequency and code. With a sensor: its range, −1, +1 |
+| Start timer | Primes it. Click twice to confirm. **Arm** with a trigger fitted |
 
 **Opening the valve** moves all of tank 1's gas into tank 2. **Closing it** shares the gas back between them by volume.
 
@@ -65,6 +66,19 @@ Then:
 - At zero its valve opens. From then on its tanks react and fail each second, as tanks do.
 - A tank that ruptures bursts alone. A tank that explodes destroys the valve and releases the other tank.
 - If nothing fails, the valve drops as an item after 5 seconds.
+
+## Triggers
+
+*Not in 1.2.0. Arrives with the next release.*
+
+Fit a [remote signaler](Remote-Signaler) or a [proximity sensor](Proximity-Sensor) in place of the timer, one at a time: in the trigger slot of its window, by shift-click, by right-clicking it onto the valve in your inventory, or by using it on a placed valve. Take it off and the timer is back, set as it was.
+
+Arm the valve as you would start its timer. It then waits, however long it takes:
+
+- **Signaler:** a signaler on the same frequency and code, within 128 blocks, opens it.
+- **Proximity sensor:** after 5 seconds, anything living within its range opens it.
+
+The trigger stays with the valve when you place it, break it, arm it and when it drops again. Redstone still does nothing.
 
 ## Example
 

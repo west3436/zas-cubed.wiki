@@ -38,6 +38,20 @@ The target pressure is the middle of the preset's warning range: 101 kPa for Hum
 
 Cycle empties the room and refills it: use it to clear smoke or toxic gas.
 
+## Thermostat
+
+*Not in 1.2.0. Arrives with the next release.*
+
+Set a target temperature and the controller holds the room there: its [vents](Vent) heat and its [scrubbers](Scrubber) cool.
+
+- **Off by default.** Switch it on in the Mode tab. It starts at the middle of the preset's warning range for temperature: 293 K for Human. Step it by −10, −1, +1 or +10 K, from 73 to 573 K.
+- **Below the target by more than 2 K,** every blowing vent in the room heats, up to a [heater's](Heater) power each, until the room reaches the target.
+- **Above the target by more than 2 K,** every running scrubber in the room cools, up to an [air conditioner's](Air-Conditioner) power each, until the room reaches the target.
+- Each stops within 0.2 K of the target, a tenth of the band. Between, it waits. The 2 K is `[controller] thermostat_band_k` in the [server config](Server-Configuration#other-sections).
+- **Heat costs power** as a heater's or air conditioner's does, on top of the part's own draw, and is paid last: only what is left after every part's own draw. With too little to spare it heats or cools more slowly; it never stops a vent or scrubber.
+- Only parts in the room move heat. A linked part in another room doesn't.
+- The vent heats its grille's block whether or not gas is moving, so a full room still warms. A vent run by an [airlock controller](Airlock-Controller) doesn't heat.
+
 ## Presets and thresholds
 
 Each reading has four bounds: a danger minimum, a warning minimum, a warning maximum and a danger maximum. A bound can be off.
@@ -79,12 +93,12 @@ Loading a preset throws away your edits. An edited preset shows "(edited)".
 
 Use it to open its window.
 
-The header shows its status, its power ("X / Y FE", red below 15 %), whether the room is sealed, and the mode and preset. Notices show for no power, fire, breach and danger.
+The header shows its status, its power ("X / Y FE", red below 15 %), whether the room is sealed, and the mode and preset. With the thermostat on it also shows the target, with ▲ while heating and ▼ while cooling. Notices show for no power, fire, breach and danger.
 
 | Tab | |
 |---|---|
 | **Air** | A gas bar, then each reading marked ✔ safe, ⚠ warning or ☠ danger |
-| **Mode** | The seven modes, and the Human and Vacuum presets |
+| **Mode** | The seven modes, the Human and Vacuum presets, and the thermostat: on or off, and its target |
 | **Thresholds** | The four bounds for each reading. Click a bound, then step it by −10, −1, −0.1, +0.1, +1, +10, or turn it on or off |
 | **Parts** | Every device it runs: where it is, whether it's in the room or linked, and whether it has power |
 
@@ -97,6 +111,7 @@ A [labelled](Labels) part shows its label in place of its kind, and a labelled c
 | Its own use | 5 FE/t |
 | Store | 10,000 FE |
 | Devices | Paid from its store each second: vents, scrubbers, fire alarms and airlock controllers first; pumps, filters and mixers next; igniters, rechargers and electrolyzers last |
+| Thermostat | A vent's heat or a scrubber's cooling, on top of that part's own draw: up to 60 FE/t each at full power, from what is left |
 
 If it can't pay one group in full, the groups after it get nothing.
 

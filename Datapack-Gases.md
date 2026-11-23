@@ -70,7 +70,7 @@ None of them is visible.
 
 Molar masses are sums of the CIAAW 2024 abridged standard atomic weights. Heat capacities are C_p at 298.15 K from the NIST-JANAF tables, less R. Each file cites its sources.
 
-With Mekanism installed, six more gases are defined: see [Mekanism](Mekanism#gases-the-adapter-adds). With NuclearCraft, eighteen: see [NuclearCraft](NuclearCraft#gases). The five they share are defined once. A gas a datapack adds has no Mekanism chemical until the pack [maps it onto one](Mekanism#datapack-the-chemical-map).
+With Mekanism installed, six more gases are defined: see [Mekanism](Mekanism#gases-the-adapter-adds). With NuclearCraft, eighteen: see [NuclearCraft](NuclearCraft#gases). With Modern Industrialization, seven: see [Modern Industrialization](Modern-Industrialization#gases). A gas two of them share is defined once. A gas a datapack adds has no Mekanism chemical until the pack [maps it onto one](Mekanism#datapack-the-chemical-map).
 
 ## Gas tags
 
@@ -100,6 +100,6 @@ They behave as Minecraft's tags do: files in several packs add up, `"replace": t
 
 CO₂ isn't in `#zas:toxic`: it harms only at high partial pressure, which its [hazard profile](Datapack-Life-Support) covers.
 
-With [Mekanism](Mekanism#gases-the-adapter-adds) installed, `#zas:toxic` also holds chlorine, hydrogen chloride and sulfur dioxide. With [NuclearCraft](NuclearCraft#toxic-gases), chlorine, sulfur dioxide, nitric oxide, nitrogen dioxide, fluorine, ammonia, oxygen difluoride, diborane and sulfur trioxide.
+With [Mekanism](Mekanism#gases-the-adapter-adds) installed, `#zas:toxic` also holds chlorine, hydrogen chloride and sulfur dioxide. With [NuclearCraft](NuclearCraft#toxic-gases), chlorine, sulfur dioxide, nitric oxide, nitrogen dioxide, fluorine, ammonia, oxygen difluoride, diborane and sulfur trioxide. With [Modern Industrialization](Modern-Industrialization#gases), chlorine.
 
 **Naming a tag.** Device windows and [JEI and EMI](JEI-and-EMI) show a gas tag by the translation key `gas_tag.<namespace>.<path>`, such as `gas_tag.mypack.noble` for `#mypack:noble`. Without one, the tag shows as `#mypack:noble`.

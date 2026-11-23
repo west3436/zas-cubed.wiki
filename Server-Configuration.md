@@ -216,10 +216,49 @@ All draws are in FE per tick, 0 to 100,000. See [Power](Power) for who pays for 
 
 A [firelock](Firelock) draws nothing, so it has no key.
 
+### `[pipes]`
+
+*Not in 1.2.0. Arrives with the next release.*
+
+How a [pipe](Pipe) network takes too much pressure. Each is measured over the air around a segment.
+
+| Key | Default | Meaning |
+|---|---|---|
+| `burst_kpa` | `10132.5` | A network more than this over one segment's air bursts that segment, in kPa, 0 to 1,000,000. 10,132.5 is 100 atm. 0 turns bursting off |
+| `leak_kpa` | `0.0` | A network more than this over one segment's air, and not bursting, leaks there, in kPa, 0 to 1,000,000. 0 turns leaks off. 7,599 is 75 atm |
+| `leak_rate` | `0.01` | The share a second, 0 to 1, of what would even a leaking network out with the air that the leak lets out. An open pipe end is 0.163 |
+
+### `[generators]`
+
+*Not in 1.2.0. Arrives with the next release.*
+
+The [thermoelectric generator](Thermoelectric-Generator) and the [gas turbine](Gas-Turbine).
+
+| Key | Default | Meaning |
+|---|---|---|
+| `joules_per_fe` | `2.5` | The work in J that makes 1 FE in both, 0.01 to 1,000,000 |
+| `teg_carnot_fraction` | `0.5` | The TEG's efficiency as a share of Carnot's for its two inlet temperatures, 0 to 1. It never beats the second law |
+| `teg_buffer` | `100000` | The TEG's store, in FE, 1,000 to 10,000,000 |
+| `circulator_friction_kpa` | `5.0` | How much higher a circulator's inlet must be than its outlet before gas moves, in kPa, 0 to 1,000 |
+| `circulator_max_flow` | `500.0` | The most a circulator moves a second, in L at its inlet, 1 to 100,000 |
+| `turbine_max_rpm` | `10000` | The turbine's top speed, 100 to 1,000,000 |
+| `turbine_spin_energy_kj` | `500.0` | The shaft's energy at top speed, in kJ, 1 to 1,000,000: how slowly it spins up and down |
+| `turbine_max_output` | `1000` | What it makes at top speed, in FE/t, 0 to 1,000,000; less as (rpm / top speed)^0.8 |
+| `turbine_efficiency` | `0.8` | The share of an ideal expansion's work the turbine takes, 0 to 1 |
+| `compressor_efficiency` | `0.8` | An ideal compression's work over what the shaft pays when the compressor pushes gas into a chamber above its buffer's pressure, 0.05 to 1 |
+| `turbine_max_burn` | `4.0` | The most a turbine controller's burn rate can be set to, in mol of fuel a second, 0.01 to 100. A new controller burns 2 |
+| `turbine_oxidizer_fraction` | `0.2` | The oxidizer's share of the chamber the compressor keeps it at, at least, 0 to 1 |
+| `turbine_nozzle_flow` | `0.005` | The mol the turbine lets out each second for each kPa its chamber is above its exhaust, 0 to 10. Narrower keeps the chamber's pressure higher, so it takes more work from the gas |
+| `turbine_max_flow` | `2500.0` | The most the turbine lets out a second, in L at the chamber, 0 to 1,000,000 |
+| `turbine_friction` | `0.01` | The share of the shaft's energy lost a second, as heat in the chamber, 0 to 1 |
+| `turbine_brake` | `0.3` | The share of the shaft's energy its brake takes a second while its controller is off, as heat in the chamber, 0 to 1. It stops a shaft with nowhere to send its power in about 20 s |
+| `turbine_buffer` | `100000` | The turbine controller's store, in FE, 1,000 to 10,000,000 |
+
 ### Other sections
 
 | Key | Default | Meaning |
 |---|---|---|
+| `[controller] thermostat_band_k` | `2.0` | How far, in K, 0 to 100, a room may drift from its controller's [thermostat](Area-Air-Controller#thermostat) target before its vents heat or its scrubbers cool. Each stops at the target. *Not in 1.2.0* |
 | `[controller] breach_drop_kpa` | `10.0` | A fall in a controller's room pressure within one atmos tick, in kPa, 0 to 1,000, that raises danger level 2 at once, as a breach does. Only for a preset with a lower pressure limit above 0, and only once the pressure is under its warning limit. 0 turns it off |
 | `[central_controller] max_range_chunks` | `10` | How far a central atmospherics controller reaches from its own chunk, 1 to 32 chunks, as a square at any height. Also a new one's range. Lowering it lowers every range above it |
 | `[central_controller] force_load` | `true` | Whether a central atmospherics controller keeps its own chunk and the 8 around it loaded. Off, each lets them go at its next step |
@@ -228,6 +267,12 @@ A [firelock](Firelock) draws nothing, so it has no key.
 | `[radiators] conductance` | `20.0` | Each radiator pipe segment's heat exchange with the gas around it, in W/K, 0 to 10,000. 0 stops it; it still radiates in a vacuum |
 | `[fluids] min_purity` | `0.99` | The least share, 0 to 1, that one gas must be of a pipe's contents for that gas to leave into [another mod's fluid tank](Datapack-Fluid-Gases). Only as much leaves as keeps what stays at this share. `0`: each gas leaves on its own |
 | `[radiators] emissivity` | `0.9` | Each radiator pipe segment's emissivity in a vacuum, over 1 m², 0 to 1. 0 stops it radiating |
+| `[gas_miner] rate` | `1000` | The most gas a [gas miner](Gas-Miner) adds a second, in mol, 1 to 100,000 |
+| `[gas_miner] max_target` | `10000.0` | The highest target a gas miner takes, in kPa, 1 to 30,000 |
+| `[gas_miner] open_air_wait` | `10` | How long a gas miner whose gas went to the open air waits, in seconds, 1 to 600 |
+| `[ttv_triggers] signaler_range` | `128` | How far a [remote signaler](Remote-Signaler)'s signal reaches, in blocks, 0 to 30,000,000. 0 is the whole dimension |
+| `[ttv_triggers] proximity_arming_delay` | `5` | How long an armed [proximity sensor](Proximity-Sensor) waits before it watches, in seconds, 0 to 60 |
+| `[ttv_triggers] proximity_max_range` | `5` | The widest range a proximity sensor can be set to, in blocks, 1 to 16 |
 
 ## `zas_atmos-startup.toml`
 

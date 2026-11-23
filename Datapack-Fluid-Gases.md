@@ -42,8 +42,9 @@ ZAS³ maps these `c:` tags, the ones mods share:
 | `#c:methane` | `zas:methane` | 20 °C |
 | `#c:nitrous_oxide` | `zas:nitrous_oxide` | 20 °C |
 | `#c:steam` | `zas:water_vapor` | The fluid's own temperature, at least 100 °C |
+| `#c:high_pressure_steam` | `zas:water_vapor` | The fluid's own temperature, at least 110 °C |
 
-With [Mekanism](Mekanism) or [NuclearCraft](NuclearCraft) installed, `#c:chlorine`, `#c:sulfur_dioxide`, `#c:ethene`, `#c:deuterium` and `#c:tritium` are mapped too. With NuclearCraft, its other gases and steams: see [NuclearCraft](NuclearCraft#in-tanks-and-pipes).
+With [Mekanism](Mekanism) or [NuclearCraft](NuclearCraft) installed, `#c:chlorine`, `#c:sulfur_dioxide`, `#c:ethene`, `#c:deuterium` and `#c:tritium` are mapped too. With NuclearCraft, its other gases and steams: see [NuclearCraft](NuclearCraft#in-tanks-and-pipes). With [Modern Industrialization](Modern-Industrialization), `#c:argon`, `#c:helium`, `#c:helium_3` and `#c:ethylene`.
 
 A fluid in none of these tags, or in [`#zas_atmos:never_gas`](#never-gas), is never gas.
 
