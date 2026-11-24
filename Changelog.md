@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.3.0
 
-*Not in 1.2.0. Arrives with the next release.*
+On [GitHub Releases](https://github.com/west3436/zas-cubed/releases/tag/v1.3.0). Changes since 1.2.0:
 
 - **Crafting components come from SS13 Framework**, which ZAS³ includes, so mods built on it share one of each part. Their ids are now `ss13_framework:<name>`, such as `ss13_framework:machine_frame`; a world from 1.2.0 or earlier keeps every one, in chests and inventories alike. Recipes and names are unchanged, and they are listed in SS13 Framework's creative tab. A datapack overrides their recipes under `data/ss13_framework/recipe/`. See [Crafting components](Crafting-Components).
 - **The multitool, wrench and crowbar come from SS13 Framework**, so mods built on it share them, and other mods' blocks can be linked, turned and pried with them. Their ids are now `ss13_framework:multitool`, `ss13_framework:wrench` and `ss13_framework:crowbar`; a world from 1.2.0 or earlier keeps every one, and a multitool keeps the controller it had selected, now shown in its tooltip. What they do to ZAS³'s blocks is unchanged, but for a few messages that are the framework's: "Select something to link to first" and "Cleared the multitool's buffer". They are listed in SS13 Framework's creative tab. See [Multitool](Multitool), [Wrench](Wrench) and [Crowbar](Crowbar).
