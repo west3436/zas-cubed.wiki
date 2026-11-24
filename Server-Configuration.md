@@ -4,7 +4,8 @@ ZAS³'s config files are split by who owns each setting. Data that pack makers t
 
 | File | Owner | Holds |
 |---|---|---|
-| `zas-server.toml` | The server operator | Simulation tuning, the [preset](Presets), hazards, admin settings |
+| `zas-server.toml` | The server operator | Simulation tuning, hazards, admin settings |
+| `ss13_framework-presets.toml` | The server operator | The [preset](Presets) and its overrides, for every mod built on SS13 Framework. Written by `/zas preset`; see [The preset file](Presets#the-preset-file) |
 | `zas_atmos-server.toml` | The server operator | Device power, controllers, container failure, suits, radiators |
 | `zas-mekanism-server.toml` | The server operator | The [Mekanism](Mekanism#settings) adapter. Only there with Mekanism installed |
 | `zas-adastra-server.toml` | The server operator | The [Ad Astra](Ad-Astra#oxygen-distributors) adapter's mode. Only there with Ad Astra installed |
@@ -22,7 +23,8 @@ NeoForge reloads a config file when it changes on disk, so edits need no restart
 
 | Settings | Apply from |
 |---|---|
-| `preset`, `[preset_options]`, `excluded_dimensions` | The next lookup; for the simulation, its next atmos tick |
+| `excluded_dimensions` | The next lookup; for the simulation, its next atmos tick |
+| `ss13_framework-presets.toml` | Within a second, then the next lookup; for the simulation, its next atmos tick |
 | `[atmos]`, except `single_threaded` | The next atmos tick |
 | `[heat]` | The next atmos tick |
 | `[units]` | The next time gas crosses to or from another mod |
@@ -46,9 +48,8 @@ A value out of range takes its default when the file is read, with a warning in 
 
 | Key | Default | Meaning |
 |---|---|---|
-| `preset` | `NORMAL` | The atmosphere preset, `NORMAL` or `HARDCORE`. See [Presets](Presets) |
 | `excluded_dimensions` | `[]` | Dimension ids with no simulation, in addition to those a datapack excludes. Their open air still applies to hazards |
-| `[preset_options] <option>` | `"preset"` | Each preset option: `"preset"` follows the preset, a value overrides it. See [Presets](Presets) |
+| `preset`, `[preset_options] <option>` | `NORMAL`, `"preset"` | Moved to `ss13_framework-presets.toml`. A value ZAS³ 1.2.0 left here is carried over once: see [Worlds from 1.2.0](Presets#worlds-from-120) |
 
 ### `[atmos]`: the simulation
 

@@ -203,22 +203,22 @@ Labels use your [display units](Client-Configuration).
 
 ## Preset
 
-The [preset](Presets), Normal or Hardcore, sets the defaults of a few options. Any option can be overridden on its own.
+The [preset](Presets), Normal or Hardcore, sets the defaults of a few options in every mod built on SS13 Framework. Any option can be overridden on its own. `/zas preset` is the framework's `/ss13 preset`, offered under `/zas` too. It needs `/zas`'s [permission level](Server-Configuration#commands-and-profiling). Under `/zas`, an option's name on its own is ZAS³'s.
 
 | Command | Does |
 |---|---|
-| `/zas preset` | Shows the preset, the config file it came from, and each option's value, marked `[preset]` or `[override]`, with its Normal and Hardcore defaults |
-| `/zas preset normal` / `hardcore` | Switches the preset. Overrides keep their values |
+| `/zas preset` | Shows the preset, the preset file it came from, and every mod's options, each marked `[preset]` or `[override]`, with its Normal and Hardcore defaults |
+| `/zas preset normal` / `hardcore` | Switches every mod to the preset. Overrides keep their values |
 | `/zas preset override <option> <value>` | Overrides one option under either preset. Names and values complete with Tab |
 | `/zas preset clear <option>` | Removes an override, so the option follows the preset again |
 
-Changes are written to the config file `/zas preset` names, and apply the next time the option is read. In a singleplayer world without its own server config, the first change writes a copy into the world, so other worlds keep their values. Other operators are told of each change.
+Changes are saved to `ss13_framework-presets.toml` at once, and apply the next time the option is read. In a singleplayer world without its own preset file, the first change writes a copy into the world, so other worlds keep their values. Other operators are told of each change.
 
 ```
 > /zas preset override ambient_variant HARDCORE
-Overrode ambient_variant with HARDCORE under either preset
-  ambient_variant = HARDCORE [override] (Normal NORMAL, Hardcore HARDCORE)
-  Server config: saves/New World/serverconfig/zas-server.toml
+Overrode zas:ambient_variant with HARDCORE under either preset
+  zas:ambient_variant = HARDCORE [override] (Normal NORMAL, Hardcore HARDCORE)
+  Preset file: saves/New World/serverconfig/ss13_framework-presets.toml
 ```
 
 ## Life support
