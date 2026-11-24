@@ -4,6 +4,8 @@
 
 Forces a firelock open or shut, even when it's locked down.
 
+*Not in 1.2.0.* The crowbar is **SS13 Framework**'s item, which ZAS³ includes, so every mod built on the framework shares one: its id is `ss13_framework:crowbar`, where 1.2.0 had `zas_atmos:crowbar`. Worlds from 1.2.0 and earlier keep theirs, in chests and inventories alike. It is listed in SS13 Framework's creative tab, no longer ZAS³'s, and its recipe is unchanged; a datapack overrides it at `data/ss13_framework/recipe/crowbar.json`. What it does to ZAS³'s blocks is still ZAS³'s, and is as below. Another mod's crowbar, an item in `#c:tools/crowbar`, forces firelocks too.
+
 ## Recipe
 
 <table>

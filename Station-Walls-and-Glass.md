@@ -16,6 +16,10 @@ With the connected-textures mod Fusion installed, neighbouring station walls and
 
 Ordinary glass can burst when the pressure difference across it is large: see [Airflow](Airflow#breaking-glass). Reinforced glass can't.
 
+## For other mods
+
+*Not in 1.2.0.* The walls are in SS13 Framework's `#ss13_framework:walls` tag, the reinforced ones in `#ss13_framework:reinforced_walls`, and reinforced glass in `#ss13_framework:windows`, so another mod's tools find them. SS13 Framework's **welder**, lit, cuts a station wall apart in about 2 seconds and a reinforced one in about 5, and it drops itself. It doesn't cut glass. Weld without a [softsuit](Softsuit) or [hardsuit](Hardsuit) helmet on and the arc blinds you for a moment.
+
 ## Pipes through walls
 
 A [pipe](Pipe) can run through a station wall or a reinforced station wall. The wall stays a sealed full block, so the rooms either side keep their own air.
@@ -26,6 +30,7 @@ A [pipe](Pipe) can run through a station wall or a reinforced station wall. The 
 - It is a pipe like any other: it joins on all six faces, holds 70 L, takes dye and can burst. **Its open end never leaks**, so a run can end inside a wall.
 - It is still the wall: as tough, mined with the same pickaxe, and it lets no heat through. Mining it drops the wall and the pipe, and releases the pipe's share of the gas.
 - A [wrench](Wrench), sneak and use, takes the pipe out and leaves the wall. The pipe and its gas come out of the face you click.
+- A tool that takes walls apart, such as SS13 Framework's welder, takes the wall away and leaves the bare pipe, in its network with its gas. Only the wall drops. A [floor grille](Floor-Grille) with a pipe in it comes apart the same way for a tool that takes it apart, though the welder doesn't.
 - If the pipe bursts, the wall stays and the gas pours out beside it. A pipe [leak](Pipe#notes) comes out beside it too.
 
 Plain pipes only: end caps, valves and radiator pipes don't go into walls, and reinforced glass takes no pipe.

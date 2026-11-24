@@ -4,6 +4,8 @@
 
 Links parts to controllers by hand. Use it when a part isn't in the controller's room, such as a vent in a pipe-fed closet, or to wire up an airlock.
 
+*Not in 1.2.0.* The multitool is **SS13 Framework**'s item, which ZAS³ includes, so every mod built on the framework shares one: its id is `ss13_framework:multitool`, where 1.2.0 had `zas_atmos:multitool`. Worlds from 1.2.0 and earlier keep theirs, in chests and inventories alike, and a multitool keeps the controller it had selected. It is listed in SS13 Framework's creative tab, no longer ZAS³'s, and its recipe is unchanged; a datapack overrides it at `data/ss13_framework/recipe/multitool.json`. What it does to ZAS³'s blocks is still ZAS³'s, and is as below. Other mods' blocks can take part in its links too.
+
 ## Recipe
 
 <table>
@@ -16,7 +18,7 @@ Links parts to controllers by hand. Use it when a part isn't in the controller's
 
 1. **Use** the multitool on an [area air controller](Area-Air-Controller) to select it.
 2. **Use** it on each part to link it. Use a linked part again to unlink it.
-3. **Sneak and use it on nothing** to clear the selection.
+3. **Sneak and use it on nothing** to clear the selection: "Cleared the multitool's buffer".
 
 Parts you can link: [vent](Vent), [scrubber](Scrubber), [pressure pump](Pressure-Pump), [volume pump](Volume-Pump), [filter](Filter), [mixer](Mixer), [igniter](Igniter), [recharger](Recharger), [water electrolyzer](Water-Electrolyzer), [fire alarm](Fire-Alarm) and [firelock](Firelock).
 
@@ -24,6 +26,8 @@ Parts you can link: [vent](Vent), [scrubber](Scrubber), [pressure pump](Pressure
 - To link an [airlock controller](Airlock-Controller), **sneak and use** it. A plain use selects it instead.
 
 There's no distance limit. Links are saved and survive restarts. The controller's Parts tab lists every part it runs, and whether it's there by zone or by link.
+
+The multitool's tooltip shows what it has selected, as **Buffer:** and the position and dimension.
 
 ## Linking an airlock
 
@@ -50,7 +54,7 @@ The multitool only acts where it has something to do. Anywhere else, the block r
 - **No controller selected:** using it on a part opens the part's window.
 - **The controller already selected:** using it on that controller opens its window.
 
-A sneak-click never reaches the block. It tells you why the multitool can't act, such as "Select an area air controller first", or "No firelock fitted" on an airlock without one.
+A sneak-click never reaches the block. It tells you why the multitool can't act, such as "Select something to link to first", "No firelock fitted" on an airlock without one, or what the selected controller links, such as "Links powered devices and firelocks".
 
 A part or controller with a [label](Labels) is named by it: "Linked Supply north to the area air controller Bridge". One without is named by its position, as before.
 

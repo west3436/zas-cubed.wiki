@@ -9,7 +9,7 @@ A heavy suit that protects against every pressure and temperature, and is good a
 | | |
 |---|---|
 | Protects against | All pressures, high and low, and all temperatures |
-| Helmet | Seals breathing, so [internals](Suits-and-Internals#internals) work |
+| Helmet | Seals breathing, so [internals](Suits-and-Internals#internals) work. Its visor shields the eyes from a welder's arc (*not in 1.2.0*) |
 | Chestplate | Has a [tank slot](Suits-and-Internals#the-tank-slot) |
 | Armour | Helmet 3, chestplate 8, leggings 6, boots 3; toughness 2 per piece |
 | Slowdown | 10 % per piece: 90 %, 80 %, 70 %, 60 % of your speed with one to four pieces |
