@@ -1,7 +1,5 @@
 # Gas miner
 
-*Not in 1.2.0. Arrives with the next release.*
-
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/gas_miner.png" width="96" height="96" align="right" alt="Gas Miner">
 
 A creative block that makes gas from nothing. Its face puts one gas into the room in front of it until the room reaches a target pressure. Use it to fill test rooms, or to stand in for a planet's supply.
@@ -47,7 +45,7 @@ In `zas_atmos-server.toml`, `[gas_miner]`:
 
 ## Redstone
 
-*Not in 1.2.0.* Its window has a **Redstone** row. Held, it adds nothing and its lamp goes out; its window still shows the room. A comparator reads the room's pressure against its target: 15 at the target, 0 while off. See [Automation](Automation#redstone-setting).
+Its window has a **Redstone** row. Held, it adds nothing and its lamp goes out; its window still shows the room. A comparator reads the room's pressure against its target: 15 at the target, 0 while off. See [Automation](Automation#redstone-setting).
 
 ## Computers
 

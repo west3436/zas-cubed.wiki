@@ -219,8 +219,6 @@ A [firelock](Firelock) draws nothing, so it has no key.
 
 ### `[pipes]`
 
-*Not in 1.2.0. Arrives with the next release.*
-
 How a [pipe](Pipe) network takes too much pressure. Each is measured over the air around a segment.
 
 | Key | Default | Meaning |
@@ -230,8 +228,6 @@ How a [pipe](Pipe) network takes too much pressure. Each is measured over the ai
 | `leak_rate` | `0.01` | The share a second, 0 to 1, of what would even a leaking network out with the air that the leak lets out. An open pipe end is 0.163 |
 
 ### `[generators]`
-
-*Not in 1.2.0. Arrives with the next release.*
 
 The [thermoelectric generator](Thermoelectric-Generator) and the [gas turbine](Gas-Turbine).
 
@@ -259,7 +255,7 @@ The [thermoelectric generator](Thermoelectric-Generator) and the [gas turbine](G
 
 | Key | Default | Meaning |
 |---|---|---|
-| `[controller] thermostat_band_k` | `2.0` | How far, in K, 0 to 100, a room may drift from its controller's [thermostat](Area-Air-Controller#thermostat) target before its vents heat or its scrubbers cool. Each stops at the target. *Not in 1.2.0* |
+| `[controller] thermostat_band_k` | `2.0` | How far, in K, 0 to 100, a room may drift from its controller's [thermostat](Area-Air-Controller#thermostat) target before its vents heat or its scrubbers cool. Each stops at the target. |
 | `[controller] breach_drop_kpa` | `10.0` | A fall in a controller's room pressure within one atmos tick, in kPa, 0 to 1,000, that raises danger level 2 at once, as a breach does. Only for a preset with a lower pressure limit above 0, and only once the pressure is under its warning limit. 0 turns it off |
 | `[central_controller] max_range_chunks` | `10` | How far a central atmospherics controller reaches from its own chunk, 1 to 32 chunks, as a square at any height. Also a new one's range. Lowering it lowers every range above it |
 | `[central_controller] force_load` | `true` | Whether a central atmospherics controller keeps its own chunk and the 8 around it loaded. Off, each lets them go at its next step |

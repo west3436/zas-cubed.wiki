@@ -1,7 +1,5 @@
 # Remote signaler
 
-*Not in 1.2.0. Arrives with the next release.*
-
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/remote_signaler.png" width="96" height="96" align="right" alt="Remote Signaler">
 
 A handheld radio. Fit one to a [tank transfer valve](Tank-Transfer-Valve#triggers) in place of its timer, and another signaler on the same frequency and code opens its valve from afar.

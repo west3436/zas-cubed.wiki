@@ -18,7 +18,7 @@ Ordinary glass can burst when the pressure difference across it is large: see [A
 
 ## For other mods
 
-*Not in 1.2.0.* The walls are in SS13 Framework's `#ss13_framework:walls` tag, the reinforced ones in `#ss13_framework:reinforced_walls`, and reinforced glass in `#ss13_framework:windows`, so another mod's tools find them. SS13 Framework's **welder**, lit, cuts a station wall apart in about 2 seconds and a reinforced one in about 5, and it drops itself. It doesn't cut glass. Weld without a [softsuit](Softsuit) or [hardsuit](Hardsuit) helmet on and the arc blinds you for a moment.
+The walls are in SS13 Framework's `#ss13_framework:walls` tag, the reinforced ones in `#ss13_framework:reinforced_walls`, and reinforced glass in `#ss13_framework:windows`, so another mod's tools find them. SS13 Framework's **welder**, lit, cuts a station wall apart in about 2 seconds and a reinforced one in about 5, and it drops itself. It doesn't cut glass. Weld without a [softsuit](Softsuit) or [hardsuit](Hardsuit) helmet on and the arc blinds you for a moment.
 
 ## Pipes through walls
 

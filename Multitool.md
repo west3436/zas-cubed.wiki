@@ -4,7 +4,7 @@
 
 Links parts to controllers by hand. Use it when a part isn't in the controller's room, such as a vent in a pipe-fed closet, or to wire up an airlock.
 
-*Not in 1.2.0.* The multitool is **SS13 Framework**'s item, which ZAS³ includes, so every mod built on the framework shares one: its id is `ss13_framework:multitool`, where 1.2.0 had `zas_atmos:multitool`. Worlds from 1.2.0 and earlier keep theirs, in chests and inventories alike, and a multitool keeps the controller it had selected. It is listed in SS13 Framework's creative tab, no longer ZAS³'s, and its recipe is unchanged; a datapack overrides it at `data/ss13_framework/recipe/multitool.json`. What it does to ZAS³'s blocks is still ZAS³'s, and is as below. Other mods' blocks can take part in its links too.
+The multitool is **SS13 Framework**'s item, which ZAS³ includes, so every mod built on the framework shares one: its id is `ss13_framework:multitool`, where 1.2.0 had `zas_atmos:multitool`. Worlds from 1.2.0 and earlier keep theirs, in chests and inventories alike, and a multitool keeps the controller it had selected. It is listed in SS13 Framework's creative tab, no longer ZAS³'s, and its recipe is unchanged; a datapack overrides it at `data/ss13_framework/recipe/multitool.json`. What it does to ZAS³'s blocks is still ZAS³'s, and is as below. Other mods' blocks can take part in its links too.
 
 ## Recipe
 

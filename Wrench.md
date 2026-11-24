@@ -4,7 +4,7 @@
 
 Turns and removes pipe parts.
 
-*Not in 1.2.0.* The wrench is **SS13 Framework**'s item, which ZAS³ includes, so every mod built on the framework shares one: its id is `ss13_framework:wrench`, where 1.2.0 had `zas_atmos:wrench`. Worlds from 1.2.0 and earlier keep theirs, in chests and inventories alike. It is listed in SS13 Framework's creative tab, no longer ZAS³'s, and its recipe is unchanged; a datapack overrides it at `data/ss13_framework/recipe/wrench.json`. What it does to ZAS³'s blocks is still ZAS³'s, and is as below.
+The wrench is **SS13 Framework**'s item, which ZAS³ includes, so every mod built on the framework shares one: its id is `ss13_framework:wrench`, where 1.2.0 had `zas_atmos:wrench`. Worlds from 1.2.0 and earlier keep theirs, in chests and inventories alike. It is listed in SS13 Framework's creative tab, no longer ZAS³'s, and its recipe is unchanged; a datapack overrides it at `data/ss13_framework/recipe/wrench.json`. What it does to ZAS³'s blocks is still ZAS³'s, and is as below.
 
 ## Recipe
 

@@ -1,7 +1,5 @@
 # Thermoelectric generator
 
-*Not in 1.2.0. Arrives with the next release.*
-
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/teg.png" width="96" height="96" align="right" alt="Thermoelectric Generator">
 
 Makes power from a temperature difference. Hot gas flows past one side of the core and cold gas past the other; the core moves heat from the hot stream to the cold one and turns part of it into FE.
@@ -85,4 +83,4 @@ A server can change these: see [Server configuration](Server-Configuration#gener
 
 ## Redstone
 
-*Not in 1.2.0.* The core's window has a **Redstone** row: ignored, high or low. Held, it makes no FE and its circulators pass their gas unchanged. A comparator reads its store of FE. Circulators have no setting. See [Automation](Automation#redstone-setting).
+The core's window has a **Redstone** row: ignored, high or low. Held, it makes no FE and its circulators pass their gas unchanged. A comparator reads its store of FE. Circulators have no setting. See [Automation](Automation#redstone-setting).

@@ -26,7 +26,7 @@ At `data/zas/tags/item/<name>.json`.
 |---|---|---|
 | `#zas:shows_hud` | the [atmos analyzer](Atmos-Analyzer) | Held in either hand, shows the [HUD](HUD-and-Sounds) |
 | `#zas:shows_readings` | the atmos analyzer | Held in either hand, makes the HUD show all four readings, safe ones too |
-| `#ss13_framework:batteries` | the three [batteries](Batteries), and whatever `#zas_atmos:batteries` holds | *Not in 1.2.0.* Items the heater, air conditioner, portables and recharger take as a battery. At `data/ss13_framework/tags/item/batteries.json` |
+| `#ss13_framework:batteries` | the three [batteries](Batteries), and whatever `#zas_atmos:batteries` holds | Items the heater, air conditioner, portables and recharger take as a battery. At `data/ss13_framework/tags/item/batteries.json` |
 | `#zas_atmos:batteries` | nothing | Still read, through `#ss13_framework:batteries`. In 1.2.0 it held the batteries itself |
 
 ### Other mods' slots

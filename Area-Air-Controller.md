@@ -40,8 +40,6 @@ Cycle empties the room and refills it: use it to clear smoke or toxic gas.
 
 ## Thermostat
 
-*Not in 1.2.0. Arrives with the next release.*
-
 Set a target temperature and the controller holds the room there: its [vents](Vent) heat and its [scrubbers](Scrubber) cool.
 
 - **Off by default.** Switch it on in the Mode tab. It starts at the middle of the preset's warning range for temperature: 293 K for Human. Step it by −10, −1, +1 or +10 K, from 73 to 573 K.
@@ -100,7 +98,7 @@ The header shows its status, its power ("X / Y FE", red below 15 %), whether the
 | **Air** | A gas bar, then each reading marked ✔ safe, ⚠ warning or ☠ danger |
 | **Mode** | The seven modes, the Human and Vacuum presets, and the thermostat: on or off, and its target |
 | **Thresholds** | The four bounds for each reading. Click a bound, then step it by −10, −1, −0.1, +0.1, +1, +10, or turn it on or off |
-| **Parts** | Every device it runs: where it is, whether it's in the room or linked, and whether it has power. *Not in 1.2.0:* **By another** when an APC or an airlock controller powers it |
+| **Parts** | Every device it runs: where it is, whether it's in the room or linked, and whether it has power. **By another** when an APC or an airlock controller powers it |
 
 A [labelled](Labels) part shows its label in place of its kind, and a labelled central controller its label in place of its position. Hover over either for what it stands in for.
 
@@ -115,7 +113,7 @@ A [labelled](Labels) part shows its label in place of its kind, and a labelled c
 
 If it can't pay one group in full, the groups after it get nothing.
 
-**Powered by another.** *Not in 1.2.0.* It is a backup source of power under SS13 Framework's rules. When another mod's APC powers a device in its room, the area air controller still orders that device but doesn't pay for it. A vent an [airlock controller](Airlock-Controller) runs is the airlock controller's to order and to pay for. Either way its Parts tab shows **By another**, and it asks a central controller only for what it still pays for. When that source goes, it pays for the device again at its next step. See [Power](Power#other-mods-power).
+**Powered by another.** It is a backup source of power under SS13 Framework's rules. When another mod's APC powers a device in its room, the area air controller still orders that device but doesn't pay for it. A vent an [airlock controller](Airlock-Controller) runs is the airlock controller's to order and to pay for. Either way its Parts tab shows **By another**, and it asks a central controller only for what it still pays for. When that source goes, it pays for the device again at its next step. See [Power](Power#other-mods-power).
 
 **Without power:** its alarm resets, it gives no orders and pays nothing, so its devices stop within 2 seconds. It still holds the room as a zone.
 

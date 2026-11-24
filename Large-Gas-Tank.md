@@ -68,4 +68,4 @@ It is rated as a [canister](Canister#failure) is:
 
 ## Redstone
 
-*Not in 1.2.0.* A comparator at either half reads its pressure: 0 empty, 8 at 4,560 kPa, 15 near 9,120 kPa, where it ruptures. See [Automation](Automation#comparators).
+A comparator at either half reads its pressure: 0 empty, 8 at 4,560 kPa, 15 near 9,120 kPa, where it ruptures. See [Automation](Automation#comparators).

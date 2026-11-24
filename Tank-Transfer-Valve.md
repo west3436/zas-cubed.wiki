@@ -69,8 +69,6 @@ Then:
 
 ## Triggers
 
-*Not in 1.2.0. Arrives with the next release.*
-
 Fit a [remote signaler](Remote-Signaler) or a [proximity sensor](Proximity-Sensor) in place of the timer, one at a time: in the trigger slot of its window, by shift-click, by right-clicking it onto the valve in your inventory, or by using it on a placed valve. Take it off and the timer is back, set as it was.
 
 Arm the valve as you would start its timer. It then waits, however long it takes:

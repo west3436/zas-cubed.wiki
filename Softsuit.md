@@ -9,7 +9,7 @@ A light pressure suit for vacuum and cold. No slowdown.
 | | |
 |---|---|
 | Protects against | Low pressure down to vacuum, and temperatures from 0 to 500 K. **Not** high pressure |
-| Helmet | Seals breathing, so [internals](Suits-and-Internals#internals) work. Its visor shields the eyes from a welder's arc (*not in 1.2.0*) |
+| Helmet | Seals breathing, so [internals](Suits-and-Internals#internals) work. Its visor shields the eyes from a welder's arc |
 | Chestplate | Has a [tank slot](Suits-and-Internals#the-tank-slot) |
 | Armour | Helmet 1, chestplate 3, leggings 2, boots 1 |
 | Wears out | No |

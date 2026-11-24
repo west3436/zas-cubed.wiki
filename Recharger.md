@@ -34,8 +34,8 @@ No window, no hoppers. Breaking it drops the battery.
 
 It's last in line for power: when the controller runs short, it stops first.
 
-*Not in 1.2.0.* It charges SS13 Framework's [batteries](Batteries), and those of any other mod in the `#ss13_framework:batteries` tag. Another mod's APC can power it in place of the controller, on its equipment channel: see [Power](Power#other-mods-power).
+It charges SS13 Framework's [batteries](Batteries), and those of any other mod in the `#ss13_framework:batteries` tag. Another mod's APC can power it in place of the controller, on its equipment channel: see [Power](Power#other-mods-power).
 
 ## Redstone
 
-*Not in 1.2.0.* A comparator reads its battery's charge: 0 with none. See [Automation](Automation#comparators).
+A comparator reads its battery's charge: 0 with none. See [Automation](Automation#comparators).

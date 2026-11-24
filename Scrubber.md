@@ -32,8 +32,6 @@ A controller in Scrubbing mode always has it take **CO₂ and the toxic gases** 
 
 ## Cooling
 
-*Not in 1.2.0. Arrives with the next release.*
-
 A scrubber has an air conditioner built in. While its controller's [thermostat](Area-Air-Controller#thermostat) is cooling and the scrubber is in any mode but Off, it cools the block in front of it, up to an [air conditioner's](Air-Conditioner) power (5,000 W), for an air conditioner's power draw on top of its own. The heat leaves the world. It has no thermostat of its own.
 
 ## The window
@@ -58,4 +56,4 @@ Under a controller every control is greyed.
 
 ## Redstone
 
-*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. Under an area air controller's orders it runs only if both let it. See [Automation](Automation#redstone-setting).
+Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. Under an area air controller's orders it runs only if both let it. See [Automation](Automation#redstone-setting).

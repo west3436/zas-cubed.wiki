@@ -46,4 +46,4 @@ A fuel slot, a burn bar with the seconds left, and its store, "X / 8,000 FE".
 
 ## Redstone
 
-*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. Held, it keeps the fuel it was burning. A comparator reads its store of FE. See [Automation](Automation#redstone-setting).
+Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. Held, it keeps the fuel it was burning. A comparator reads its store of FE. See [Automation](Automation#redstone-setting).

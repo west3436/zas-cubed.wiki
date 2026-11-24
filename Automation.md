@@ -1,7 +1,5 @@
 # Automation
 
-*Not in 1.2.0. Arrives with the next release.*
-
 Redstone can stop a device, a comparator reads how full a container is, and the [gauge](Gauge) and the [air sensor](Air-Sensor) give a comparator what they read. With [CC: Tweaked](CC-Tweaked), a computer reads and sets all of it.
 
 ## Redstone setting

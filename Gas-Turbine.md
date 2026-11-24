@@ -1,7 +1,5 @@
 # Gas turbine
 
-*Not in 1.2.0. Arrives with the next release.*
-
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/turbine.png" width="96" height="96" align="right" alt="Gas Turbine">
 
 Makes power from gas burning in a closed chamber. A **compressor** and a **turbine** sit in the chamber's walls, on one shaft, and a **turbine controller** runs them. The compressor feeds fuel and oxidizer from a pipe network into the chamber, the fire heats and presses the gas, and the turbine lets it out, turning the pressure into FE. The controller holds that FE.

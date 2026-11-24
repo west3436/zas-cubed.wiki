@@ -19,7 +19,7 @@ A device with no controller has no power, even right next to a generator.
 
 ## Other mods' power
 
-*Not in 1.2.0.* ZAS³ powers its devices under **SS13 Framework**'s power rules, which ZAS³ includes, so another mod built on the framework can power them too: an APC, for one, powers every powered device in its area, ZAS³'s among them.
+ZAS³ powers its devices under **SS13 Framework**'s power rules, which ZAS³ includes, so another mod built on the framework can power them too: an APC, for one, powers every powered device in its area, ZAS³'s among them.
 
 A device takes its power from one source at a time, the strongest that will pay for it:
 
@@ -46,13 +46,13 @@ When a controller runs short, it pays in this order:
 
 If a group can't be paid in full, the groups after it get nothing. A device that loses power stops within 2 seconds.
 
-*Not in 1.2.0.* The channel and priority are SS13 Framework's names for the same order, which an APC from another mod also follows. An APC that switches its environment or equipment channel off cuts the devices on it.
+The channel and priority are SS13 Framework's names for the same order, which an APC from another mod also follows. An APC that switches its environment or equipment channel off cuts the devices on it.
 
 ## Batteries
 
 The [heater](Heater), [air conditioner](Air-Conditioner), [portable pump](Portable-Pump) and [portable scrubber](Portable-Scrubber) run only on [batteries](Batteries). Controllers never power them, and nor does an APC. Charge batteries on a [recharger](Recharger).
 
-*Not in 1.2.0.* The batteries are SS13 Framework's: see [Batteries](Batteries).
+The batteries are SS13 Framework's: see [Batteries](Batteries).
 
 ## No power needed
 

@@ -2,8 +2,6 @@
 
 With [CC: Tweaked](https://modrinth.com/mod/cc-tweaked) installed, every atmospherics device that has a window is a peripheral, sixteen types in all. A computer reads what the window shows, changes what the window can change, and hears when an [area air controller](Area-Air-Controller)'s room is breached or catches fire. Tools are not: the [atmos analyzer](Atmos-Analyzer) has no peripheral.
 
-*From the next release, not in 1.2.0:* twelve more devices are peripherals, from the [gauge](#gauge-and-air-sensor) to the [gas miner](#gas-miner), and every device with a [redstone setting](#redstone-setting) has it. See [Automation](Automation).
-
 Nothing is needed but both mods: the adapter is inside the ZAS³ jar and turns itself on.
 
 | | |
@@ -51,7 +49,7 @@ What the window refuses a player, the peripheral refuses a computer. A computer 
 
 ## Redstone setting
 
-*Not in 1.2.0.* The pumps, filter, mixer, electrolyzer, vent, scrubber, heater, air conditioner, portables, generator, thermoelectric generator core, gas turbine controller and gas miner each have:
+The pumps, filter, mixer, electrolyzer, vent, scrubber, heater, air conditioner, portables, generator, thermoelectric generator core, gas turbine controller and gas miner each have:
 
 | Method | Returns or does |
 |---|---|
@@ -87,7 +85,7 @@ Redstone only ever stops a device. See [Automation](Automation#redstone-setting)
 | `setMode(mode)` | One of those |
 | `getState()` | What it did last: `off`, `moving`, `waiting`, `network_empty`, `room_empty`, `network_bound` or `room_bound` |
 | `getNetworkPressure()` | Its pipe network's pressure, kPa |
-| `getHeatingPower()` | The heat its heater added at its last step, W: 0 unless its controller's thermostat is heating. *Not in 1.2.0* |
+| `getHeatingPower()` | The heat its heater added at its last step, W: 0 unless its controller's thermostat is heating. |
 | `getExternalBound()` | The room pressure it works to, kPa |
 | `setExternalBound(kPa)` | 0 to 5066 |
 | `getInternalBound()` | The network pressure it works to, kPa |
@@ -108,7 +106,7 @@ While an area air controller orders it, every setter raises `an area air control
 | `setMode(mode)` | One of those |
 | `getState()` | What it did last: `off`, `moving`, `waiting`, `nothing` or `stalled` |
 | `getNetworkPressure()` | Its pipe network's pressure, kPa |
-| `getCoolingPower()` | The heat its air conditioner took at its last step, W: 0 unless its controller's thermostat is cooling. *Not in 1.2.0* |
+| `getCoolingPower()` | The heat its air conditioner took at its last step, W: 0 unless its controller's thermostat is cooling. |
 | `getScrubbed()` | Each gas and gas tag its window offers, and whether it scrubs it: `{ ["zas:carbon_dioxide"] = true, ["#zas:toxic"] = false }` |
 | `setScrubbed(option, scrubbed)` | Scrubs one of those, or stops |
 | `isPowered()` | Whether it has power |
@@ -200,7 +198,7 @@ The pump also has:
 
 ### Gauge and air sensor
 
-*Not in 1.2.0.* `zas_gauge` and `zas_air_sensor`. See [Gauge](Gauge) and [Air sensor](Air-Sensor).
+`zas_gauge` and `zas_air_sensor`. See [Gauge](Gauge) and [Air sensor](Air-Sensor).
 
 | Method | Returns or does |
 |---|---|
@@ -215,7 +213,7 @@ The gauge also has `getContents()`, mol of each gas in what it is on, and its va
 
 ### Large gas tank, tank holder and recharger
 
-*Not in 1.2.0.* See [Large gas tank](Large-Gas-Tank), [Tank holder](Tank-Holder) and [Recharger](Recharger). Either half of a large gas tank is its peripheral.
+See [Large gas tank](Large-Gas-Tank), [Tank holder](Tank-Holder) and [Recharger](Recharger). Either half of a large gas tank is its peripheral.
 
 | Type | Method | Returns |
 |---|---|---|
@@ -229,7 +227,7 @@ The gauge also has `getContents()`, mol of each gas in what it is on, and its va
 
 ### Igniter, fire alarm and firelock
 
-*Not in 1.2.0.* Read only. See [Igniter](Igniter), [Fire alarm](Fire-Alarm) and [Firelock](Firelock).
+Read only. See [Igniter](Igniter), [Fire alarm](Fire-Alarm) and [Firelock](Firelock).
 
 | Type | Method | Returns |
 |---|---|---|
@@ -245,7 +243,7 @@ A firelock is the standalone one, a door's firelock (its lower half), or an airl
 
 ### Tank transfer valve
 
-*Not in 1.2.0.* `zas_tank_transfer_valve`, a placed one. Read only: a computer can't open its valve or start its timer. See [Tank transfer valve](Tank-Transfer-Valve).
+`zas_tank_transfer_valve`, a placed one. Read only: a computer can't open its valve or start its timer. See [Tank transfer valve](Tank-Transfer-Valve).
 
 | Method | Returns |
 |---|---|
@@ -255,7 +253,7 @@ A firelock is the standalone one, a door's firelock (its lower half), or an airl
 
 ### Thermoelectric generator
 
-*Not in 1.2.0.* `zas_teg`, the core. See [Thermoelectric generator](Thermoelectric-Generator).
+`zas_teg`, the core. See [Thermoelectric generator](Thermoelectric-Generator).
 
 | Method | Returns or does |
 |---|---|
@@ -268,7 +266,7 @@ A firelock is the standalone one, a door's firelock (its lower half), or an airl
 
 ### Gas turbine controller
 
-*Not in 1.2.0.* `zas_turbine_controller`, on the turbine controller. The turbine and the compressor are no peripherals. See [Gas turbine](Gas-Turbine).
+`zas_turbine_controller`, on the turbine controller. The turbine and the compressor are no peripherals. See [Gas turbine](Gas-Turbine).
 
 | Method | Returns or does |
 |---|---|
@@ -292,7 +290,7 @@ A gas the fire doesn't burn that way is refused: `not a fuel: zas:nitrogen`.
 
 ### Gas miner
 
-*Not in 1.2.0.* `zas_gas_miner`. See [Gas miner](Gas-Miner).
+`zas_gas_miner`. See [Gas miner](Gas-Miner).
 
 | Method | Returns or does |
 |---|---|
@@ -325,7 +323,7 @@ A gas the fire doesn't burn that way is refused: `not a fuel: zas:nitrogen`.
 | `getReadings()` | By reading: `{ pressure = { value = 101.3, danger = 0 }, … }`. Value in kPa, or K for `temperature`. Danger 0 to 2 |
 | `getThresholds()` | By reading, then bound: `{ pressure = { min2 = 81, min1 = 91, max1 = 111, max2 = 122 }, … }`. A bound that is off is left out |
 | `setThreshold(reading, bound, value)` | Sets one bound. With no value, turns it off |
-| `getTargetTemperature()` | Its [thermostat's](Area-Air-Controller#thermostat) target, K, or `nil` while it is off. *Not in 1.2.0* |
+| `getTargetTemperature()` | Its [thermostat's](Area-Air-Controller#thermostat) target, K, or `nil` while it is off. |
 | `setTargetTemperature(kelvin)` | 73 to 573. With no value, turns the thermostat off |
 | `getThermostat()` | What its thermostat did last: `off`, `idle`, `heating` or `cooling` |
 | `getParts()` | A list: `{ block = "zas_atmos:vent", x = …, y = …, z = …, inZone = true, linked = false, powered = true }`. `label` is the part's [label](Labels), left out if it has none |

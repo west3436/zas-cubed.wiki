@@ -38,7 +38,7 @@ A network's volume is the sum of its parts:
 - **Splitting and joining share gas by volume.**
 - **Breaking a part** releases its share of the gas, by volume, into its block. The rest of the network keeps the rest.
 - **Bursting:** a pipe, cap, radiator pipe or radiator adaptor bursts when its network is more than 100 atm (10,132.5 kPa) above the air around it. One segment is destroyed, with no drop, and the whole network's gas pours into that block. Valves, ports and device bodies never burst. A [canister](Canister) or [large gas tank](Large-Gas-Tank) on the network ruptures first, at 9,120 kPa. A server can change the burst pressure or turn bursting off: `[pipes] burst_kpa` in the [server config](Server-Configuration#pipes).
-- **Leaking** (*not in 1.2.0*): off by default. With `[pipes] leak_kpa` set, a network more than that above the air around one of those segments leaks there, one segment at a time, with a hiss and a jet. See [Pipe](Pipe#notes).
+- **Leaking**: off by default. With `[pipes] leak_kpa` set, a network more than that above the air around one of those segments leaks there, one segment at a time, with a hiss and a jet. See [Pipe](Pipe#notes).
 - **The wrench won't remove a part** whose network is more than 2 atm (202.65 kPa) above the air around it. See [Wrench](Wrench).
 
 ## Reading a network

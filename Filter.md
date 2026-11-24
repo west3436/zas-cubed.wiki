@@ -59,4 +59,4 @@ The list shows nitrogen, oxygen, the gases in the shipped tags, whatever is in t
 
 ## Redstone
 
-*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. See [Automation](Automation#redstone-setting).
+Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. See [Automation](Automation#redstone-setting).

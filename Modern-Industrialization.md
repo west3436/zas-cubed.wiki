@@ -1,7 +1,5 @@
 # Modern Industrialization
 
-*Not in 1.2.0: comes with the next release.*
-
 With [Modern Industrialization](https://modrinth.com/mod/modern-industrialization) installed, its gases are ZAS³ gases, in its tanks and in ZAS³'s pipes. A Modern Industrialization tank of oxygen joins a ZAS³ pipe, and a pipe of oxygen fills its fluid pipes.
 
 Nothing is needed but the mods: the adapter is inside the ZAS³ jar and turns itself on. The tanks join through ZAS³ Atmospherics' pipes, as any mod's [fluid gases](Datapack-Fluid-Gases) do, so with the content off only the gases are there.

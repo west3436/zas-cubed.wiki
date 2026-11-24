@@ -41,8 +41,6 @@ Each second it moves the least of: what reaches the room's bound, what reaches t
 
 ## Heating
 
-*Not in 1.2.0. Arrives with the next release.*
-
 A vent has a heater built in. While its controller's [thermostat](Area-Air-Controller#thermostat) is heating and the vent is blowing, it heats the block in front of its grille, up to a [heater's](Heater) power (5,000 W), for a heater's power draw on top of its own. It heats whether or not gas is moving. It has no thermostat of its own.
 
 ## The window
@@ -74,4 +72,4 @@ Use it to open its window. Under a controller, every control is greyed and a not
 
 ## Redstone
 
-*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. Under an area air controller's orders it runs only if both let it. See [Automation](Automation#redstone-setting).
+Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. Under an area air controller's orders it runs only if both let it. See [Automation](Automation#redstone-setting).

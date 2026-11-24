@@ -1,7 +1,5 @@
 # Proximity sensor
 
-*Not in 1.2.0. Arrives with the next release.*
-
 <img src="https://raw.githubusercontent.com/wiki/west3436/zas-cubed/images/items/proximity_sensor.png" width="96" height="96" align="right" alt="Proximity Sensor">
 
 A motion sensor. Fit one to a [tank transfer valve](Tank-Transfer-Valve#triggers) in place of its timer, arm the valve, and it opens when something living comes near.

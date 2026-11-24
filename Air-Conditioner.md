@@ -40,4 +40,4 @@ A sealed room with a running Mekanism Fusion Reactor in it needs two to eight of
 
 ## Redstone
 
-*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. A comparator reads its battery. See [Automation](Automation#redstone-setting).
+Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. A comparator reads its battery. See [Automation](Automation#redstone-setting).

@@ -47,4 +47,4 @@ No settings. The [wrench](Wrench) turns it.
 
 ## Redstone
 
-*Not in 1.2.0.* Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. A comparator reads its water: 15 near 4,000 mB. See [Automation](Automation#redstone-setting).
+Its window's **Redstone** row: ignored, high or low. Redstone only stops it, and it draws nothing while held. A comparator reads its water: 15 near 4,000 mB. See [Automation](Automation#redstone-setting).
