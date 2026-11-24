@@ -41,6 +41,8 @@ Every recipe of the device mod is an ordinary crafting recipe in `data/zas_atmos
 
 Each shipped recipe loads only once every `zas_atmos` item it names exists. The recipes themselves are on each item's page, and on [Crafting](Crafting).
 
+*Not in 1.2.0.* The [crafting components](Crafting-Components) are SS13 Framework's: their recipes are `data/ss13_framework/recipe/<item>.json`, in the framework's own data rather than the ZAS³ Atmospherics pack, so they load even with ZAS³ Atmospherics turned off. Override or remove one the same way, under that path. ZAS³'s recipes name them as `ss13_framework:<item>`.
+
 The device mod's recipes, loot tables and tags come in a built-in datapack, **ZAS³ Atmospherics**. It's always on and sits below every other pack, so any datapack overrides it. With ZAS³ Atmospherics turned off in [`zas_atmos-startup.toml`](Server-Configuration#zas_atmos-startuptoml), it isn't loaded.
 
 With Mekanism or Ad Astra installed there is one more for each: **ZAS³ Mekanism** (the chemical map, six gases, their hazards and the MekaSuit's protection) and **ZAS³ Ad Astra** (suit ratings and a mob tag). See [Mekanism](Mekanism#datapack-the-chemical-map) and [Ad Astra](Ad-Astra#the-data-pack).

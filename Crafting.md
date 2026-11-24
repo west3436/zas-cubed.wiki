@@ -1,6 +1,6 @@
 # Crafting
 
-Everything is made on a crafting table. Each device's page shows its recipe. Most devices need [components](Crafting-Components) first.
+Everything is made on a crafting table. Each device's page shows its recipe. Most devices need [components](Crafting-Components) first. *Not in 1.2.0:* the components come from SS13 Framework, which ZAS³ includes, with the same recipes; see [Crafting components](Crafting-Components).
 
 ## What to make first
 
@@ -47,4 +47,4 @@ A [filter](Filter) or [mixer](Mixer) alone in the crafting grid becomes its mirr
 - **The [bike horn](Bike-Horn)** is found in dungeon and stronghold chests.
 - **The [gas miner](Gas-Miner)** is creative only. *Not in 1.2.0.*
 
-Pack makers can change any recipe with a datapack: see [Datapacks](Datapacks#recipes).
+Pack makers can change any recipe with a datapack: see [Datapacks](Datapacks#recipes). *Not in 1.2.0:* the components' recipes are SS13 Framework's, in `data/ss13_framework/recipe/`.

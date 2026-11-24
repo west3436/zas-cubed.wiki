@@ -4,6 +4,7 @@
 
 *Not in 1.2.0. Arrives with the next release.*
 
+- **Crafting components come from SS13 Framework**, which ZAS³ includes, so mods built on it share one of each part. Their ids are now `ss13_framework:<name>`, such as `ss13_framework:machine_frame`; a world from 1.2.0 or earlier keeps every one, in chests and inventories alike. Recipes and names are unchanged, and they are listed in SS13 Framework's creative tab. A datapack overrides their recipes under `data/ss13_framework/recipe/`. See [Crafting components](Crafting-Components).
 - **Modern Industrialization, 2.2.27 and newer.** Its gases are ZAS³ gases, in its tanks and in ZAS³'s pipes: oxygen, nitrogen, hydrogen, methane, argon, helium, helium-3, chlorine, deuterium, tritium, and ethylene as ethene. Its steam is water vapour at 100 °C. Any mod's high-pressure steam, `#c:high_pressure_steam`, is water vapour at 110 °C or its own temperature if hotter. See [Modern Industrialization](Modern-Industrialization).
 - **Flung bodies tumble.** Players and mobs a breach lifts off their feet tumble end over end until they land, on any model and with no other mod. Your own view never spins. A client setting, `[effects] tumble`, turns it off. See [Airflow](Airflow#tumbling).
 - **Sable ships:** working devices on board are heard where the ship is, vents and scrubbers puff there, and a player carried towards a hole one block high in the hull crawls through it. See [Sable](Sable#on-board).
