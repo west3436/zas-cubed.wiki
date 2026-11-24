@@ -17,21 +17,42 @@ Generator ──► Area air controller ──► every device in its room, and 
 
 A device with no controller has no power, even right next to a generator.
 
+## Other mods' power
+
+*Not in 1.2.0.* ZAS³ powers its devices under **SS13 Framework**'s power rules, which ZAS³ includes, so another mod built on the framework can power them too: an APC, for one, powers every powered device in its area, ZAS³'s among them.
+
+A device takes its power from one source at a time, the strongest that will pay for it:
+
+| Source | Strength |
+|---|---|
+| An [airlock controller](Airlock-Controller), for its vents | Strongest |
+| Another mod's APC, for the devices in its area | Middle |
+| An [area air controller](Area-Air-Controller) | Backup |
+
+- **Power and orders are apart.** An area air controller goes on running a vent or scrubber an APC powers: its mode, its alarm and its thermostat still apply. It just doesn't pay for that device, and its Parts tab lists it as **By another**.
+- **It asks for less.** A [central atmospherics controller](Central-Atmospherics-Controller) tops an area air controller up only for the devices it still pays for.
+- **It takes back over.** When the APC goes, or stops paying, the area air controller pays for the device again at its next step, so the device never goes without.
+- **Nothing is paid twice.** Only the source holding a device pays for it.
+
 ## Who gets paid first
 
 When a controller runs short, it pays in this order:
 
-| Order | Devices |
-|---|---|
-| 1. Life support | [Vents](Vent), [scrubbers](Scrubber), [fire alarms](Fire-Alarm), [airlock controllers](Airlock-Controller) |
-| 2. Gas handling | [Pressure pumps](Pressure-Pump), [volume pumps](Volume-Pump), [filters](Filter), [mixers](Mixer) |
-| 3. Auxiliary | [Igniters](Igniter), [rechargers](Recharger), [water electrolyzers](Water-Electrolyzer) |
+| Order | Devices | Channel and priority |
+|---|---|---|
+| 1. Life support | [Vents](Vent), [scrubbers](Scrubber), [fire alarms](Fire-Alarm), [airlock controllers](Airlock-Controller) | Environment, high |
+| 2. Gas handling | [Pressure pumps](Pressure-Pump), [volume pumps](Volume-Pump), [filters](Filter), [mixers](Mixer) | Environment, normal |
+| 3. Auxiliary | [Igniters](Igniter), [rechargers](Recharger), [water electrolyzers](Water-Electrolyzer) | Equipment, normal |
 
 If a group can't be paid in full, the groups after it get nothing. A device that loses power stops within 2 seconds.
 
+*Not in 1.2.0.* The channel and priority are SS13 Framework's names for the same order, which an APC from another mod also follows. An APC that switches its environment or equipment channel off cuts the devices on it.
+
 ## Batteries
 
-The [heater](Heater), [air conditioner](Air-Conditioner), [portable pump](Portable-Pump) and [portable scrubber](Portable-Scrubber) run only on [batteries](Batteries). Controllers never power them. Charge batteries on a [recharger](Recharger).
+The [heater](Heater), [air conditioner](Air-Conditioner), [portable pump](Portable-Pump) and [portable scrubber](Portable-Scrubber) run only on [batteries](Batteries). Controllers never power them, and nor does an APC. Charge batteries on a [recharger](Recharger).
+
+*Not in 1.2.0.* The batteries are SS13 Framework's: see [Batteries](Batteries).
 
 ## No power needed
 

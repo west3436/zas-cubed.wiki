@@ -6,6 +6,8 @@
 
 Portable power for the machines that run on their own: the [heater](Heater), [air conditioner](Air-Conditioner), [portable pump](Portable-Pump) and [portable scrubber](Portable-Scrubber).
 
+*Not in 1.2.0.* The batteries come from **SS13 Framework**, which ZAS³ includes, so every mod built on it shares them: a battery charged for ZAS³ runs another such mod's machines too. Their ids are `ss13_framework:battery`, `ss13_framework:high_capacity_battery` and `ss13_framework:super_capacity_battery`, where 1.2.0 had `zas_atmos:` ones. Worlds from 1.2.0 and earlier keep every battery and its charge: one in a chest, a player's inventory, a machine or a recharger loads as the framework's, as full as it was. The recipes, names and capacities are unchanged. They are listed in SS13 Framework's creative tab, no longer ZAS³'s.
+
 | Battery | Holds |
 |---|---|
 | Battery | 100,000 FE |
@@ -48,4 +50,4 @@ The bar under the item and its tooltip show the charge. Batteries are crafted em
 - On a [recharger](Recharger).
 - In any other mod's charger that charges items.
 
-Pack makers can let other mods' batteries into these slots with the `#zas_atmos:batteries` item tag: see [Tags](Datapack-Tags).
+Pack makers can let other mods' batteries into these slots with SS13 Framework's `#ss13_framework:batteries` item tag. `#zas_atmos:batteries` still works: the framework's tag takes in whatever it holds. See [Tags](Datapack-Tags).
