@@ -52,6 +52,7 @@
 - Dimensions' atmos ticks are spread over the second rather than all on one game tick.
 - **JEI and EMI:** the 14% oxygen a fire needs is marked as for fires below autoignition. Hotter ones need only the 10 kPa.
 - New in `zas-client.toml`: `[hud] side` puts the atmosphere alerts on the left or hides them, and `[hud] offset` moves them up or down.
+- **Jade** now reads the thermoelectric generator, the gas turbine and its controller, and the gas miner.
 
 ## 1.3.0
 

@@ -18,21 +18,22 @@ Under the block's name, in the units you chose in the [client config](Client-Con
 
 | | |
 |---|---|
-| Gauge and a number | Pressure. A pump, filter or mixer has a line for each port, led by an arrow in, an arrow out or a tee for the side; a tank's line is led by the tank |
+| Gauge and a number | Pressure. A pump, filter or mixer has a line for each port, led by an arrow in, an arrow out or a tee for the side; a tank's line is led by the tank; a thermoelectric generator's are orange for hot and blue for cold |
 | Thermometer and a number | Temperature. Missing where there is no gas |
 | Bar | Each gas's share, in the colours of the device windows |
 | Gas lines | Each gas's share in percent. At most four gases, and none under 0.5 % |
+| rpm and FE/t | A gas turbine's speed, and the power it or a thermoelectric generator makes now |
 
 ## What each block reads
 
 | Looking at | It shows |
 |---|---|
-| [Pipe](Pipe), [end cap](Pipe-End-Cap), [manual valve](Manual-Valve), [redstone valve](Redstone-Valve), [connector port](Connector-Port), [radiator pipe](Radiator-Pipe), [adaptor](Radiator-Adaptor), [heat exchanger](Heat-Exchanger) | Its [network](Pipe-Networks)'s gas: pressure, temperature, gases. A shut valve reads its own body |
+| [Pipe](Pipe), [end cap](Pipe-End-Cap), [manual valve](Manual-Valve), [redstone valve](Redstone-Valve), [connector port](Connector-Port), [radiator pipe](Radiator-Pipe), [adaptor](Radiator-Adaptor), [heat exchanger](Heat-Exchanger), a [gas turbine](Gas-Turbine)'s compressor | Its [network](Pipe-Networks)'s gas: pressure, temperature, gases. A shut valve reads its own body |
 | [Vent](Vent), [scrubber](Scrubber), [passive vent](Passive-Vent) | The network it is on, as a pipe |
 | [Canister](Canister) | Its gas |
 | [Large gas tank](Large-Gas-Tank), either half | Its gas |
 | [Portable pump](Portable-Pump), [portable scrubber](Portable-Scrubber) | The gas in its tank |
-| [Pressure pump](Pressure-Pump), [volume pump](Volume-Pump) | Pressure and temperature at the inlet and at the outlet, a line each |
+| [Pressure pump](Pressure-Pump), [volume pump](Volume-Pump), a [thermoelectric generator](Thermoelectric-Generator)'s circulator | Pressure and temperature at the inlet and at the outlet, a line each |
 | [Filter](Filter), [mixer](Mixer) | Pressure and temperature at each of the three ports: in, out, side |
 | [Water electrolyzer](Water-Electrolyzer) | Pressure and temperature at the oxygen outlet and at the hydrogen outlet, marked by the gas's colour |
 | [Tank holder](Tank-Holder) | The tank your next click takes: pressure, temperature, gases |
@@ -42,6 +43,10 @@ Under the block's name, in the units you chose in the [client config](Client-Con
 | [Gauge](Gauge) | What it is on, as one body of gas: pressure, temperature, gases. On a pump, filter or mixer, the port it reads |
 | [Airlock controller](Airlock-Controller) | Its chamber's pressure, once a chamber sensor is linked |
 | [Heater](Heater), [air conditioner](Air-Conditioner) | The room's temperature, while switched on. Nothing in the open air |
+| [Thermoelectric generator](Thermoelectric-Generator) | Its hot and its cold gas as they come in, pressure and temperature, and its FE/t, while switched on |
+| [Gas turbine](Gas-Turbine) | Its chamber's pressure and temperature, its exhaust's pressure, its rpm and its FE/t |
+| A gas turbine's controller | The chamber, rpm and FE/t of the turbine it links |
+| [Gas miner](Gas-Miner) | The room's pressure and the gas it makes, while switched on |
 | Anything else, or the air | Nothing |
 
 Jade doesn't read the air. A room's gases, and anything Jade leaves out, are for the [atmos analyzer](Atmos-Analyzer).
