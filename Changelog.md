@@ -44,6 +44,8 @@
 - Two area air controllers in one room no longer fight over its vents and scrubbers. One runs each device, and the other takes over when that one goes.
 - An area air controller powers its devices in full when they need more than its store of 10,000 FE each second. Eight vents heating at full power do.
 - Firelocks and central controllers look only at the controllers, not at every loaded device, so large stations cost less each second.
+- **Sable:** only the ship's own rooms go with it when it is built, split or taken apart. A room beside it, inside the box around the ship, went along before, without its walls, and one that was paused or already moving kept the whole ship's air from moving.
+- **Sable:** if a newer Sable has changed what ZAS³ hooks into, the log says so once at start, and what is lost.
 
 ## 1.3.0
 

@@ -20,7 +20,7 @@ A room on a structure keeps its gas and its temperature when:
 - **it unloads** as it flies where no player is, and loads again when one comes near;
 - **the server restarts.**
 
-Nothing breaches or vents on the way. A room goes only if all of it is among the blocks that move: the air of a hangar the ship leaves stays in the hangar.
+Nothing breaches or vents on the way. A room goes only if the blocks that move close it in. The air of a hangar the ship leaves stays in the hangar, and a room the ship only stands beside, or reaches around, stays where it is.
 
 A structure that is destroyed, or falls out of the world, takes its air with it.
 
