@@ -47,6 +47,8 @@ Pressure uses the [atmos analyzer](Atmos-Analyzer)'s bands for what it is on:
 | A pipe network | 5,066 kPa | 10,132.5 kPa (bursts) | 12,666 kPa |
 | A canister or a large gas tank | 4,560 kPa | 9,120 kPa (ruptures) | 13,680 kPa (explodes) |
 
+A pipe network's follow the server's `[pipes] burst_kpa`: green to half of it, red to a quarter over it.
+
 For the exact number, use the analyzer on the gauge, or look at it with [Jade](Jade). Both read what it is on.
 
 ## Redstone

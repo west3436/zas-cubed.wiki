@@ -51,6 +51,8 @@ It updates 4 times a second.
 | Pressure | Below 50 or above 325 kPa | Below 20 or 550 kPa and up |
 | Temperature | Outside 240 to 340 K | Outside 220 to 360 K |
 
+The temperatures follow the server's [comfort band](Server-Configuration): red outside it, amber within 20 K of its ends.
+
 ### Gauge bands for containers
 
 | Target | Leaks | Ruptures | Explodes |
@@ -58,6 +60,8 @@ It updates 4 times a second.
 | Pipe network | 5,066 kPa | 10,132.5 kPa | 12,666 kPa |
 | Canister, large gas tank | 4,560 kPa | 9,120 kPa | 13,680 kPa |
 | Gas tank | 30 atm | 40 atm | 50 atm |
+
+A pipe network's follow the server's `[pipes] burst_kpa`: half of it, all of it and a quarter over it.
 
 Another mod's tank has no bands: its dial runs to one atmosphere, which is a full Mekanism tank.
 

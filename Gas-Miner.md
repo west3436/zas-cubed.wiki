@@ -14,7 +14,7 @@ It faces you as you place it, in any of six directions. Its gas goes into the bl
 
 ## The window
 
-Use it to open its window.
+Use it to open its window. Anyone can read it, but only operators and players in creative can change it, unless the server lets everyone.
 
 | | |
 |---|---|
@@ -42,6 +42,7 @@ In `zas_atmos-server.toml`, `[gas_miner]`:
 | `rate` | `1000` | The most gas it adds a second, in mol, 1 to 100,000 |
 | `max_target` | `10000.0` | The highest target, in kPa, 1 to 30,000 |
 | `open_air_wait` | `10` | How long it waits after its gas went to the open air, in seconds, 1 to 600 |
+| `anyone_can_change` | `false` | Whether every player can change a miner from its window. Off, only operators and players in creative can |
 
 ## Redstone
 

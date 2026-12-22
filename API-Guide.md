@@ -98,6 +98,7 @@ if (!breath.isProtected()) {
 
 - **Threads:** the main thread of the entity's side. On the client, use the answer for display only.
 - **Without ZAS³** it is vanilla's verdict: in air the entity breathes, and with its eyes in water it drowns unless vanilla lets it breathe there.
+- **The limits behind it:** `Breathing.oxygenMinimum()` is the least O₂, in kPa, and `ComfortBand.current()` (API 1.4.0) the temperatures that harm no one, in K, as the server has set them.
 - **With ZAS³** it follows ZAS³'s breathing, hazard and protection rules. While a player breathes from a tank, the breath is the tank's gas, with source `INTERNALS`.
 
 ## Suits and life support

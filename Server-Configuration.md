@@ -267,6 +267,7 @@ The [thermoelectric generator](Thermoelectric-Generator) and the [gas turbine](G
 | `[gas_miner] rate` | `1000` | The most gas a [gas miner](Gas-Miner) adds a second, in mol, 1 to 100,000 |
 | `[gas_miner] max_target` | `10000.0` | The highest target a gas miner takes, in kPa, 1 to 30,000 |
 | `[gas_miner] open_air_wait` | `10` | How long a gas miner whose gas went to the open air waits, in seconds, 1 to 600 |
+| `[gas_miner] anyone_can_change` | `false` | Whether every player can change a gas miner from its window. Off, only operators and players in creative can |
 | `[ttv_triggers] signaler_range` | `128` | How far a [remote signaler](Remote-Signaler)'s signal reaches, in blocks, 0 to 30,000,000. 0 is the whole dimension |
 | `[ttv_triggers] proximity_arming_delay` | `5` | How long an armed [proximity sensor](Proximity-Sensor) waits before it watches, in seconds, 0 to 60 |
 | `[ttv_triggers] proximity_max_range` | `5` | The widest range a proximity sensor can be set to, in blocks, 1 to 16 |

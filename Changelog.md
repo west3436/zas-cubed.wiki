@@ -32,6 +32,13 @@
 - **Recipes unlock in the recipe book,** once you have one of their ingredients. They can now be crafted with the game rule `doLimitedCrafting` on.
 - **Water vapour never leaves a pipe as high-pressure steam,** only as ordinary steam. Ten degrees of heat no longer turns one into the other for Modern Industrialization's or NuclearCraft's turbines.
 - NuclearCraft's exhaust, low-pressure and low-quality steam arrive at their own temperature, not 100 °C, so their vapour has to be heated before it is steam again.
+- Only operators and players in creative can change a gas miner from its window. Anyone can still open it. A server can let everyone with `[gas_miner] anyone_can_change`.
+- A gas tank in the hand no longer bobs every two seconds while you breathe from it, and a breath no longer starts again the block you are breaking.
+- Windows show temperatures over 3,276.7 K and pressures, heat and power over 32,767 as they are. They stopped there without saying so.
+- A filter's window offers every gas past the 94th. With a big datapack, some of those boxes changed the redstone setting instead.
+- The analyzer's temperature colours follow the server's comfort band, and its dial and the gauge's follow the server's pipe burst pressure.
+- Near many open pipe ends, a leaking pipe or tank always shows its jet, and the ends that can't all show at once take turns.
+- The fire extinguisher uses no charges in creative.
 
 ## 1.3.0
 
