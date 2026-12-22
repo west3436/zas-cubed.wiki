@@ -32,7 +32,7 @@ A device takes its power from one source at a time, the strongest that will pay 
 - **Power and orders are apart.** An area air controller goes on running a vent or scrubber an APC powers: its mode, its alarm and its thermostat still apply. It just doesn't pay for that device, and its Parts tab lists it as **By another**.
 - **It asks for less.** A [central atmospherics controller](Central-Atmospherics-Controller) tops an area air controller up only for the devices it still pays for.
 - **It takes back over.** When the APC goes, or stops paying, the area air controller pays for the device again at its next step, so the device never goes without.
-- **Nothing is paid twice.** Only the source holding a device pays for it.
+- **Nothing is paid twice.** Only the source holding a device pays for it. Of two area air controllers that cover a device, the first to reach it holds it, and gives it its orders too.
 
 ## Who gets paid first
 
@@ -80,7 +80,7 @@ The [redstone valve](Redstone-Valve) needs only redstone.
 
 | Store | FE |
 |---|---|
-| Area air controller | 10,000 |
+| Area air controller | 10,000, or a second of what its devices need if that is more |
 | Central atmospherics controller | 100,000 |
 | Generator | 8,000 |
 | Thermoelectric generator, turbine controller | 100,000 |

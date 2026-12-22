@@ -98,7 +98,7 @@ The header shows its status, its power ("X / Y FE", red below 15 %), whether the
 | **Air** | A gas bar, then each reading marked ✔ safe, ⚠ warning or ☠ danger |
 | **Mode** | The seven modes, the Human and Vacuum presets, and the thermostat: on or off, and its target |
 | **Thresholds** | The four bounds for each reading. Click a bound, then step it by −10, −1, −0.1, +0.1, +1, +10, or turn it on or off |
-| **Parts** | Every device it runs: where it is, whether it's in the room or linked, and whether it has power. **By another** when an APC or an airlock controller powers it |
+| **Parts** | Every device it runs: where it is, whether it's in the room or linked, and whether it has power. **By another** when an APC, an airlock controller or another area air controller powers it |
 
 A [labelled](Labels) part shows its label in place of its kind, and a labelled central controller its label in place of its position. Hover over either for what it stands in for.
 
@@ -107,13 +107,15 @@ A [labelled](Labels) part shows its label in place of its kind, and a labelled c
 | | |
 |---|---|
 | Its own use | 5 FE/t |
-| Store | 10,000 FE |
+| Store | 10,000 FE, or what its devices and thermostat need in a second if that is more |
 | Devices | Paid from its store each second: vents, scrubbers, fire alarms and airlock controllers first; pumps, filters and mixers next; igniters, rechargers and electrolyzers last |
 | Thermostat | A vent's heat or a scrubber's cooling, on top of that part's own draw: up to 60 FE/t each at full power, from what is left |
 
 If it can't pay one group in full, the groups after it get nothing.
 
 **Powered by another.** It is a backup source of power under SS13 Framework's rules. When another mod's APC powers a device in its room, the area air controller still orders that device but doesn't pay for it. A vent an [airlock controller](Airlock-Controller) runs is the airlock controller's to order and to pay for. Either way its Parts tab shows **By another**, and it asks a central controller only for what it still pays for. When that source goes, it pays for the device again at its next step. See [Power](Power#other-mods-power).
+
+**Two controllers, one device.** When two area air controllers cover the same device, one of them orders it and pays for it: the first to reach it. The other lists it as **By another**, and takes it over within 2 seconds if the first is broken, unloaded, out of power or no longer covers it. A device doesn't go back when the first returns.
 
 **Without power:** it gives no orders and pays nothing, so its devices stop within 2 seconds. Its alarm ends after 10 seconds without power, so a flicker doesn't open the firelocks. It still holds the room as a zone.
 

@@ -41,6 +41,9 @@
 - The fire extinguisher uses no charges in creative.
 - A room breached into a large space that runs into unloaded chunks no longer costs up to several milliseconds of work every tick while it waits.
 - With heat on, building in a world with many sealed rooms costs much less: only the rooms around a changed block are looked at again.
+- Two area air controllers in one room no longer fight over its vents and scrubbers. One runs each device, and the other takes over when that one goes.
+- An area air controller powers its devices in full when they need more than its store of 10,000 FE each second. Eight vents heating at full power do.
+- Firelocks and central controllers look only at the controllers, not at every loaded device, so large stations cost less each second.
 
 ## 1.3.0
 

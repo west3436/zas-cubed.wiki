@@ -200,7 +200,7 @@ All draws are in FE per tick, 0 to 100,000. See [Power](Power) for who pays for 
 | `fire_alarm` | `1` | A [fire alarm](Fire-Alarm), from the controller that covers it |
 | `airlock_controller` | `1` | An [airlock controller](Airlock-Controller) itself. The vents linked to it add their own draws |
 | `area_air_controller` | `5` | The [area air controller](Area-Air-Controller) itself, paid before anything else |
-| `area_air_controller_buffer` | `10000` | The area air controller's store, in FE, 1,000 to 1,000,000 |
+| `area_air_controller_buffer` | `10000` | The area air controller's store, in FE, 1,000 to 1,000,000. It holds more while its devices and thermostat need more than this in a second |
 | `central_controller` | `5` | The [central atmospherics controller](Central-Atmospherics-Controller) itself |
 | `central_controller_buffer` | `100000` | Its store, in FE, 1,000 to 10,000,000 |
 | `heater` | `60` | A [heater](Heater) at full power, from its battery. Less below full power |
