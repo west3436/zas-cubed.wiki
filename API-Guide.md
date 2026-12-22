@@ -242,7 +242,7 @@ event.registerBlock(
 BlockGeometry.markDirty(level, pos);
 ```
 
-- **The answer** is a `SealGeometry`: the gas-tight faces, the faces that keep zones apart while passing gas (as a door's do), and the volume, 0 to 1,000 L. An empty `Optional` means "use the collision shape".
+- **The answer** is a `SealGeometry`: the gas-tight faces, the faces that keep zones apart while passing gas (as a door's do), and the volume, 0 to 1,000 L. A block of 0 L seals every face. An empty `Optional` means "use the collision shape".
 - **It is kept** until the block state is written or you call `markDirty`. The change reaches zones at the next atmos tick.
 - **A datapack [geometry override](Datapack-Geometry-and-Heat) wins,** and the provider isn't called.
 - **Register at any priority but the lowest.**

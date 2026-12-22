@@ -20,7 +20,7 @@ data/<namespace>/zas/geometry_overrides/<path>.json
 |---|---|---|---|
 | `blocks` | list | yes | Block ids, or block tags with a leading `#`. Unknown ids and tags are skipped, so a pack can name blocks of mods that aren't installed |
 | `sealed_faces` | list | no | The gas-tight faces: `down`, `up`, `north`, `south`, `west`, `east`. The rest are open. Default none |
-| `volume` | number | yes | Gas volume in L, 0 to 1,000 |
+| `volume` | number | yes | Gas volume in L, 0 to 1,000. A block of 0 L holds no gas and seals every face, whatever `sealed_faces` says |
 | `fluid_seals` | boolean | no | Whether a state of these blocks holding a fluid stays gas-tight, so the override applies to dry states only. Default `false`: the override applies to every state |
 
 - An overridden block is a single cell.

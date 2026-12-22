@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+*Not in 1.3.0. Arrives with the next release.*
+
+- A sealed room whose air matches the outside ends after 60 seconds again. With heat on, its walls kept it going for up to an hour.
+- A room whose chunk unloads in the moment it ends comes back whole, rather than as a sealed zone that never vents.
+- A room no longer loses extra heat through a wall it shares with a room in an unloaded chunk.
+- Datapacks: a reaction that needs ignition and gives no flammability limits makes air flammable only where its reactants are.
+- Datapacks and API: a block given a gas volume of 0 seals every face. Before, one with an open face stopped its room from forming.
+
 ## 1.3.0
 
 On [GitHub Releases](https://github.com/west3436/zas-cubed/releases/tag/v1.3.0). Changes since 1.2.0:
