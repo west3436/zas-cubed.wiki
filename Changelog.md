@@ -39,6 +39,8 @@
 - The analyzer's temperature colours follow the server's comfort band, and its dial and the gauge's follow the server's pipe burst pressure.
 - Near many open pipe ends, a leaking pipe or tank always shows its jet, and the ends that can't all show at once take turns.
 - The fire extinguisher uses no charges in creative.
+- A room breached into a large space that runs into unloaded chunks no longer costs up to several milliseconds of work every tick while it waits.
+- With heat on, building in a world with many sealed rooms costs much less: only the rooms around a changed block are looked at again.
 
 ## 1.3.0
 
