@@ -23,6 +23,12 @@
 - An ignition, a pin, or a ship's move that waits when the server or its dimension stops now ends, so a mod waiting on it isn't left hanging.
 - The circulator's pipe fittings are drawn as fittings, the gauges' rims are closed from above, and the radiator pipe's ends are closed.
 - The air sensor's icon is in the middle of its slot.
+- An open airlock closes itself after its ship is assembled or taken apart. It stayed open.
+- A firelock closed by an alarm stays shut when the controller that raised it unloads.
+- An area air controller's alarm ends after 10 seconds without power, not at once, so firelocks no longer flap on low power.
+- An airlock belongs to one airlock controller. The multitool refuses to link it to another, and says which one has it.
+- An airlock unbolts if its controller was broken while the airlock was unloaded.
+- Moving a ship a short way keeps each area air controller's zone power priority.
 
 ## 1.3.0
 

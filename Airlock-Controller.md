@@ -36,7 +36,7 @@ The controller guesses where each part goes:
 - **Doors:** a door with open air beyond it is the outer door. Otherwise the door with the lower pressure beyond it is.
 - **Sensors:** by where they are: in the chamber, or past a door.
 
-To choose a slot yourself, click its button in the controller's window: it lights up. The next door or sensor you link goes there. A part of the wrong kind is refused with a buzz. You needn't put the multitool away: using it on the controller already selected opens the window.
+To choose a slot yourself, click its button in the controller's window: it lights up. The next door or sensor you link goes there. A part of the wrong kind is refused with a buzz. So is a door that another airlock controller has: unlink it there first. You needn't put the multitool away: using it on the controller already selected opens the window.
 
 The slots are Inner door, Outer door, Inner sensor, Outer sensor and Chamber sensor. Vents have no limit.
 
@@ -72,7 +72,7 @@ A cycle needs both doors, the chamber sensor and the far side's sensor. It's ref
 
 A [labelled](Labels) part shows its label in its slot in place of its position.
 
-Clearing a door's slot unbolts that door and stops any cycle. Breaking the controller unbolts both doors.
+Clearing a door's slot unbolts that door and stops any cycle. Breaking the controller unbolts both doors. One that isn't loaded unbolts when it next loads.
 
 ## Power
 

@@ -28,6 +28,7 @@ An [area air controller](Area-Air-Controller) covers a firelock if either side o
 - **When a covering controller reaches danger,** every open firelock it covers closes.
 - **While the alarm lasts,** a firelock opened by hand or crowbar closes again after 5 seconds.
 - **When the alarm ends,** firelocks the alarm closed open again. Ones you closed by hand stay shut.
+- **If the controller is unloaded** while its alarm is on, the firelock stays shut until the controller is loaded again and clear, or gone. To pass meanwhile, open it by hand, or with a [crowbar](Crowbar) if it's locked: it closes again after 5 seconds. To end it without the controller, break the firelock and place it again.
 
 ## Lockdown
 

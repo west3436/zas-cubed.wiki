@@ -115,7 +115,7 @@ If it can't pay one group in full, the groups after it get nothing.
 
 **Powered by another.** It is a backup source of power under SS13 Framework's rules. When another mod's APC powers a device in its room, the area air controller still orders that device but doesn't pay for it. A vent an [airlock controller](Airlock-Controller) runs is the airlock controller's to order and to pay for. Either way its Parts tab shows **By another**, and it asks a central controller only for what it still pays for. When that source goes, it pays for the device again at its next step. See [Power](Power#other-mods-power).
 
-**Without power:** its alarm resets, it gives no orders and pays nothing, so its devices stop within 2 seconds. It still holds the room as a zone.
+**Without power:** it gives no orders and pays nothing, so its devices stop within 2 seconds. Its alarm ends after 10 seconds without power, so a flicker doesn't open the firelocks. It still holds the room as a zone.
 
 ## Notes
 
