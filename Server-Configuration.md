@@ -56,7 +56,7 @@ A value out of range takes its default when the file is read, with a warning in 
 | Key | Default | Meaning |
 |---|---|---|
 | `period_ticks` | `20` | Game ticks per atmos tick, 2 to 200. Rates are per second, so this changes smoothness and cost, not speed |
-| `apply_delay_ticks` | `10` | Game ticks from closing a batch to applying its result, 1 to 199; less than `period_ticks` |
+| `apply_delay_ticks` | `10` | Game ticks from closing a batch to applying its result, 1 to 199. Must be less than `period_ticks`; if it isn't, one less than `period_ticks` is used, with a warning in the log |
 | `server_budget_ms` | `10` | Server-thread time per game tick for atmos work, in ms, 1 to 1,000 |
 | `single_threaded` | `false` | **Restart-only.** Debug: run the simulation on the server thread. Results are identical |
 | `conservation_checker` | `false` | Debug: run the invariant checker every atmos tick. `/zas checker` overrides it until the server stops |

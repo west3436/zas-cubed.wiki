@@ -15,6 +15,12 @@
 - Another mod's pipes and pumps read an empty ZAS³ pipe as having no room for gas. It now says how much it takes.
 - A primed tank transfer valve that fell out of the world kept falling for ever. It is removed now, as other things are.
 - Linking a new turbine or compressor to a turbine controller no longer loads the chunk of the one it replaces.
+- A `/reload` no longer freezes the server while ZAS³ rebuilds its block shapes, and rooms no longer open for a moment in the middle of one.
+- After a crash, a new room can no longer take the number of a room saved before it.
+- Setting `period_ticks` to 10 or less now works: `apply_delay_ticks` is cut to fit, with a warning in the log. Before, both settings went back to their defaults without a word.
+- Gas of a gas that was removed from the data packs is reported in the log when it is dropped, also when a mod adds it or a ship brings it.
+- A fire at the edge of the loaded area no longer loads the chunk beyond it.
+- An ignition, a pin, or a ship's move that waits when the server or its dimension stops now ends, so a mod waiting on it isn't left hanging.
 
 ## 1.3.0
 
