@@ -21,6 +21,8 @@
 - Gas of a gas that was removed from the data packs is reported in the log when it is dropped, also when a mod adds it or a ship brings it.
 - A fire at the edge of the loaded area no longer loads the chunk beyond it.
 - An ignition, a pin, or a ship's move that waits when the server or its dimension stops now ends, so a mod waiting on it isn't left hanging.
+- The circulator's pipe fittings are drawn as fittings, the gauges' rims are closed from above, and the radiator pipe's ends are closed.
+- The air sensor's icon is in the middle of its slot.
 
 ## 1.3.0
 
