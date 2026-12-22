@@ -9,6 +9,19 @@
 - A room no longer loses extra heat through a wall it shares with a room in an unloaded chunk.
 - Datapacks: a reaction that needs ignition and gives no flammability limits makes air flammable only where its reactants are.
 - Datapacks and API: a block given a gas volume of 0 seals every face. Before, one with an open face stopped its room from forming.
+- A pump, filter, mixer, water electrolyzer or circulator that a ship took away without its pipes, or left behind as its pipes went, doubled part of the gas in them. The gas is now shared out once between what moves and what stays.
+- Pumps, filters, mixers, water electrolyzers, vents, scrubbers and rechargers worked two steps on the power for one when their power fell short. They now work only in the steps that were paid for: at half power, half as fast.
+- A canister or portable whose drops another mod asked for without breaking it lost its gas when it was removed later. It releases it now.
+- Another mod's pipes and pumps read an empty ZAS³ pipe as having no room for gas. It now says how much it takes.
+- A primed tank transfer valve that fell out of the world kept falling for ever. It is removed now, as other things are.
+- Linking a new turbine or compressor to a turbine controller no longer loads the chunk of the one it replaces.
+- Only operators and players in creative can change a gas miner from its window. Anyone can still open it. A server can let everyone with `[gas_miner] anyone_can_change`.
+- A gas tank in the hand no longer bobs every two seconds while you breathe from it, and a breath no longer starts again the block you are breaking.
+- Windows show temperatures over 3,276.7 K and pressures, heat and power over 32,767 as they are. They stopped there without saying so.
+- A filter's window offers every gas past the 94th. With a big datapack, some of those boxes changed the redstone setting instead.
+- The analyzer's temperature colours follow the server's comfort band, and its dial and the gauge's follow the server's pipe burst pressure.
+- Near many open pipe ends, a leaking pipe or tank always shows its jet, and the ends that can't all show at once take turns.
+- The fire extinguisher uses no charges in creative.
 
 ## 1.3.0
 
