@@ -46,6 +46,12 @@
 - Firelocks and central controllers look only at the controllers, not at every loaded device, so large stations cost less each second.
 - **Sable:** only the ship's own rooms go with it when it is built, split or taken apart. A room beside it, inside the box around the ship, went along before, without its walls, and one that was paused or already moving kept the whole ship's air from moving.
 - **Sable:** if a newer Sable has changed what ZAS³ hooks into, the log says so once at start, and what is lost.
+- Players' breath and hazard checks no longer wait for mobs'. With more mobs than `max_checks_per_tick` allows for, players could go unchecked: no suffocation, no damage, no internals.
+- A mob's check that waits counts the time it waited, so a crowded server deals the same damage per second.
+- A server with `allow-flight=false` no longer kicks a player that a breach or a vent holds up in the air.
+- Dimensions' atmos ticks are spread over the second rather than all on one game tick.
+- **JEI and EMI:** the 14% oxygen a fire needs is marked as for fires below autoignition. Hotter ones need only the 10 kPa.
+- New in `zas-client.toml`: `[hud] side` puts the atmosphere alerts on the left or hides them, and `[hud] offset` moves them up or down.
 
 ## 1.3.0
 

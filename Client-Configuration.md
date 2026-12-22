@@ -8,6 +8,8 @@ Each player's own file, in `config/`. The simulation works in kPa and K. These k
 |---|---|---|
 | `[units] pressure` | `KPA` | `KPA`, `ATM`, `BAR`, `PSI` |
 | `[units] temperature` | `CELSIUS` | `KELVIN`, `CELSIUS`, `FAHRENHEIT` |
+| `[hud] side` | `RIGHT` | `RIGHT`, `LEFT`: the edge of the screen the [alerts](HUD-and-Sounds) are on. `OFF` hides them |
+| `[hud] offset` | `0` | Pixels to move the alerts down, or up if negative. They stay on the screen |
 | `[effects] tumble` | `true` | `true`, `false`: whether players and mobs a breach flings [tumble](Airflow#tumbling) |
 
 The units apply to the [HUD](HUD-and-Sounds), device windows, item tooltips, the debug overlay, [Jade](Jade)'s readouts and the [JEI and EMI](JEI-and-EMI) pages. [Commands](Commands) and other server messages always report kPa and K.

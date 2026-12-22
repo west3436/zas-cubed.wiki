@@ -88,7 +88,7 @@ A value out of range takes its default when the file is read, with a warning in 
 | Key | Default | Meaning |
 |---|---|---|
 | `check_interval_ticks` | `40` | Game ticks between each living entity's breath and hazard checks, 1 to 1,200. Rates are per second, so this changes smoothness and cost, not how fast anything happens |
-| `max_checks_per_tick` | `100` | The most checks a server tick runs, across all dimensions, 1 to 100,000. Later checks wait a tick |
+| `max_checks_per_tick` | `100` | The most checks a server tick runs, across all dimensions, 1 to 100,000. A mob's check beyond it waits for a later tick, and counts the wait. A player's never waits |
 | `oxygen_minimum_kpa` | `16.0` | The O₂ partial pressure in the breath below which the air meter drains |
 | `respiration_multiplier` | `1.0` | Scales breathing inside zones: about 1 mol of O₂ per breather per hour turned into CO₂. 0 turns it off |
 

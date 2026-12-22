@@ -8,7 +8,7 @@ A column of alert icons at the right edge of the screen. It appears when:
 - you wear a mask or helmet that seals your breathing, or
 - you hold an [atmos analyzer](Atmos-Analyzer).
 
-F1 hides it with the rest of the HUD. There's no key or setting to turn it off.
+F1 hides it with the rest of the HUD. The [client config](Client-Configuration) can move it to the left edge, up or down, or turn it off.
 
 | Reading | Icons | Warning | Danger (flashing) |
 |---|---|---|---|

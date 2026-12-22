@@ -37,7 +37,7 @@ Below are its conditions. Point at one for its name.
 | Flame | 537 °C | Lights by itself at this temperature |
 | Thermometer | ≥577 °C | The temperature it runs at |
 | Pie | CH₄ 5–15% | The share of the air a gas must be. For a fuel, its flammable range |
-| Pie, gauge | O₂ ≥14%, O₂ ≥10 kPa | The [oxygen fire needs](Fire#oxygen-for-fire) |
+| Pie, gauge | O₂ ≥14%, O₂ ≥10 kPa | The [oxygen fire needs](Fire#oxygen-for-fire). From the temperature it lights by itself at, only the pressure counts |
 | Clock | 1.2%/s @ 727 °C | How much of the gas reacts in a second, at that temperature |
 | Peak | 250 kJ/mol | Activation energy: how much faster it gets with heat |
 | Red waves | 802 kJ/mol | Heat released |
