@@ -56,6 +56,7 @@
 - **Northstar:** a room that unloads no longer loads its chunks again, and a change in a large room is far cheaper.
 - **Northstar:** a temperature regulator no longer shifts how warm a ZAS³ room is to Northstar's blocks.
 - **Mekanism, Northstar, Create Aeronautics:** if a newer version of the mod no longer fits part of ZAS³'s support, the log says so once at start.
+- **Ponder guides** for the gauge, the large gas tank, the thermoelectric generator, the gas turbine and the gas miner.
 
 ## 1.3.0
 
