@@ -19,11 +19,11 @@ Nothing is needed but the mods: the adapter is inside the ZAS³ jar and turns it
 | Chlorine, deuterium, tritium | The gas of its name, as with [Mekanism](Mekanism#gases-the-adapter-adds) | 20 °C | Yes |
 | Ethylene | Ethene | 20 °C | Yes |
 | Steam | Water vapour | 100 °C | At 100 °C and hotter |
-| High-pressure steam | Water vapour | 110 °C | At 110 °C and hotter |
+| High-pressure steam | Water vapour | 110 °C | Never: it leaves as steam |
 
 - Chlorine is toxic, and a [gas mask](Masks) filters it.
 - Argon, helium, helium-3, chlorine, deuterium, tritium and ethene exist only while a mod that has them is installed. With NuclearCraft or Mekanism too, each is defined once.
-- Modern Industrialization gives its fluids no temperature, so its steam arrives at boiling. High-pressure steam arrives ten degrees hotter, so steam put into a pipe comes back out as steam, and as high-pressure steam only once the vapour is heated to 110 °C.
+- Modern Industrialization gives its fluids no temperature, so its steam arrives at boiling. High-pressure steam arrives ten degrees hotter, but its pressure is lost: it comes back out as ordinary steam.
 - Amounts are as for any mod's [fluid gases](Datapack-Fluid-Gases#amounts): 1 mB is 1 L at one atmosphere.
 
 Not mapped: acetylene, vinyl chloride, helium plasma, and heavy water steam and its high-pressure form. ZAS³ has none of those gases.

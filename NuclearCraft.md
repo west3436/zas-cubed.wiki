@@ -55,11 +55,12 @@ Not mapped: hydrogen chloride, a liquid in NuclearCraft; quantite energy and car
 | NuclearCraft fluid | Gas | Arrives at | Back into a tank as it |
 |---|---|---|---|
 | Steam | Water vapour | 100 °C | At 100 °C and hotter |
-| High-pressure steam | Water vapour | Its own 110 °C | At 110 °C and hotter |
-| Exhaust steam, low-pressure steam, low-quality steam | Water vapour | 100 °C | Never |
+| High-pressure steam | Water vapour | Its own 110 °C | Never: it leaves as steam |
+| Exhaust steam | Water vapour | Its own 19 °C | Never |
+| Low-pressure steam, low-quality steam | Water vapour | Their own −1 °C | Never |
 | Hot helium | Helium | Its own 420 °C | At 420 °C and hotter |
 
-The spent steams are colder than boiling in NuclearCraft. They arrive at 100 °C so that no water vapour is below it, and water vapour never turns back into them.
+The spent steams arrive as cold as NuclearCraft has them. To leave as steam again, their vapour has to be heated to 100 °C first.
 
 ## Toxic gases
 

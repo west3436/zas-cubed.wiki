@@ -39,7 +39,7 @@ Every recipe of the device mod is an ordinary crafting recipe in `data/zas_atmos
 {"neoforge:conditions": [{"type": "neoforge:false"}]}
 ```
 
-Each shipped recipe loads only once every `zas_atmos` item it names exists. The recipes themselves are on each item's page, and on [Crafting](Crafting).
+Each shipped recipe loads only once every `zas_atmos` item it names exists. An advancement in `data/zas_atmos/advancement/recipes/` unlocks it in the recipe book once a player has one of its ingredients. The recipes themselves are on each item's page, and on [Crafting](Crafting).
 
 The [crafting components](Crafting-Components) are SS13 Framework's: their recipes are `data/ss13_framework/recipe/<item>.json`, in the framework's own data rather than the ZAS³ Atmospherics pack, so they load even with ZAS³ Atmospherics turned off. Override or remove one the same way, under that path. ZAS³'s recipes name them as `ss13_framework:<item>`.
 

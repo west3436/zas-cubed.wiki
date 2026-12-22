@@ -29,6 +29,9 @@
 - An airlock belongs to one airlock controller. The multitool refuses to link it to another, and says which one has it.
 - An airlock unbolts if its controller was broken while the airlock was unloaded.
 - Moving a ship a short way keeps each area air controller's zone power priority.
+- **Recipes unlock in the recipe book,** once you have one of their ingredients. They can now be crafted with the game rule `doLimitedCrafting` on.
+- **Water vapour never leaves a pipe as high-pressure steam,** only as ordinary steam. Ten degrees of heat no longer turns one into the other for Modern Industrialization's or NuclearCraft's turbines.
+- NuclearCraft's exhaust, low-pressure and low-quality steam arrive at their own temperature, not 100 °C, so their vapour has to be heated before it is steam again.
 
 ## 1.3.0
 

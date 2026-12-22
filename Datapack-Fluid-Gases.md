@@ -42,7 +42,7 @@ ZAS³ maps these `c:` tags, the ones mods share:
 | `#c:methane` | `zas:methane` | 20 °C |
 | `#c:nitrous_oxide` | `zas:nitrous_oxide` | 20 °C |
 | `#c:steam` | `zas:water_vapor` | The fluid's own temperature, at least 100 °C |
-| `#c:high_pressure_steam` | `zas:water_vapor` | The fluid's own temperature, at least 110 °C |
+| `#c:high_pressure_steam` | `zas:water_vapor` | The fluid's own temperature, at least 110 °C. One way: water vapour leaves as ordinary steam |
 
 With [Mekanism](Mekanism) or [NuclearCraft](NuclearCraft) installed, `#c:chlorine`, `#c:sulfur_dioxide`, `#c:ethene`, `#c:deuterium` and `#c:tritium` are mapped too. With NuclearCraft, its other gases and steams: see [NuclearCraft](NuclearCraft#in-tanks-and-pipes). With [Modern Industrialization](Modern-Industrialization), `#c:argon`, `#c:helium`, `#c:helium_3` and `#c:ethylene`.
 
@@ -85,7 +85,7 @@ Changes load when the server starts and on `/reload`.
 
 A fluid has a temperature on its fluid type, but most mods leave it at the default, 300 K, for gases and liquids alike. So by default a gas arrives at 20 °C, as from Mekanism. Map a tag with `"temperature": "fluid"` where its mods set real temperatures: steam is the case, and a mod that has steam at 100 °C, 110 °C and hotter puts each into the pipe at its own temperature.
 
-Where several fluids are one gas, the gas leaves as the hottest one it is hot enough for, by `min_temperature`, or by the fluid's own temperature for `"fluid"`. Water vapour at 105 °C leaves as 100 °C steam, not 110 °C steam. Below 100 °C it leaves as no steam at all.
+Where several fluids are one gas, the gas leaves as the hottest one it is hot enough for, by `min_temperature`, or by the fluid's own temperature for `"fluid"`. Below 100 °C water vapour leaves as no steam at all.
 
 ### Never gas
 
