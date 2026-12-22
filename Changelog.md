@@ -53,6 +53,9 @@
 - **JEI and EMI:** the 14% oxygen a fire needs is marked as for fires below autoignition. Hotter ones need only the 10 kPa.
 - New in `zas-client.toml`: `[hud] side` puts the atmosphere alerts on the left or hides them, and `[hud] offset` moves them up or down.
 - **Jade** now reads the thermoelectric generator, the gas turbine and its controller, and the gas miner.
+- **Northstar:** a room that unloads no longer loads its chunks again, and a change in a large room is far cheaper.
+- **Northstar:** a temperature regulator no longer shifts how warm a ZAS³ room is to Northstar's blocks.
+- **Mekanism, Northstar, Create Aeronautics:** if a newer version of the mod no longer fits part of ZAS³'s support, the log says so once at start.
 
 ## 1.3.0
 

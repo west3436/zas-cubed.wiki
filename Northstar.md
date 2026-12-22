@@ -15,7 +15,7 @@ With [Create: Northstar – Redux](https://modrinth.com/mod/northstar-redux) ins
 - **A sealed, pressurised room is breathable** on any planet, with no oxygen sealer.
 - **Rooms are oxygen to Northstar's blocks.** In a [zone](Zones-and-Pressure) with 16 kPa of O₂ or more, torches, lanterns, campfires and furnaces burn, the combustion engine runs and the oxygen detector reads oxygen. A block in a room's wall counts too.
 - **What they burn comes out of the room.** Northstar's oxygen use, in mB, is taken from the room's O₂ at the `[units]` [server setting](Server-Configuration), 1 L per mB by default.
-- **Northstar's blocks feel the room's temperature,** not the planet's: water in a warm room on the Moon stays water.
+- **Northstar's blocks feel the room's temperature,** not the planet's: water in a warm room on the Moon stays water. A Northstar temperature regulator changes nothing in a room; heat or cool the room itself.
 - **Blocks catch up** when a room is made, merged, split, breached, sealed or gone, and within a second of its O₂ rising past 16 kPa or falling below it.
 
 ## Planets
