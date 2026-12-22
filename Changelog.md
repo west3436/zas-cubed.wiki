@@ -62,6 +62,7 @@
 - **NuclearCraft:** a fission reactor in a chunk that is loaded but doesn't run no longer heats its room.
 - **KubeJS:** an error in a script's `thenAccept` is no longer lost. KubeJS's console shows it, with the script and the line.
 - **Create Cosmonautics:** a client that leaves a server while a sealed room gives it air no longer takes that to the next server.
+- **For addon authors:** the example addon's hazard deals damage of its own type, so none is lost at a short check interval. Its gas tank lets its gas out when broken. Its mover takes along the ticks blocks wait for, such as a pressed button's. It also shows an equipment slot of its own and `ZoneRelocatedEvent`.
 
 ## 1.3.0
 
