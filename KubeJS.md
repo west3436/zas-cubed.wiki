@@ -103,6 +103,7 @@ HazardHandlers.register('mypack:radiation', 'mypack:radon', exposure => {
 - **For a gas or a gas tag:** `'mypack:radon'`, or `'#mypack:radioactive'` for every gas in the tag.
 - **`surroundingPressure()`** is what's around the entity and **`breathedPressure()`** what it breathes, in kPa. They differ behind a filter or on a tank.
 - **Scale by `seconds()`,** so the check interval changes smoothness, not speed.
+- **At check intervals under half a second,** some of `attack`'s damage is lost: vanilla drops a hit within half a second of one as large.
 - **Not called** for creative and spectator players, or a dead entity.
 - **Several handlers:** they run in order of id.
 - `HazardHandlers.unregister('mypack:radiation')` removes one.
@@ -138,5 +139,6 @@ A provider that is gone after a reload stops applying at the next atmos tick.
 | Event listener | KubeJS logs it with the script's name and line. Other listeners still hear the event |
 | Hazard handler | Skipped for that check, called again at the next. Other handlers still run |
 | Ambient provider | Skipped for that atmos tick, and its last good answer stands. A provider that returns nothing at all, where `null` was meant, counts as throwing |
+| `thenAccept`, or anything else that follows a change | The change stands. KubeJS logs it, unless the script handles it itself, as with `exceptionally` |
 
-The server carries on in every case. A handler's or provider's error is logged twice, at most once a minute for each: by KubeJS as a script error, with the script's name and line where it knows them, and by ZAS³ with the handler's or provider's id.
+The server carries on in every case. A handler's or provider's error is logged twice, at most once a minute for each: by KubeJS as a script error, with the script's name and line where it knows them, and by ZAS³ with the handler's or provider's id. A callback's is logged by KubeJS alone, at most once a minute for each call and source.

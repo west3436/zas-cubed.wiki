@@ -26,6 +26,7 @@ Aeronautics' craft lift by the air pressure Sable gives each height. With ZAS³,
 
 - **Everything that reads Sable's pressure** follows it: balloons, wings, propellers, hot air burners, steam vents and Sable's floating blocks. Simulated's altitude sensor reads the lower pressure too.
 - **The dimension's air,** as the [ambient](Datapack-Ambients) has it under the preset in force. Sable's own fall-off with height stays as it was.
+- **Both count:** where Sable's data and a datapack or another mod both thin a dimension's air, lift drops for both.
 - **Inside a sealed room** a craft still feels the open air: lift doesn't read a room's gas.
 - **Changes reach every player at once:** a new ambient, a preset switched, a datapack reloaded, a setting changed. Players' games apply what the server sends.
 

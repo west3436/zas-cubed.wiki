@@ -60,6 +60,8 @@
 - **PneumaticCraft:** a slow leak at the open end of a tube fills the room. Before, it never reached it. A new leak counts from its first tick, and air vented for safety counts too.
 - **PneumaticCraft:** one heat block passes at most 50 kW to its rooms, as Mekanism's and NuclearCraft's do. The new setting is `[heat] max_watts`.
 - **NuclearCraft:** a fission reactor in a chunk that is loaded but doesn't run no longer heats its room.
+- **KubeJS:** an error in a script's `thenAccept` is no longer lost. KubeJS's console shows it, with the script and the line.
+- **Create Cosmonautics:** a client that leaves a server while a sealed room gives it air no longer takes that to the next server.
 
 ## 1.3.0
 
