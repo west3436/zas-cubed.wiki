@@ -306,6 +306,8 @@ A gas the fire doesn't burn that way is refused: `not a fuel: zas:nitrogen`.
 | `getRoomPressure()` | The pressure in front of it, kPa. `nil` while off or with no reading |
 | `getRedstoneMode()`, `setRedstoneMode(mode)` | Its [redstone setting](#redstone-setting) |
 
+A computer can always read a gas miner. It can change one only if the server turns on `anyone_can_change`: see [Server configuration](Server-Configuration). Otherwise every setter raises `this server lets only creative players and operators change a gas miner`.
+
 ### Area air controller
 
 `zas_area_air_controller`. See [Area air controller](Area-Air-Controller).
@@ -320,13 +322,13 @@ A gas the fire doesn't burn that way is refused: `not a fuel: zas:nitrogen`.
 | `getPreset()` | `human` or `vacuum` |
 | `isPresetEdited()` | Whether a threshold was changed since the preset was loaded |
 | `loadPreset(name)` | Loads `human` or `vacuum`, dropping every edit |
-| `getReadings()` | By reading: `{ pressure = { value = 101.3, danger = 0 }, … }`. Value in kPa, or K for `temperature`. Danger 0 to 2 |
+| `getReadings()` | By reading: `{ pressure = { value = 101.3, danger = 0 }, … }`. Value in kPa, or K for `temperature`. Danger 0 to 2. Empty until the controller has read its room, up to a second after it loads |
 | `getThresholds()` | By reading, then bound: `{ pressure = { min2 = 81, min1 = 91, max1 = 111, max2 = 122 }, … }`. A bound that is off is left out |
 | `setThreshold(reading, bound, value)` | Sets one bound. With no value, turns it off |
 | `getTargetTemperature()` | Its [thermostat's](Area-Air-Controller#thermostat) target, K, or `nil` while it is off. |
 | `setTargetTemperature(kelvin)` | 73 to 573. With no value, turns the thermostat off |
 | `getThermostat()` | What its thermostat did last: `off`, `idle`, `heating` or `cooling` |
-| `getParts()` | A list: `{ block = "zas_atmos:vent", x = …, y = …, z = …, inZone = true, linked = false, powered = true }`. `label` is the part's [label](Labels), left out if it has none |
+| `getParts()` | A list: `{ block = "zas_atmos:vent", x = …, y = …, z = …, inZone = true, linked = false, powered = true, byAnother = false }`. `byAnother` is true while another source powers it, as an APC or another controller does. `label` is the part's [label](Labels), left out if it has none |
 | `getCentral()` | The position of the central controller that claimed it, or `nil` |
 | `hasBreach()`, `hasFire()` | Its two alarms, as its window shows them |
 
@@ -391,7 +393,10 @@ Seal the room off and sound the alarm when it is breached:
 
 ```lua
 local controller = peripheral.find("zas_area_air_controller")
-print("Pressure: " .. controller.getReadings().pressure.value .. " kPa")
+local pressure = controller.getReadings().pressure
+if pressure then
+  print("Pressure: " .. pressure.value .. " kPa")
+end
 
 while true do
   local event, name, x, y, z = os.pullEvent()

@@ -63,6 +63,10 @@
 - **KubeJS:** an error in a script's `thenAccept` is no longer lost. KubeJS's console shows it, with the script and the line.
 - **Create Cosmonautics:** a client that leaves a server while a sealed room gives it air no longer takes that to the next server.
 - **For addon authors:** the example addon's hazard deals damage of its own type, so none is lost at a short check interval. Its gas tank lets its gas out when broken. Its mover takes along the ticks blocks wait for, such as a pressed button's. It also shows an equipment slot of its own and `ZoneRelocatedEvent`.
+- **CC: Tweaked:** a computer finds a firelock fitted to an airlock, and the upper half of a large gas tank, without the computer or modem being replaced.
+- **CC: Tweaked:** a computer can change a gas miner only where the server lets anyone do so (`[gas_miner] anyone_can_change`, off by default). It can always read one.
+- Other mods' pipes and computers notice when a device beside them is turned or changed.
+- An area air controller's readings no longer go blank for a second when its preset or a threshold changes.
 
 ## 1.3.0
 
