@@ -55,16 +55,12 @@ The rating is [protection data](Datapack-Life-Support#protection) in the built-i
 
 A PneumaticCraft machine or tube with an open side leaks from it. If a room's air is in front of that side, the room gains the air.
 
-- **What leaks:** whatever PneumaticCraft says leaks, such as a tube with an open end or an Air Compressor with nothing on its front.
+- **What leaks:** whatever PneumaticCraft leaks, such as a tube with an open end or an Air Compressor with nothing on its front, however slowly. Air vented by a Security Upgrade or a Safety Tube Module counts too.
 - **How much:** as in PneumaticCraft, 40 mL a tick for each bar, and 20 mL more. A tube at 5 bar leaks 220 mL a tick, about 0.18 mol a second.
 - **Where:** into the room in front of the open side. In the open air, a vacuum zone or a full block, the air goes where it does without ZAS³: nowhere.
 - **Nothing is made or lost:** the room gains exactly what the machine loses.
 
-**What isn't counted:**
-
-- The first second of a new leak. ZAS³ looks for leaks once each atmos tick.
-- A machine venting air over its danger pressure. PneumaticCraft doesn't tell other mods about it.
-- A machine below the outside pressure. It draws air in, as PneumaticCraft has it, and the room loses none.
+**What isn't counted:** a machine below the outside pressure. It draws air in, as PneumaticCraft has it, and the room loses none.
 
 A [server setting](#settings) turns the leaks off. PneumaticCraft then deletes the air, as it does without ZAS³.
 
@@ -78,7 +74,7 @@ PneumaticCraft's heat blocks exchange heat with the room they stand in. A hot Co
 - **Nothing is made or lost:** the room gains exactly what the block loses, and neither passes the other's temperature.
 - **Not in the open air, in a near vacuum or in a paused zone.**
 
-**1 unit of PneumaticCraft's heat is 100 J,** as PneumaticCraft's own Mekanism integration counts it. A Compressed Iron Block holds 1,000 J/K. At 1,000 K on the floor of a small sealed room it gives the room about 35 kW at first, through five faces.
+**1 unit of PneumaticCraft's heat is 100 J,** as PneumaticCraft's own Mekanism integration counts it. A Compressed Iron Block holds 1,000 J/K. At 1,000 K on the floor of a small sealed room it gives the room about 35 kW at first, through five faces. The most one block passes is 50 kW, all its faces together. Both are [settings](#settings).
 
 PneumaticCraft still loses heat to the air beside a block as it does without ZAS³. That heat isn't added to the room.
 
@@ -94,3 +90,4 @@ Mekanism's heat blocks that PneumaticCraft joins to its own are left to the [Mek
 | `[air] leaks_fill_rooms` | `true` | Add what leaks into a room to the room. `false`: PneumaticCraft deletes it, as without ZAS³ |
 | `[heat] joules_per_heat_unit` | `100.0` | How many joules one unit of PneumaticCraft's heat is, 0.001 to 10,000,000 |
 | `[heat] face_conductance` | `10.0` | What one face of a heat block conducts to a zone's gas, in W/K, 0 to 10,000. `0` turns the exchange off |
+| `[heat] max_watts` | `50000.0` | The most one heat block passes to and from its rooms, in W, 0 to 10¹². `0` is no limit |

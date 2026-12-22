@@ -57,6 +57,9 @@
 - **Northstar:** a temperature regulator no longer shifts how warm a ZAS³ room is to Northstar's blocks.
 - **Mekanism, Northstar, Create Aeronautics:** if a newer version of the mod no longer fits part of ZAS³'s support, the log says so once at start.
 - **Ponder guides** for the gauge, the large gas tank, the thermoelectric generator, the gas turbine and the gas miner.
+- **PneumaticCraft:** a slow leak at the open end of a tube fills the room. Before, it never reached it. A new leak counts from its first tick, and air vented for safety counts too.
+- **PneumaticCraft:** one heat block passes at most 50 kW to its rooms, as Mekanism's and NuclearCraft's do. The new setting is `[heat] max_watts`.
+- **NuclearCraft:** a fission reactor in a chunk that is loaded but doesn't run no longer heats its room.
 
 ## 1.3.0
 

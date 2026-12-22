@@ -86,7 +86,7 @@ Fluorine, oxygen difluoride, diborane and ammonia don't burn or feed fire in ZAS
 
 A formed fission reactor warms the room round it by what its heat sinks remove. NuclearCraft deletes that heat; with ZAS³ it goes into the air beside the reactor's casing.
 
-- **How much:** what NuclearCraft's sinks remove each tick: all they can while the reactor holds heat, otherwise what the fuel makes. An idle reactor gives nothing.
+- **How much:** what NuclearCraft's sinks remove each tick: all they can while the reactor holds heat, otherwise what the fuel makes. An idle reactor gives nothing, and neither does one too far from players for its chunk to run.
 - **1 unit of NuclearCraft's heat is 1 J.** A reactor making 50 H a tick heats its room by 1 kW. The most one reactor gives is 50 kW. Both are [settings](#settings).
 - **Where:** the rooms beside the casing's outer faces, shared by how many faces each touches. A face in the open air gives its share to the open air. A face against a full block or a near vacuum gives nothing, and the others share it.
 - **Energy or steam:** either way. A reactor in steam mode warms the room too.
